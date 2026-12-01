@@ -2,25 +2,11 @@
   {
     "year": "2026",
     "slug": "2026",
-    "hero_image": "/images/symposium-2026-banner.png",
     "title": "AVERT National Research Symposium 2026",
     "theme": "Youth and Extremism: Thresholds, Interventions, Connections",
-    "registrations_closed": true,
-    "registration_notice": {
-      "heading": "Registrations are now closed",
-      "paragraphs": [
-        "Thank you to everyone who has registered for the 2026 AVERT National Research Symposium. We have been delighted by the strong level of interest in this year’s event.",
-        "Please note that registering does not guarantee a place at the Symposium. Due to the high volume of registrations, we are unfortunately unable to accommodate everyone who has expressed interest.",
-        "If you have registered, you will receive an email from us shortly confirming the outcome of your registration. We appreciate your patience while we finalise attendance."
-      ],
-      "email": "avertsymposium@deakin.edu.au"
-    },
     "dates": "26–27 November 2026",
     "location": "Cliftons, Level 3, 10 Spring St, Sydney NSW 2000",
-    "location_notice": "New location",
-    "program_url": "/symposium-programs/symposium-program-2026.pdf",
-    "program_embed": true,
-    "description": "The 2026 AVERT National Research Symposium is an invitation-only in-person event taking place on 26–27 November 2026 at Cliftons (Level 3, 10 Spring Street), Sydney, Australia.\n\nThis year, we are offering a nationally focused symposium that allows a deep dive into issues of national and strategic priority for the CVE (countering violent extremism) and CT (counterterrorism) research and practitioner communities in Australia.\n\nBringing together researchers, practitioners, analysts and policymakers from across Australia, this year's National Symposium will explore pressing and unresolved challenges in understanding and addressing youth radicalisation, online influences and resources; challenges in youth engagement with violent extremist narratives and subcultures, and the growing involvement of young people in diverse expressions of extremist intent and violence.\n\nOverseas presenters can register to present virtually. Australian presenters may also be able to present online in very limited circumstances, at the discretion of, and with approval from, the Symposium Organising Committee.",
+    "description": "The 2026 AVERT National Research Symposium was an invitation-only in-person event held on 26–27 November 2026 at Cliftons (Level 3, 10 Spring Street), Sydney, Australia.\n\nThis year's nationally focused symposium allowed a deep dive into issues of national and strategic priority for the CVE (countering violent extremism) and CT (counterterrorism) research and practitioner communities in Australia.\n\nBringing together researchers, practitioners, analysts and policymakers from across Australia, the National Symposium explored pressing and unresolved challenges in understanding and addressing youth radicalisation, online influences and resources; challenges in youth engagement with violent extremist narratives and subcultures, and the growing involvement of young people in diverse expressions of extremist intent and violence.",
     "keynotes": [
       {
         "name": "Dr Ghayda Hassan",
@@ -39,20 +25,9 @@
         "image_dir": "headshots"
       }
     ],
-    "topics": [
-      "Radicalisation pathways, risk factors, and threshold indicators for violent extremism among young people",
-      "Assessment, intervention, diversion, and treatment approaches in youth CVE contexts",
-      "The role of parents/guardians/caretakers for young people in either prevention and intervention approaches and frameworks or in cross-generational radicalisation pathways",
-      "Issues in assessing risk and threat related to youth radicalisation (including various risk and threat assessment tools and measures)",
-      "The role of online environments, peer networks, and family dynamics in youth radicalisation",
-      "Psychologies of youth violent extremism, including mental health and neurodiversity",
-      "Gendered dimensions of youth violent extremism, including misogyny and the manosphere",
-      "Demographic and criminogenic risk factors (including gender, age, upbringing, socio-economic status)",
-      "Education system responses and primary prevention strategies",
-      "Non-extremist criminal justice intersections with youth violent extremism",
-      "Practitioner and policymaker perspectives, including de-identified case studies"
-    ],
-    "recordings": []
+    "recordings": [],
+    "recordings_pending": true,
+    "program_url": "/symposium-programs/symposium-program-2026.pdf"
   },
   {
     "year": "2025",

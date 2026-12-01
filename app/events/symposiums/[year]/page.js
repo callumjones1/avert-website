@@ -348,6 +348,20 @@ export default async function SymposiumPage({ params }) {
           </section>
         )}
 
+        {/* Recordings placeholder — shown after a symposium until its videos are uploaded */}
+        {!(sym.recordings?.length > 0) && sym.recordings_pending && (
+          <section>
+            <div className="flex items-baseline gap-3 mb-6">
+              <h2 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Session Recordings</h2>
+              <div className="flex-1 h-px bg-[#e2e2dc]" />
+            </div>
+            <div className="max-w-3xl border border-[#e2e2dc] bg-[#f7f7f5] px-6 py-5">
+              <p className="text-[#2d2d2d] leading-relaxed">
+                Session recordings from the {sym.year} symposium are being prepared and will be available here soon.
+              </p>
+            </div>
+          </section>
+        )}
 
       </div>
     </>
