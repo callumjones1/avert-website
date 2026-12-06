@@ -169,7 +169,7 @@ export default async function SymposiumPage({ params }) {
                     </div>
                   )}
                   {k.day && (
-                    <p className="text-[10px] text-white bg-[#0c7c59] inline-block px-2 py-0.5 font-semibold uppercase tracking-widest font-sans mb-2">{k.day} Keynote</p>
+                    <p className="text-xs text-white bg-[#0c7c59] inline-block px-2 py-0.5 font-semibold uppercase tracking-widest font-sans mb-2">{k.day} Keynote</p>
                   )}
                   <p className="font-bold text-[#1a1a1a] leading-snug mb-1">{k.name}</p>
                   <p className="text-xs text-[#0c7c59] font-semibold font-sans mb-3">{k.institution}</p>

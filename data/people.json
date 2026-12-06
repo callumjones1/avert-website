@@ -997,6 +997,16 @@
     "image_url": "https://images.squarespace-cdn.com/content/v1/6155080406f6bc53e0ef6a1b/c0b07c31-17cb-4fad-a794-5df5363bbd8e/IMG_018124.JPG",
     "publications": [
       {
+        "type": "Databases",
+        "items": [
+          {
+            "title": "Public Release: Profiles of Individual Radicalisation in Australia (PIRA) Database (2025)",
+            "authors": "Belton, E., & Cherney, A.",
+            "url": "https://espace.library.uq.edu.au/view/UQ:0798ead"
+          }
+        ]
+      },
+      {
         "type": "Journal Articles",
         "items": [
           {
@@ -1372,7 +1382,19 @@
     "bio": "Adrian Cherney is a Professor in the School of Social Science at the University of Queensland. He has completed evaluations of programs to counter violent extremism and is conducting research on radicalisation, extremist risk assessment and disengagement. He has secured national and international research grants.",
     "email": "a.cherney@uq.edu.au",
     "headshot": "adrian-cherney.jpg",
-    "image_url": "https://images.squarespace-cdn.com/content/v1/6155080406f6bc53e0ef6a1b/1638919224735-3USN00CSORBIQDJ4FD6H/1532.jpeg"
+    "image_url": "https://images.squarespace-cdn.com/content/v1/6155080406f6bc53e0ef6a1b/1638919224735-3USN00CSORBIQDJ4FD6H/1532.jpeg",
+    "publications": [
+      {
+        "type": "Databases",
+        "items": [
+          {
+            "title": "Public Release: Profiles of Individual Radicalisation in Australia (PIRA) Database (2025)",
+            "authors": "Belton, E., & Cherney, A.",
+            "url": "https://espace.library.uq.edu.au/view/UQ:0798ead"
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "caitlin-clemmow",

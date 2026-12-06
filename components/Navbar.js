@@ -21,7 +21,13 @@ const navItems = [
     children: [
       { label: 'Publications', href: '/publications' },
       { label: 'Resources', href: '/resources' },
-      { label: 'Commentary', href: '/commentary' },
+    ],
+  },
+  { label: 'Commentary', href: '/commentary' },
+  {
+    label: 'News',
+    href: '/news',
+    children: [
       { label: 'News', href: '/news' },
       { label: 'Newsletters', href: '/newsletters' },
     ],
@@ -87,7 +93,7 @@ export default function Navbar() {
         {/* Right: nav + search */}
         <div className="flex items-center gap-2">
           {/* Desktop nav — right-aligned */}
-          <div className="hidden md:flex items-center gap-1">
+          <div className="hidden xl:flex items-center">
             {navItems.map((item) => (
             <div
               key={item.label}
@@ -97,7 +103,7 @@ export default function Navbar() {
             >
               <Link
                 href={item.href}
-                className="nav-link px-4 py-2 text-base text-white/90 hover:text-white transition-colors inline-block font-sans"
+                className="nav-link px-3.5 py-2 text-base text-white/90 hover:text-white transition-colors inline-block font-sans"
               >
                 {item.label}
                 {item.children && (
@@ -110,7 +116,7 @@ export default function Navbar() {
                     <Link
                       key={child.href}
                       href={child.href}
-                      className="block px-4 py-2.5 text-sm text-[#3d3d3d] hover:text-[#0c7c59] hover:bg-[#f9f9f9] transition-colors font-sans"
+                      className="block px-4 py-2.5 text-base text-[#3d3d3d] hover:text-[#0c7c59] hover:bg-[#f9f9f9] transition-colors font-sans"
                     >
                       {child.label}
                     </Link>
@@ -123,7 +129,7 @@ export default function Navbar() {
 
           <button
             onClick={() => setSearchOpen(v => !v)}
-            className="hidden md:block p-2 text-white/80 hover:text-white"
+            className="hidden xl:block p-2 text-white/80 hover:text-white"
             aria-label="Search"
           >
             {searchOpen
@@ -133,7 +139,7 @@ export default function Navbar() {
           </button>
 
           <button
-            className="md:hidden text-white/80 hover:text-white"
+            className="xl:hidden text-white/80 hover:text-white"
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label="Toggle menu"
           >
@@ -149,7 +155,7 @@ export default function Navbar() {
 
       {/* Desktop search dropdown — spans full width below the bar */}
       {searchOpen && (
-        <div className="hidden md:block bg-[#0a6b4d] border-t border-[#085c41]">
+        <div className="hidden xl:block bg-[#0a6b4d] border-t border-[#085c41]">
           <form onSubmit={handleSearchSubmit} className="max-w-7xl mx-auto px-6 py-4 flex gap-0">
             <input
               ref={searchInputRef}
@@ -169,7 +175,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="md:hidden bg-[#0a6b4d] border-t border-[#085c41]">
+        <div className="xl:hidden bg-[#0a6b4d] border-t border-[#085c41]">
           <form onSubmit={e => { e.preventDefault(); const q = searchQ.trim(); if (q) { router.push(`/search?q=${encodeURIComponent(q)}`); setMobileOpen(false); setSearchQ('') } }} className="flex px-6 py-3 gap-0">
             <input
               type="search"
@@ -188,7 +194,7 @@ export default function Navbar() {
             <div key={item.label}>
               <Link
                 href={item.href}
-                className="block px-6 py-3 text-sm text-white/90 hover:text-white hover:bg-[#085c41] font-medium font-sans"
+                className="block px-6 py-3 text-base text-white/90 hover:text-white hover:bg-[#085c41] font-medium font-sans"
                 onClick={() => setMobileOpen(false)}
               >
                 {item.label}
@@ -197,7 +203,7 @@ export default function Navbar() {
                 <Link
                   key={child.href}
                   href={child.href}
-                  className="block px-10 py-2 text-sm text-white/70 hover:text-white hover:bg-[#085c41] font-sans"
+                  className="block px-10 py-2 text-base text-white/70 hover:text-white hover:bg-[#085c41] font-sans"
                   onClick={() => setMobileOpen(false)}
                 >
                   {child.label}

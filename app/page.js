@@ -6,11 +6,12 @@ import webinarsData from '@/data/webinars.json'
 import eventsData from '@/data/events.json'
 import newslettersData from '@/data/newsletters.json'
 import WebinarCarousel from '@/components/WebinarCarousel'
-import EventCarousel from '@/components/EventCarousel'
+import UpcomingEvents from '@/components/UpcomingEvents'
+import LeaveNotice from '@/components/LeaveNotice' // temporary — remove after leave period
 
 export const metadata = {
   title: 'AVERT Research Network',
-  description: 'A multidisciplinary research network dedicated to understanding and reducing violent extremism and radicalisation.',
+  description: "AVERT brings together Australia's leading research experts in terrorism, radicalisation and violent extremism to produce evidence-based research that matters — for policy, practice and the public good.",
 }
 
 function getLatestWebinars(n) {
@@ -91,15 +92,16 @@ export default function HomePage() {
       {/* Hero */}
       <section className="bg-[#0c7c59] text-white">
         <div className="max-w-[1440px] mx-auto px-6 py-14 md:py-20 flex items-center gap-12">
-          <div className="flex-1 max-w-2xl">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-4 font-sans">
-              Understanding and Reducing Violent Extremism
-            </h1>
-            <div className="inline-block border border-white/30 text-white/80 text-xs font-semibold uppercase tracking-widest px-3 py-1 mb-6 font-sans">
+          <div className="flex-1 max-w-3xl">
+            <LeaveNotice />
+            <h1 className="text-4xl md:text-5xl lg:text-[3.5rem] font-bold leading-tight mb-5 font-sans">
               Addressing Violent Extremism and Radicalisation to Terrorism
+            </h1>
+            <div className="inline-block border border-white/40 text-white/90 text-sm font-semibold uppercase tracking-widest px-3 py-1.5 mb-6 font-sans">
+              Research for the Public Good
             </div>
-            <p className="text-lg md:text-xl text-white/80 leading-relaxed mb-10 max-w-2xl">
-              AVERT brings together Australia's leading social scientists and humanities researchers to produce evidence-based research that matters — for policy, practice, and public good.
+            <p className="text-lg md:text-xl text-white/85 leading-relaxed mb-10 max-w-2xl">
+              AVERT brings together Australia's leading research experts in terrorism, radicalisation and violent extremism, in collaboration with international researchers, to produce evidence-based research that matters — for policy, practice and the public good.
             </p>
             <div className="flex flex-wrap gap-4 mb-8">
               <Link
@@ -143,15 +145,15 @@ export default function HomePage() {
       {/* News & Events */}
       <section className="max-w-[1440px] mx-auto px-6 py-16">
         <div className="mb-8">
-          <h2 className="text-2xl font-bold text-[#1a1a1a]">News & Events</h2>
+          <h2 className="text-3xl font-bold text-[#1a1a1a]">News & Events</h2>
           <div className="w-12 h-0.5 bg-[#0c7c59] mt-2" />
         </div>
         <div className="flex flex-col lg:flex-row gap-8">
           {/* News 2×2 grid */}
           <div className="lg:w-[63%] min-w-0">
             <div className="flex items-baseline justify-between mb-4">
-              <p className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Latest News</p>
-              <Link href="/news" className="text-xs text-[#0c7c59] hover:underline font-sans font-medium">
+              <h3 className="text-lg font-bold uppercase tracking-wide text-[#0c7c59] font-sans">Latest News</h3>
+              <Link href="/news" className="text-base text-[#0c7c59] hover:underline font-sans font-semibold">
                 All news →
               </Link>
             </div>
@@ -164,7 +166,7 @@ export default function HomePage() {
                   <p className="text-xs text-[#0c7c59] font-semibold uppercase tracking-wide mb-3 font-sans">
                     Newsletter · {latestNewsletter.date}
                   </p>
-                  <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors">
+                  <h3 className="text-lg font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors">
                     {latestNewsletter.title}
                   </h3>
                   {latestNewsletter.summary && (
@@ -183,7 +185,7 @@ export default function HomePage() {
                   {item.date && (
                     <p className="text-xs text-[#999999] uppercase tracking-wide mb-3 font-sans">{item.date}</p>
                   )}
-                  <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors">
+                  <h3 className="text-lg font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors">
                     {cleanTitle(item.title)}
                   </h3>
                   {item.body_html && (
@@ -196,18 +198,13 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Upcoming events panel */}
-          {upcomingEvents.length > 0 && (
-            <div className="lg:w-[33%] flex-shrink-0">
-              <div className="flex items-baseline justify-between mb-4">
-                <p className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Upcoming Events</p>
-                <Link href="/events" className="text-xs text-[#0c7c59] hover:underline font-sans font-medium">
-                  All events →
-                </Link>
-              </div>
-              <EventCarousel events={upcomingEvents} />
+          {/* Upcoming events panel — static, next two events + link to the rest */}
+          <div className="lg:w-[33%] flex-shrink-0">
+            <div className="flex items-baseline justify-between mb-4">
+              <h3 className="text-lg font-bold uppercase tracking-wide text-[#0c7c59] font-sans">Upcoming Events</h3>
             </div>
-          )}
+            <UpcomingEvents events={upcomingEvents} />
+          </div>
         </div>
       </section>
 
@@ -216,10 +213,10 @@ export default function HomePage() {
         <div className="max-w-[1440px] mx-auto px-6 py-16">
           <div className="flex items-baseline justify-between mb-8">
             <div>
-              <h2 className="text-2xl font-bold text-[#1a1a1a]">Commentary</h2>
+              <h2 className="text-3xl font-bold text-[#1a1a1a]">Commentary</h2>
               <div className="w-12 h-0.5 bg-[#0c7c59] mt-2" />
             </div>
-            <Link href="/commentary" className="text-sm text-[#0c7c59] hover:underline font-medium font-sans">
+            <Link href="/commentary" className="text-base text-[#0c7c59] hover:underline font-semibold font-sans">
               All articles →
             </Link>
           </div>
@@ -238,7 +235,7 @@ export default function HomePage() {
                     <span className="text-xs text-[#999999] font-sans">{article.date}</span>
                   )}
                 </div>
-                <h3 className="text-sm font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors">
+                <h3 className="text-base font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors">
                   {article.title}
                 </h3>
                 {article.body_html && (
@@ -256,10 +253,10 @@ export default function HomePage() {
       <section className="max-w-[1440px] mx-auto px-6 py-16">
         <div className="flex items-baseline justify-between mb-8">
           <div>
-            <h2 className="text-2xl font-bold text-[#1a1a1a]">Recent Webinars</h2>
+            <h2 className="text-3xl font-bold text-[#1a1a1a]">Recent Webinars</h2>
             <div className="w-12 h-0.5 bg-[#0c7c59] mt-2" />
           </div>
-          <Link href="/events-webinars" className="text-sm text-[#0c7c59] hover:underline font-medium font-sans">
+          <Link href="/events-webinars" className="text-base text-[#0c7c59] hover:underline font-semibold font-sans">
             Full archive →
           </Link>
         </div>

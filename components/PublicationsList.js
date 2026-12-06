@@ -3,16 +3,14 @@ import { useState } from 'react'
 import { assetUrl } from '@/lib/base-path'
 
 const typeColour = {
-  'Database': 'bg-[#0c7c59] text-white',
   'Report': 'bg-[#e8f5f0] text-[#0c7c59] border border-[#0c7c59]/20',
   'Submission': 'bg-[#f3f3f3] text-[#5a5a5a]',
 }
 
-const tabs = ['All', 'Submissions', 'Databases', 'Reports']
+const tabs = ['All', 'Submissions', 'Reports']
 
 const tabToType = {
   'Submissions': 'Submission',
-  'Databases': 'Database',
   'Reports': 'Report',
 }
 
@@ -37,7 +35,7 @@ export default function PublicationsList({ publications }) {
           <button
             key={tab}
             onClick={() => setActiveTab(tab)}
-            className={`text-xs font-semibold uppercase tracking-wide px-4 py-2 font-sans transition-colors ${
+            className={`text-sm font-semibold uppercase tracking-wide px-4 py-2 font-sans transition-colors ${
               activeTab === tab
                 ? 'bg-[#0c7c59] text-white'
                 : 'bg-[#f3f3f3] text-[#5a5a5a] hover:bg-[#e8f5f0] hover:text-[#0c7c59]'
@@ -71,12 +69,12 @@ export default function PublicationsList({ publications }) {
                           {pub.type}
                         </span>
                       </div>
-                      <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors mb-1">
+                      <h3 className="text-lg font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors mb-1">
                         {pub.title}
                       </h3>
-                      <p className="text-sm text-[#717171]">{pub.authors}</p>
+                      <p className="text-base text-[#717171]">{pub.authors}</p>
                     </div>
-                    <span className="text-xs font-semibold text-[#0c7c59] uppercase tracking-wide font-sans flex-shrink-0 mt-1">
+                    <span className="text-sm font-semibold text-[#0c7c59] uppercase tracking-wide font-sans flex-shrink-0 mt-1">
                       Read →
                     </span>
                   </a>

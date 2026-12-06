@@ -34,7 +34,7 @@ function PersonCard({ person, roleLabel }) {
         <div className="w-20 h-20 rounded-full bg-[#e2e2dc] mb-4" />
         <p className="font-bold text-[#1a1a1a] leading-snug">{person.name}</p>
         {person.title && <p className="text-xs text-[#717171] font-sans mt-1 mb-3">{person.title}</p>}
-        <span className="inline-block bg-[#0c7c59]/10 text-[#0c7c59] text-[11px] font-semibold uppercase tracking-widest px-2.5 py-1 font-sans">TBD</span>
+        <span className="inline-block bg-[#0c7c59]/10 text-[#0c7c59] text-xs font-semibold uppercase tracking-widest px-2.5 py-1 font-sans">TBD</span>
       </div>
     )
   }
@@ -68,7 +68,7 @@ function PersonCard({ person, roleLabel }) {
         </div>
       )}
       {roleLabel && (
-        <p className="text-[11px] font-semibold uppercase tracking-widest text-[#0c7c59] font-sans mb-1.5">{roleLabel}</p>
+        <p className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans mb-1.5">{roleLabel}</p>
       )}
       <NameTag {...nameProps}>{person.name}</NameTag>
       {person.title && <p className="text-xs text-[#717171] font-sans mt-0.5 mb-3">{person.title}</p>}
@@ -259,7 +259,7 @@ export default function AnniversaryEventPage() {
             height={900}
             className="w-full h-auto"
           />
-          <p className="text-[#9a9a9a] text-[11px] font-sans text-right mt-1.5">Photo: Julien Maculan / Unsplash</p>
+          <p className="text-[#9a9a9a] text-xs font-sans text-right mt-1.5">Photo: Julien Maculan / Unsplash</p>
         </div>
       </div>
 

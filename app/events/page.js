@@ -7,6 +7,12 @@ export const metadata = {
   description: 'Upcoming and past AVERT Research Network events, webinars, and conferences on violent extremism.',
 }
 
+const ARCHIVE = [
+  { href: '/events-webinars', title: 'Past Webinars', blurb: 'Full archive of AVERT webinar recordings' },
+  { href: '/events/symposiums', title: 'Past Symposiums', blurb: 'AVERT annual research symposiums' },
+  { href: '/events/special-events', title: 'Special Events', blurb: 'One-off thematic panel series' },
+]
+
 export default function EventsPage() {
   const upcoming = eventsData.filter((e) => e.type === 'upcoming')
 
@@ -16,21 +22,35 @@ export default function EventsPage() {
         <div className="max-w-7xl mx-auto">
           <h1 className="text-4xl font-bold mb-3">Events & Webinars</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
-          <p className="text-white/80 max-w-2xl leading-relaxed">
+          <p className="text-lg text-white/80 max-w-2xl leading-relaxed">
             AVERT regularly hosts events and webinars featuring the latest research on violent extremism, terrorism, radicalisation, and countering violent extremism.
           </p>
         </div>
       </div>
 
       <div className="max-w-7xl mx-auto px-6 py-12">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
 
-        {/* Upcoming events */}
-        {upcoming.length > 0 && (
-          <section className="mb-14">
-            <div className="flex items-baseline gap-3 mb-6">
-              <h2 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Upcoming Events</h2>
-              <div className="flex-1 h-px bg-[#e2e2dc]" />
+        {/* Upcoming events — main column */}
+        <section className="lg:col-span-2 min-w-0">
+          <div className="flex items-baseline gap-3 mb-6">
+            <h2 className="text-3xl font-bold text-[#1a1a1a]">Upcoming Events</h2>
+            <div className="flex-1 h-px bg-[#e2e2dc]" />
+          </div>
+          {upcoming.length === 0 && (
+            <div className="border border-[#e2e2dc] bg-[#f7f7f5] p-8">
+              <p className="text-lg text-[#2d2d2d] leading-relaxed">
+                No upcoming events are scheduled just now. New webinars and events will be announced here — in the meantime, browse recordings of past events.
+              </p>
+              <Link
+                href="/events-webinars"
+                className="inline-block mt-5 bg-[#0c7c59] hover:bg-[#0a6b4d] text-white px-5 py-3 text-base font-semibold transition-colors font-sans"
+              >
+                Watch past webinars →
+              </Link>
             </div>
+          )}
+          {upcoming.length > 0 && (
             <div className="space-y-6">
               {upcoming.map((event, i) => (
                 <div key={i} className="border border-[#e2e2dc] bg-white overflow-hidden">
@@ -40,12 +60,12 @@ export default function EventsPage() {
                     <div className="flex-shrink-0 w-full md:w-52 flex flex-col">
                       {event.date_aedt && (
                         <div className="bg-[#0c7c59] text-white px-5 py-4">
-                          <p className="text-sm font-bold font-sans leading-snug">{event.date_aedt}</p>
+                          <p className="text-base font-bold font-sans leading-snug">{event.date_aedt}</p>
                           {event.date_cdt && (
-                            <p className="text-xs opacity-60 mt-2 font-sans">{event.date_cdt} CDT</p>
+                            <p className="text-sm opacity-70 mt-2 font-sans">{event.date_cdt} CDT</p>
                           )}
                           {event.date_other && (
-                            <p className="text-xs opacity-60 mt-2 font-sans">{event.date_other}</p>
+                            <p className="text-sm opacity-70 mt-2 font-sans">{event.date_other}</p>
                           )}
                         </div>
                       )}
@@ -55,8 +75,8 @@ export default function EventsPage() {
                             <div className="relative w-full overflow-hidden bg-[#f3f3f3] mb-3" style={{ aspectRatio: '1/1' }}>
                               <Image src={`/${s.image_dir}/${s.image}`} alt={s.name} fill className="object-cover object-top" />
                             </div>
-                            <p className="text-sm font-bold text-[#0c7c59] font-sans leading-snug">{s.name}</p>
-                            <p className="text-xs text-[#717171] font-sans mt-0.5 leading-snug">{s.title}</p>
+                            <p className="text-base font-bold text-[#0c7c59] font-sans leading-snug">{s.name}</p>
+                            <p className="text-sm text-[#717171] font-sans mt-0.5 leading-snug">{s.title}</p>
                           </div>
                         ))
                       ) : (event.speaker || event.speaker_image) ? (
@@ -66,8 +86,8 @@ export default function EventsPage() {
                               <Image src={`/images/${event.speaker_image}`} alt={event.speaker || 'Speaker'} fill className="object-cover object-top" />
                             </div>
                           )}
-                          {event.speaker && <p className="text-sm font-bold text-[#0c7c59] font-sans leading-snug">{event.speaker}</p>}
-                          {event.speaker_title && <p className="text-xs text-[#717171] font-sans mt-0.5 leading-snug">{event.speaker_title}</p>}
+                          {event.speaker && <p className="text-base font-bold text-[#0c7c59] font-sans leading-snug">{event.speaker}</p>}
+                          {event.speaker_title && <p className="text-sm text-[#717171] font-sans mt-0.5 leading-snug">{event.speaker_title}</p>}
                         </div>
                       ) : (
                         <div className="border-t border-[#e2e2dc] p-4">
@@ -88,9 +108,9 @@ export default function EventsPage() {
                           <span className="text-xs bg-[#f3f3f3] text-[#717171] px-2 py-0.5 font-sans">{event.format}</span>
                         )}
                       </div>
-                      <h3 className="text-lg font-bold text-[#1a1a1a] mb-4 leading-snug">{event.title}</h3>
+                      <h3 className="text-2xl font-bold text-[#1a1a1a] mb-4 leading-snug">{event.title}</h3>
                       {event.description && (
-                        <div className="text-sm text-[#5a5a5a] leading-relaxed mb-5 max-w-2xl space-y-3">
+                        <div className="text-base text-[#5a5a5a] leading-relaxed mb-5 max-w-2xl space-y-3">
                           {event.description.split('\n\n').map((para, pi) => (
                             <p key={pi}>{para}</p>
                           ))}
@@ -98,18 +118,18 @@ export default function EventsPage() {
                       )}
                       {event.speakers ? (
                         <div className="mb-5 max-w-2xl space-y-4">
-                          <p className="text-xs font-semibold uppercase tracking-wide text-[#0c7c59] font-sans">About the Speakers</p>
+                          <p className="text-sm font-semibold uppercase tracking-wide text-[#0c7c59] font-sans">About the Speakers</p>
                           {event.speakers.map((s, si) => (
                             <div key={si} className="border-l-2 border-[#0c7c59]/30 pl-4">
-                              <p className="text-xs font-semibold text-[#1a1a1a] mb-1">{s.name}</p>
-                              <p className="text-sm text-[#5a5a5a] leading-relaxed">{s.bio}</p>
+                              <p className="text-base font-semibold text-[#1a1a1a] mb-1">{s.name}</p>
+                              <p className="text-base text-[#5a5a5a] leading-relaxed">{s.bio}</p>
                             </div>
                           ))}
                         </div>
                       ) : event.speaker_bio && (
                         <div className="border-l-2 border-[#0c7c59]/30 pl-4 mb-5 max-w-2xl">
-                          <p className="text-xs font-semibold uppercase tracking-wide text-[#0c7c59] mb-2 font-sans">About the Speaker</p>
-                          <p className="text-sm text-[#5a5a5a] leading-relaxed">{event.speaker_bio}</p>
+                          <p className="text-sm font-semibold uppercase tracking-wide text-[#0c7c59] mb-2 font-sans">About the Speaker</p>
+                          <p className="text-base text-[#5a5a5a] leading-relaxed">{event.speaker_bio}</p>
                         </div>
                       )}
                       {event.org_logo && (
@@ -145,42 +165,26 @@ export default function EventsPage() {
                 </div>
               ))}
             </div>
-          </section>
-        )}
-
-        {/* Archive links */}
-        <section>
-          <div className="flex items-baseline gap-3 mb-6">
-            <h2 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Past Events</h2>
-            <div className="flex-1 h-px bg-[#e2e2dc]" />
-          </div>
-          <div className="flex flex-col sm:flex-row gap-4">
-            <Link
-              href="/events-webinars"
-              className="flex-1 border border-[#e2e2dc] hover:border-[#0c7c59] bg-white p-6 transition-colors group"
-            >
-              <p className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] mb-2 font-sans">Archive</p>
-              <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors">Past Webinars →</h3>
-              <p className="text-sm text-[#717171] mt-1">Full archive of AVERT webinar recordings</p>
-            </Link>
-            <Link
-              href="/events/symposiums"
-              className="flex-1 border border-[#e2e2dc] hover:border-[#0c7c59] bg-white p-6 transition-colors group"
-            >
-              <p className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] mb-2 font-sans">Archive</p>
-              <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors">Past Symposiums →</h3>
-              <p className="text-sm text-[#717171] mt-1">AVERT annual research symposiums</p>
-            </Link>
-            <Link
-              href="/events/special-events"
-              className="flex-1 border border-[#e2e2dc] hover:border-[#0c7c59] bg-white p-6 transition-colors group"
-            >
-              <p className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] mb-2 font-sans">Archive</p>
-              <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors">Special Events →</h3>
-              <p className="text-sm text-[#717171] mt-1">One-off thematic panel series</p>
-            </Link>
-          </div>
+          )}
         </section>
+
+        {/* Past events archive — sidebar */}
+        <aside className="space-y-4">
+          <h2 className="text-2xl font-bold text-[#1a1a1a] mb-2">Past Events</h2>
+          {ARCHIVE.map((a) => (
+            <Link
+              key={a.href}
+              href={a.href}
+              className="block border border-[#e2e2dc] hover:border-[#0c7c59] bg-[#f7f7f5] hover:bg-[#e8f5f0] p-6 transition-colors group"
+            >
+              <h3 className="text-xl font-bold text-[#0c7c59] group-hover:text-[#0a6b4d] transition-colors">{a.title} →</h3>
+              <p className="text-base text-[#5a5a5a] mt-1.5 leading-snug">{a.blurb}</p>
+            </Link>
+          ))}
+        </aside>
+
+        </div>
+
       </div>
     </>
   )

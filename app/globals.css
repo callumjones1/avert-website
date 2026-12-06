@@ -1,5 +1,19 @@
 @import "tailwindcss";
 
+/* Site-wide type scale, one notch above Tailwind's defaults (exec review, Dec 2026:
+   "everything needs to be enlarged a notch font-wise"). Line-height vars are
+   unitless ratios, so they scale with these automatically. */
+@theme {
+  --text-xs: 0.8125rem;   /* 13px (default 12) */
+  --text-sm: 0.9375rem;   /* 15px (default 14) */
+  --text-base: 1.0625rem; /* 17px (default 16) */
+  --text-lg: 1.1875rem;   /* 19px (default 18) */
+  --text-xl: 1.375rem;    /* 22px (default 20) */
+  --text-2xl: 1.625rem;   /* 26px (default 24) */
+  --text-3xl: 2rem;       /* 32px (default 30) */
+  --text-4xl: 2.375rem;   /* 38px (default 36) */
+}
+
 :root {
   color-scheme: light;
   --green: #0c7c59;
@@ -18,7 +32,13 @@ body {
   background: #ffffff;
   color: var(--text);
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: var(--text-base);
   -webkit-font-smoothing: antialiased;
+}
+
+/* Form controls and embedded rich-text don't always inherit the body font. */
+button, input, select, textarea, optgroup {
+  font-family: inherit;
 }
 
 .prose-article p {

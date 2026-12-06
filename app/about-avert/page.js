@@ -6,7 +6,7 @@ export const metadata = {
 }
 
 const principles = [
-  'Serve as a genuine and inclusive consortium of demonstrated research experts and contributors across universities, civil society, communities and government',
+  'Serving as a genuine and inclusive consortium of demonstrated research experts and contributors across universities, civil society, communities and government',
   'Collaboration, not competition; synergies, not silos',
   'Transparency, trust and respect in how we engage with all stakeholders and partners',
   'Commitment to evidence-based research and practice drawing on both theoretical insights and empirical data',
@@ -24,7 +24,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto">
           <h1 className="text-4xl font-bold mb-3">About AVERT</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
-          <p className="text-white/80 max-w-2xl leading-relaxed">
+          <p className="text-lg text-white/80 max-w-2xl leading-relaxed">
             The Addressing Violent Extremism and Radicalisation to Terrorism Research Network.
           </p>
         </div>
@@ -33,7 +33,7 @@ export default function AboutPage() {
       <div className="max-w-7xl mx-auto px-6 py-14">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
 
-          <div className="md:col-span-2 space-y-5 text-[#2d2d2d] leading-relaxed">
+          <div className="md:col-span-2 space-y-5 text-lg text-[#2d2d2d] leading-relaxed">
             <p>
               The Addressing Violent Extremism and Radicalisation to Terrorism (AVERT) Research Network is a multidisciplinary, multi-institutional research initiative based in Melbourne, Australia, supported by Deakin University's Alfred Deakin Institute for Citizenship and Globalisation (ADI). Our Network is composed of highly engaged and critically informed social science, humanities and multidisciplinary research academics from a variety of universities and research institutions who believe in conducting meaningful evidence-based research for the public good.
             </p>
@@ -48,7 +48,8 @@ export default function AboutPage() {
             </p>
 
             <div className="pt-4">
-              <h2 className="text-lg font-bold text-[#1a1a1a] mb-4">Our Guiding Principles</h2>
+              <h2 className="text-2xl font-bold text-[#1a1a1a] mb-4">Our Guiding Principles</h2>
+              <p className="mb-4">AVERT is committed to:</p>
               <ul className="space-y-3">
                 {principles.map((p, i) => (
                   <li key={i} className="flex gap-3">
@@ -59,38 +60,16 @@ export default function AboutPage() {
               </ul>
             </div>
 
-            <p className="pt-2 text-[#5a5a5a] text-sm border-t border-[#e2e2dc] pt-6 mt-4">
+            <p className="pt-2 text-[#5a5a5a] text-base border-t border-[#e2e2dc] pt-6 mt-4">
               Affiliate membership of the AVERT Research Network is open to individuals working with community organisations and groups, service providers, NGOs, think tanks and government agencies with an interest in AVERT's focus and activities.{' '}
               <Link href="/opportunities/affiliate" className="text-[#0c7c59] hover:underline">Learn more about affiliate membership →</Link>
             </p>
-
-            <div className="pt-4">
-              <h2 className="text-lg font-bold text-[#1a1a1a] mb-4">AVERT Brochure</h2>
-              <p className="mb-4">
-                An overview of the AVERT Research Network, our members and our work.{' '}
-                <a
-                  href="/publications/AVERT-Brochure.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-[#0c7c59] hover:underline"
-                >
-                  Download the PDF →
-                </a>
-              </p>
-              <div className="border border-[#e2e2dc]">
-                <iframe
-                  src="/publications/AVERT-Brochure.pdf"
-                  title="AVERT Research Network Brochure"
-                  className="w-full h-[700px]"
-                />
-              </div>
-            </div>
           </div>
 
           <div className="space-y-4">
             <div className="bg-[#f7f7f5] border border-[#e2e2dc] p-6">
-              <h3 className="font-bold text-[#1a1a1a] text-xs uppercase tracking-wide mb-4 font-sans">About the Network</h3>
-              <ul className="space-y-3 text-sm">
+              <h3 className="font-bold text-[#1a1a1a] text-base uppercase tracking-wide mb-4 font-sans">About the Network</h3>
+              <ul className="space-y-3 text-lg">
                 <li><Link href="/about-avert/governance" className="text-[#0c7c59] hover:underline">Structure & Governance →</Link></li>
                 <li><Link href="/about-avert/faqs" className="text-[#0c7c59] hover:underline">FAQs →</Link></li>
                 <li><Link href="/people" className="text-[#0c7c59] hover:underline">Our Researchers →</Link></li>
@@ -108,14 +87,14 @@ export default function AboutPage() {
               </ul>
             </div>
             <div className="bg-[#e8f5f0] border border-[#0c7c59]/20 p-6">
-              <h3 className="font-bold text-[#0c7c59] text-xs uppercase tracking-wide mb-2 font-sans">Supported by</h3>
-              <p className="text-[#2d2d2d] text-sm leading-relaxed">
+              <h3 className="font-bold text-[#0c7c59] text-base uppercase tracking-wide mb-3 font-sans">Supported by</h3>
+              <p className="text-[#2d2d2d] text-lg leading-relaxed">
                 Alfred Deakin Institute for Citizenship and Globalisation, Deakin University, Melbourne, Australia.
               </p>
             </div>
             <div className="bg-[#f7f7f5] border border-[#e2e2dc] p-6">
-              <h3 className="font-bold text-[#1a1a1a] text-xs uppercase tracking-wide mb-2 font-sans">Contact</h3>
-              <a href="mailto:adi-avert@deakin.edu.au" className="text-[#0c7c59] hover:underline text-sm">
+              <h3 className="font-bold text-[#1a1a1a] text-base uppercase tracking-wide mb-3 font-sans">Contact</h3>
+              <a href="mailto:adi-avert@deakin.edu.au" className="text-[#0c7c59] hover:underline text-lg break-all">
                 adi-avert@deakin.edu.au
               </a>
             </div>

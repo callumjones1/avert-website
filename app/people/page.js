@@ -48,7 +48,7 @@ export default function PeoplePage() {
         <div className="max-w-7xl mx-auto">
           <h1 className="text-4xl font-bold mb-3">Our Researchers</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
-          <p className="text-white/80 max-w-2xl leading-relaxed">
+          <p className="text-lg text-white/80 max-w-2xl leading-relaxed">
             AVERT members come from a wide variety of disciplines and institutions across Australia and internationally, committed to evidence-based research on violent extremism.
           </p>
         </div>
@@ -62,24 +62,24 @@ export default function PeoplePage() {
             placeholder="Search by name, institution, or research area…"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            className="flex-1 border border-[#e2e2dc] px-4 py-2.5 text-sm text-[#1a1a1a] focus:outline-none focus:border-[#0c7c59] bg-white font-sans"
+            className="flex-1 border border-[#e2e2dc] px-4 py-3 text-base text-[#1a1a1a] focus:outline-none focus:border-[#0c7c59] bg-white font-sans"
           />
           <select
             value={roleFilter}
             onChange={(e) => setRoleFilter(e.target.value)}
-            className="border border-[#e2e2dc] px-4 py-2.5 text-sm text-[#1a1a1a] focus:outline-none focus:border-[#0c7c59] bg-white font-sans"
+            className="border border-[#e2e2dc] px-4 py-3 text-base text-[#1a1a1a] focus:outline-none focus:border-[#0c7c59] bg-white font-sans"
           >
             <option value="">All roles</option>
             {roles.map((r) => <option key={r} value={r}>{r}</option>)}
           </select>
         </div>
 
-        <p className="text-sm text-[#999999] mb-8 font-sans">
+        <p className="text-base text-[#717171] mb-8 font-sans">
           Showing {filtered.length} of {people.length} researchers
         </p>
 
         {/* Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
           {filtered.map((person) => (
             <Link
               key={person.slug}
@@ -87,18 +87,18 @@ export default function PeoplePage() {
               className="group border border-[#e2e2dc] hover:border-[#0c7c59] bg-white overflow-hidden transition-colors flex"
             >
               {/* Headshot — large, fills left side */}
-              <div className="flex-shrink-0 w-28 relative overflow-hidden bg-[#e8f5f0]">
+              <div className="flex-shrink-0 w-40 min-h-[13rem] relative overflow-hidden bg-[#e8f5f0]">
                 {person.headshot ? (
                   <Image
                     src={`/headshots-thumb/${person.headshot}`}
                     alt={person.name}
                     fill
                     className="object-cover object-top"
-                    sizes="112px"
+                    sizes="160px"
                   />
                 ) : (
                   <div className="absolute inset-0 flex items-center justify-center bg-[#e8f5f0]">
-                    <span className="text-2xl font-bold text-[#0c7c59]">
+                    <span className="text-4xl font-bold text-[#0c7c59]">
                       {person.name.split(' ').map((n) => n[0]).join('').slice(0, 2)}
                     </span>
                   </div>
@@ -106,18 +106,18 @@ export default function PeoplePage() {
               </div>
 
               {/* Text — beside photo */}
-              <div className="flex-1 min-w-0 p-4 flex flex-col">
-                <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors text-sm mb-1">
+              <div className="flex-1 min-w-0 p-5 flex flex-col">
+                <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors text-xl mb-1.5">
                   {person.name}
                 </h3>
                 {person.title && (
-                  <p className="text-xs text-[#717171] mb-0.5 leading-snug line-clamp-2">{person.title}</p>
+                  <p className="text-base text-[#5a5a5a] mb-1 leading-snug line-clamp-2">{person.title}</p>
                 )}
                 {person.institution && (
-                  <p className="text-xs text-[#999999] leading-snug">{person.institution}</p>
+                  <p className="text-base text-[#717171] leading-snug">{person.institution}</p>
                 )}
                 <div className="mt-auto pt-3">
-                  <span className={`text-xs font-semibold px-2 py-0.5 font-sans ${ROLE_COLOURS[person.role] || ROLE_COLOURS['Research Member']}`}>
+                  <span className={`text-sm font-semibold px-2 py-0.5 font-sans ${ROLE_COLOURS[person.role] || ROLE_COLOURS['Research Member']}`}>
                     {person.role}
                   </span>
                 </div>
