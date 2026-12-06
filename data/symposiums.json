@@ -25,8 +25,40 @@
         "image_dir": "headshots"
       }
     ],
-    "recordings": [],
-    "recordings_pending": true,
+    "recordings": [
+      {
+        "videoId": "t3JvFsR2790",
+        "title": "D1 Plenary: The Canadian Journey to PVE"
+      },
+      {
+        "videoId": "klOkKKncoeY",
+        "title": "D1 Session 1A: There's an Algorithm for That"
+      },
+      {
+        "videoId": "unLRzD9fq6E",
+        "title": "D1 Session 1B: A Family Affair"
+      },
+      {
+        "videoId": "cE26pqeQ36o",
+        "title": "D1 Session 2A: Thinking, Being, Doing"
+      },
+      {
+        "videoId": "lhvclWtmjuE",
+        "title": "D1 Session 3A: How the Voices of Victims Can Counter Terrorism"
+      },
+      {
+        "videoId": "a9QZFVinQeE",
+        "title": "D1 Session 4A: From Online Harm to Operational Response"
+      },
+      {
+        "videoId": "5d-7qbzwJ6g",
+        "title": "D2 Plenary: Perspectives from the CT Coordinator"
+      },
+      {
+        "videoId": "IQ0PFSywTgA",
+        "title": "D2 Session 9A: Doing It For Themselves"
+      }
+    ],
     "program_url": "/symposium-programs/symposium-program-2026.pdf"
   },
   {
