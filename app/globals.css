@@ -15,7 +15,7 @@
 
   /* Site-wide content width: every page container, the navbar and the footer use
      `max-w-site`. Change this one value to widen/narrow the whole site. */
-  --container-site: 110rem; /* 1760px */
+  --container-site: 100rem; /* 1600px */
 }
 
 :root {

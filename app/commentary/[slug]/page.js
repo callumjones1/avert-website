@@ -89,10 +89,12 @@ export default async function CommentaryArticle({ params }) {
         </div>
       </div>
 
-      {/* Hero image */}
-      {article.hero_image && (
-        <div className="max-w-2xl mx-auto px-6 pt-10">
-          <div className="relative w-full h-64 md:h-80 overflow-hidden">
+      {/* Hero image + body: sit in the site-width container, left-aligned with
+          the title, with a readable max line length for the text. */}
+      <div className="max-w-site mx-auto px-6 py-12">
+       <div className="max-w-4xl">
+        {article.hero_image && (
+          <div className="relative w-full h-64 md:h-[26rem] overflow-hidden mb-10">
             <Image
               src={article.hero_image}
               alt={article.title}
@@ -101,13 +103,10 @@ export default async function CommentaryArticle({ params }) {
               unoptimized
             />
           </div>
-        </div>
-      )}
+        )}
 
-      {/* Article body */}
-      <div className="max-w-2xl mx-auto px-6 py-12">
         <div
-          className="prose-article"
+          className="prose-article text-lg"
           dangerouslySetInnerHTML={{ __html: bodyHtml }}
         />
         {article.original_url && (
@@ -122,6 +121,7 @@ export default async function CommentaryArticle({ params }) {
             </a>
           </div>
         )}
+       </div>
       </div>
 
       {/* More commentary */}
