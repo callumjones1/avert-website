@@ -23,14 +23,14 @@ export default async function SymposiumPage({ params }) {
     <>
       {sym.international_note && (
         <div className="bg-[#e8f5f0] border-b border-[#0c7c59]/20 px-6 py-3">
-          <p className="max-w-7xl mx-auto text-sm text-[#0a6b4d] font-sans">
+          <p className="max-w-site mx-auto text-sm text-[#0a6b4d] font-sans">
             <strong className="font-semibold">International submissions welcome:</strong>
             {' '}{sym.international_note}
           </p>
         </div>
       )}
       <div className="bg-[#0c7c59] text-white py-14 px-6">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-site mx-auto">
           <Link href="/events/symposiums" className="text-white/60 hover:text-white text-sm mb-6 inline-block font-sans transition-colors">← Symposiums</Link>
           {sym.location_notice ? (
             <div className="mt-4 mb-4 font-sans">
@@ -63,14 +63,14 @@ export default async function SymposiumPage({ params }) {
       </div>
 
       {sym.hero_image && (
-        <div className="max-w-7xl mx-auto px-6 pt-10">
+        <div className="max-w-site mx-auto px-6 pt-10">
           <div className="relative w-full h-64 md:h-80 overflow-hidden">
             <Image src={sym.hero_image} alt={sym.title} fill className="object-cover" unoptimized />
           </div>
         </div>
       )}
 
-      <div className="max-w-7xl mx-auto px-6 py-12 space-y-14">
+      <div className="max-w-site mx-auto px-6 py-12 space-y-14">
 
         {sym.registration_notice && (
           <section className="max-w-3xl bg-[#e8f5f0] border-l-4 border-[#0c7c59] px-6 py-5 space-y-3">

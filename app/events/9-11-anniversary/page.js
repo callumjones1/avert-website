@@ -242,7 +242,7 @@ export default function AnniversaryEventPage() {
   return (
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-site mx-auto">
           <Link href="/events/special-events" className="text-white/60 hover:text-white text-sm mb-6 inline-block font-sans transition-colors">← Special Events</Link>
           <p className="text-white/60 text-sm mt-4 mb-2 font-sans">{data.dates}</p>
           <h1 className="text-3xl md:text-4xl font-bold leading-tight mb-2">{data.title}</h1>
@@ -250,7 +250,7 @@ export default function AnniversaryEventPage() {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 pt-10">
+      <div className="max-w-site mx-auto px-6 pt-10">
         <div className="max-w-3xl">
           <Image
             src="/images/anniversary-2026/hero.jpg"
@@ -263,7 +263,7 @@ export default function AnniversaryEventPage() {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 py-12 space-y-16">
+      <div className="max-w-site mx-auto px-6 py-12 space-y-16">
 
         {/* Overview */}
         <section className="max-w-3xl space-y-8">

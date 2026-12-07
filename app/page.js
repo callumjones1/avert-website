@@ -91,7 +91,7 @@ export default function HomePage() {
     <>
       {/* Hero */}
       <section className="bg-[#0c7c59] text-white">
-        <div className="max-w-[1440px] mx-auto px-6 py-14 md:py-20 flex items-center gap-12 xl:gap-16">
+        <div className="max-w-site mx-auto px-6 py-14 md:py-20 flex items-center gap-12 xl:gap-16">
           <div className="flex-1 min-w-0">
             <LeaveNotice />
             <h1 className="text-4xl md:text-5xl lg:text-[3.5rem] font-bold leading-tight mb-5 font-sans">
@@ -143,7 +143,7 @@ export default function HomePage() {
       </section>
 
       {/* News & Events */}
-      <section className="max-w-[1440px] mx-auto px-6 py-16">
+      <section className="max-w-site mx-auto px-6 py-16">
         <div className="mb-8">
           <h2 className="text-3xl font-bold text-[#1a1a1a]">News & Events</h2>
           <div className="w-12 h-0.5 bg-[#0c7c59] mt-2" />
@@ -210,7 +210,7 @@ export default function HomePage() {
 
       {/* Commentary */}
       <section className="bg-[#f7f7f5] border-t border-[#e2e2dc]">
-        <div className="max-w-[1440px] mx-auto px-6 py-16">
+        <div className="max-w-site mx-auto px-6 py-16">
           <div className="flex items-baseline justify-between mb-8">
             <div>
               <h2 className="text-3xl font-bold text-[#1a1a1a]">Commentary</h2>
@@ -250,7 +250,7 @@ export default function HomePage() {
       </section>
 
       {/* Recent Webinars */}
-      <section className="max-w-[1440px] mx-auto px-6 py-16">
+      <section className="max-w-site mx-auto px-6 py-16">
         <div className="flex items-baseline justify-between mb-8">
           <div>
             <h2 className="text-3xl font-bold text-[#1a1a1a]">Recent Webinars</h2>

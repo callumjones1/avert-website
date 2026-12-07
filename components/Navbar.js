@@ -2,7 +2,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { useState, useRef, useEffect } from 'react'
-import { useRouter } from 'next/navigation'
+import { useRouter, usePathname } from 'next/navigation'
 
 const navItems = [
   {
@@ -58,12 +58,35 @@ export default function Navbar() {
   const [openDropdown, setOpenDropdown] = useState(null)
   const [searchOpen, setSearchOpen] = useState(false)
   const [searchQ, setSearchQ] = useState('')
+  const [mobileSection, setMobileSection] = useState(null)
   const searchInputRef = useRef(null)
   const router = useRouter()
+  const pathname = usePathname()
 
   useEffect(() => {
     if (searchOpen) searchInputRef.current?.focus()
   }, [searchOpen])
+
+  // Close the drawer on navigation.
+  useEffect(() => {
+    setMobileOpen(false)
+  }, [pathname])
+
+  // While the drawer is open: lock page scroll behind it, close on Escape,
+  // and open the section containing the current page.
+  useEffect(() => {
+    if (!mobileOpen) return
+    const current = navItems.find((it) => it.children?.some((c) => c.href === pathname))
+    setMobileSection(current?.label ?? null)
+    const prev = document.body.style.overflow
+    document.body.style.overflow = 'hidden'
+    const onKey = (e) => e.key === 'Escape' && setMobileOpen(false)
+    window.addEventListener('keydown', onKey)
+    return () => {
+      document.body.style.overflow = prev
+      window.removeEventListener('keydown', onKey)
+    }
+  }, [mobileOpen, pathname])
 
   function handleSearchSubmit(e) {
     e.preventDefault()
@@ -77,7 +100,7 @@ export default function Navbar() {
 
   return (
     <nav className="bg-[#0c7c59] text-white sticky top-0 z-50 shadow-md">
-      <div className="max-w-7xl mx-auto px-6 flex items-center justify-between h-16">
+      <div className="max-w-site mx-auto px-6 flex items-center justify-between h-16">
         {/* Left: logo */}
         <Link href="/" className="flex items-center flex-shrink-0">
           <Image
@@ -139,15 +162,13 @@ export default function Navbar() {
           </button>
 
           <button
-            className="xl:hidden text-white/80 hover:text-white"
-            onClick={() => setMobileOpen(!mobileOpen)}
-            aria-label="Toggle menu"
+            className="xl:hidden p-2 -mr-2 text-white/90 hover:text-white"
+            onClick={() => setMobileOpen(true)}
+            aria-label="Open menu"
+            aria-expanded={mobileOpen}
           >
-            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              {mobileOpen
-                ? <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-                : <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
-              }
+            <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
             </svg>
           </button>
         </div>{/* end right group */}
@@ -156,7 +177,7 @@ export default function Navbar() {
       {/* Desktop search dropdown — spans full width below the bar */}
       {searchOpen && (
         <div className="hidden xl:block bg-[#0a6b4d] border-t border-[#085c41]">
-          <form onSubmit={handleSearchSubmit} className="max-w-7xl mx-auto px-6 py-4 flex gap-0">
+          <form onSubmit={handleSearchSubmit} className="max-w-site mx-auto px-6 py-4 flex gap-0">
             <input
               ref={searchInputRef}
               type="search"
@@ -174,45 +195,97 @@ export default function Navbar() {
       )}
 
       {/* Mobile menu */}
-      {mobileOpen && (
-        <div className="xl:hidden bg-[#0a6b4d] border-t border-[#085c41]">
-          <form onSubmit={e => { e.preventDefault(); const q = searchQ.trim(); if (q) { router.push(`/search?q=${encodeURIComponent(q)}`); setMobileOpen(false); setSearchQ('') } }} className="flex px-6 py-3 gap-0">
-            <input
-              type="search"
-              value={searchQ}
-              onChange={e => setSearchQ(e.target.value)}
-              placeholder="Search…"
-              className="flex-1 border border-white/30 bg-white/10 px-3 py-2 text-white placeholder-white/60 focus:outline-none focus:border-white text-sm font-sans"
-            />
-            <button type="submit" className="bg-white/20 hover:bg-white/30 px-3 py-2 text-white" aria-label="Search">
-              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0z" />
+      {/* Mobile drawer: slides in from the right, scrolls independently,
+          sections collapse into an accordion. */}
+      <div
+        className={`xl:hidden fixed inset-0 z-[60] transition-opacity duration-200 ${mobileOpen ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}
+        aria-hidden={!mobileOpen}
+      >
+        <div className="absolute inset-0 bg-black/50" onClick={() => setMobileOpen(false)} />
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="Site menu"
+          className={`absolute top-0 right-0 h-full w-[88vw] max-w-sm bg-white text-[#1a1a1a] shadow-2xl flex flex-col transition-transform duration-300 ease-out ${mobileOpen ? 'translate-x-0' : 'translate-x-full'}`}
+        >
+          <div className="bg-[#0c7c59] h-16 px-5 flex items-center justify-between flex-shrink-0">
+            <span className="text-white font-semibold tracking-wide font-sans">Menu</span>
+            <button onClick={() => setMobileOpen(false)} className="p-2 -mr-2 text-white/90 hover:text-white" aria-label="Close menu">
+              <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
               </svg>
             </button>
-          </form>
-          {navItems.map((item) => (
-            <div key={item.label}>
-              <Link
-                href={item.href}
-                className="block px-6 py-3 text-base text-white/90 hover:text-white hover:bg-[#085c41] font-medium font-sans"
-                onClick={() => setMobileOpen(false)}
-              >
-                {item.label}
-              </Link>
-              {item.children?.map((child) => (
-                <Link
-                  key={child.href}
-                  href={child.href}
-                  className="block px-10 py-2 text-base text-white/70 hover:text-white hover:bg-[#085c41] font-sans"
-                  onClick={() => setMobileOpen(false)}
-                >
-                  {child.label}
-                </Link>
-              ))}
-            </div>
-          ))}
+          </div>
+
+          <div className="flex-1 overflow-y-auto overscroll-contain">
+            <form
+              onSubmit={e => { e.preventDefault(); const q = searchQ.trim(); if (q) { router.push(`/search?q=${encodeURIComponent(q)}`); setMobileOpen(false); setSearchQ('') } }}
+              className="flex p-5 border-b border-[#e2e2dc]"
+            >
+              <input
+                type="search"
+                value={searchQ}
+                onChange={e => setSearchQ(e.target.value)}
+                placeholder="Search…"
+                className="flex-1 min-w-0 border border-[#e2e2dc] bg-[#f7f7f5] px-3 py-2.5 text-[#1a1a1a] placeholder-[#999999] focus:outline-none focus:border-[#0c7c59] text-base font-sans"
+              />
+              <button type="submit" className="bg-[#0c7c59] hover:bg-[#0a6b4d] px-4 text-white" aria-label="Search">
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2.5}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 1 1 5 11a6 6 0 0 1 12 0z" />
+                </svg>
+              </button>
+            </form>
+
+            <ul className="pb-8">
+              {navItems.map((item) => {
+                const expanded = mobileSection === item.label
+                const active = pathname === item.href || item.children?.some((c) => c.href === pathname)
+                return (
+                  <li key={item.label} className="border-b border-[#e2e2dc]">
+                    {item.children ? (
+                      <>
+                        <button
+                          onClick={() => setMobileSection(expanded ? null : item.label)}
+                          aria-expanded={expanded}
+                          className={`w-full flex items-center justify-between px-5 py-4 text-lg font-semibold font-sans text-left ${active ? 'text-[#0c7c59]' : 'text-[#1a1a1a]'}`}
+                        >
+                          {item.label}
+                          <svg className={`w-5 h-5 text-[#717171] transition-transform duration-200 ${expanded ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}>
+                            <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+                          </svg>
+                        </button>
+                        {expanded && (
+                          <ul className="bg-[#f7f7f5] py-1">
+                            {item.children.map((child) => (
+                              <li key={child.href}>
+                                <Link
+                                  href={child.href}
+                                  onClick={() => setMobileOpen(false)}
+                                  className={`block pl-8 pr-5 py-3 text-base font-sans border-l-4 ${pathname === child.href ? 'border-[#0c7c59] text-[#0c7c59] font-semibold' : 'border-transparent text-[#2d2d2d]'}`}
+                                >
+                                  {child.label}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        )}
+                      </>
+                    ) : (
+                      <Link
+                        href={item.href}
+                        onClick={() => setMobileOpen(false)}
+                        className={`block px-5 py-4 text-lg font-semibold font-sans ${active ? 'text-[#0c7c59]' : 'text-[#1a1a1a]'}`}
+                      >
+                        {item.label}
+                      </Link>
+                    )}
+                  </li>
+                )
+              })}
+            </ul>
+          </div>
         </div>
-      )}
+      </div>
     </nav>
   )
 }

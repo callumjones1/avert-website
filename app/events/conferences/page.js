@@ -52,7 +52,7 @@ export default function ConferencesPage() {
   return (
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-site mx-auto">
           <Link href="/events" className="text-white/60 hover:text-white text-sm mb-6 inline-block font-sans">← Events</Link>
           <h1 className="text-4xl font-bold mb-3 mt-4">Past Conferences</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
@@ -62,7 +62,7 @@ export default function ConferencesPage() {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 py-14">
+      <div className="max-w-site mx-auto px-6 py-14">
         <div className="space-y-8">
           {conferences.map((conf, i) => (
             <div key={i} className="border border-[#e2e2dc] bg-white p-6 md:p-8">

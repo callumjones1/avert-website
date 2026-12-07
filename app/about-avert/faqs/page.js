@@ -66,14 +66,14 @@ export default function FaqsPage() {
   return (
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-site mx-auto">
           <Link href="/about-avert" className="text-white/60 hover:text-white text-sm mb-6 inline-block font-sans transition-colors">← About</Link>
           <h1 className="text-4xl font-bold mb-3 mt-4">Frequently Asked Questions</h1>
           <div className="w-12 h-0.5 bg-white/40" />
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 py-14">
+      <div className="max-w-site mx-auto px-6 py-14">
         <div className="max-w-4xl border-y border-[#e2e2dc] divide-y divide-[#e2e2dc]">
           {faqs.map((faq, i) => (
             <details key={i} className="group py-6" open={i === 0}>

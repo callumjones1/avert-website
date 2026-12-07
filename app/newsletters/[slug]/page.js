@@ -25,7 +25,7 @@ export default async function NewsletterPage({ params }) {
   return (
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-site mx-auto">
           <Link href="/newsletters" className="text-white/60 hover:text-white text-sm mb-6 inline-block transition-colors font-sans">
             ← Newsletters
           </Link>
@@ -34,7 +34,7 @@ export default async function NewsletterPage({ params }) {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 py-12">
+      <div className="max-w-site mx-auto px-6 py-12">
         <div
           className="max-w-3xl newsletter-body"
           dangerouslySetInnerHTML={{ __html: nl.body_html }}

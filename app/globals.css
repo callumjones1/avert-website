@@ -12,6 +12,10 @@
   --text-2xl: 1.625rem;   /* 26px (default 24) */
   --text-3xl: 2rem;       /* 32px (default 30) */
   --text-4xl: 2.375rem;   /* 38px (default 36) */
+
+  /* Site-wide content width: every page container, the navbar and the footer use
+     `max-w-site`. Change this one value to widen/narrow the whole site. */
+  --container-site: 110rem; /* 1760px */
 }
 
 :root {

@@ -27,7 +27,7 @@ export default async function NewsArticle({ params }) {
   return (
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-site mx-auto">
           <Link href="/news" className="text-white/60 hover:text-white text-sm mb-6 inline-block transition-colors font-sans">
             ← News
           </Link>
@@ -41,7 +41,7 @@ export default async function NewsArticle({ params }) {
       </div>
 
       {item.hero_image && (
-        <div className="max-w-7xl mx-auto px-6 pt-10">
+        <div className="max-w-site mx-auto px-6 pt-10">
           <div className="max-w-2xl">
             <Image
               src={item.hero_image}
@@ -55,7 +55,7 @@ export default async function NewsArticle({ params }) {
         </div>
       )}
 
-      <div className="max-w-7xl mx-auto px-6 py-12">
+      <div className="max-w-site mx-auto px-6 py-12">
         <div
           className="max-w-2xl prose-article"
           dangerouslySetInnerHTML={{ __html: item.body_html || '' }}
@@ -64,7 +64,7 @@ export default async function NewsArticle({ params }) {
 
       {related.length > 0 && (
         <div className="bg-[#f7f7f5] border-t border-[#e2e2dc]">
-          <div className="max-w-7xl mx-auto px-6 py-12">
+          <div className="max-w-site mx-auto px-6 py-12">
             <h2 className="text-lg font-bold text-[#1a1a1a] mb-6">More News</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {related.map((r) => (

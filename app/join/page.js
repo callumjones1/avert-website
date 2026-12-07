@@ -9,7 +9,7 @@ export default function JoinPage() {
   return (
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-site mx-auto">
           <h1 className="text-4xl font-bold mb-3">Join the Network</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
           <p className="text-white/80 max-w-2xl leading-relaxed">
@@ -18,7 +18,7 @@ export default function JoinPage() {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 py-14">
+      <div className="max-w-site mx-auto px-6 py-14">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-14">
 
           <div className="border border-[#e2e2dc] bg-white p-8 flex flex-col">

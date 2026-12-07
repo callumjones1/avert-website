@@ -6,7 +6,7 @@ export default function Footer() {
     <footer className="bg-[#1a1a1a] text-[#999999] mt-auto">
       {/* Newsletter */}
       <section id="newsletter" className="bg-[#0c7c59] text-white">
-        <div className="max-w-[1440px] mx-auto px-6 py-10 flex flex-col md:flex-row items-center gap-0 divide-y md:divide-y-0 md:divide-x divide-white/20">
+        <div className="max-w-site mx-auto px-6 py-10 flex flex-col md:flex-row items-center gap-0 divide-y md:divide-y-0 md:divide-x divide-white/20">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6 w-full md:w-auto md:flex-1 py-6 md:py-0 md:pr-10">
             <div>
               <h2 className="text-lg font-bold mb-1">Stay Informed</h2>
@@ -31,7 +31,7 @@ export default function Footer() {
         </div>
       </section>
 
-      <div className="max-w-7xl mx-auto px-6 py-12">
+      <div className="max-w-site mx-auto px-6 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
 
           {/* Brand */}

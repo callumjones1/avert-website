@@ -20,7 +20,7 @@ export default function ResourcesPage() {
   return (
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-site mx-auto">
           <h1 className="text-4xl font-bold mb-3">Resources</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
           <p className="text-white/80 max-w-2xl leading-relaxed">
@@ -29,7 +29,7 @@ export default function ResourcesPage() {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 py-14">
+      <div className="max-w-site mx-auto px-6 py-14">
         <p className="text-[#2d2d2d] leading-relaxed mb-10 max-w-3xl">
           In addition to AVERT's own{' '}
           <Link href="/publications" className="text-[#0c7c59] hover:underline">publications</Link>,

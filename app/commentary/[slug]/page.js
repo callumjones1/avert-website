@@ -56,7 +56,7 @@ export default async function CommentaryArticle({ params }) {
     <>
       {/* Header */}
       <div className="bg-[#0c7c59] text-white py-14 px-6">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-site mx-auto">
           <Link href="/commentary" className="text-white/60 hover:text-white text-sm mb-6 inline-block transition-colors font-sans">
             ← Commentary
           </Link>
@@ -127,7 +127,7 @@ export default async function CommentaryArticle({ params }) {
       {/* More commentary */}
       {related.length > 0 && (
         <div className="bg-[#f7f7f5] border-t border-[#e2e2dc]">
-          <div className="max-w-7xl mx-auto px-6 py-12">
+          <div className="max-w-site mx-auto px-6 py-12">
             <h2 className="text-lg font-bold text-[#1a1a1a] mb-6">More Commentary</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {related.map((a) => (

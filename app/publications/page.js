@@ -90,7 +90,7 @@ export default function PublicationsPage() {
   return (
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-site mx-auto">
           <h1 className="text-4xl font-bold mb-3">Publications</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
           <p className="text-lg text-white/80 max-w-2xl leading-relaxed">
@@ -99,7 +99,7 @@ export default function PublicationsPage() {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 py-14">
+      <div className="max-w-site mx-auto px-6 py-14">
         {/* Intro */}
         <p className="text-lg text-[#2d2d2d] leading-relaxed mb-10 max-w-3xl">
           AVERT members are strongly committed to the accessible dissemination of research findings and outcomes.

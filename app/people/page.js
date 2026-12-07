@@ -45,7 +45,7 @@ export default function PeoplePage() {
     <>
       {/* Header */}
       <div className="bg-[#0c7c59] text-white py-14 px-6">
-        <div className="max-w-7xl mx-auto">
+        <div className="max-w-site mx-auto">
           <h1 className="text-4xl font-bold mb-3">Our Researchers</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
           <p className="text-lg text-white/80 max-w-2xl leading-relaxed">
@@ -54,7 +54,7 @@ export default function PeoplePage() {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 py-10">
+      <div className="max-w-site mx-auto px-6 py-10">
         {/* Search and filter */}
         <div className="mb-6 flex flex-col md:flex-row gap-4">
           <input
