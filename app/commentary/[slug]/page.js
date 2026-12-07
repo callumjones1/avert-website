@@ -89,10 +89,10 @@ export default async function CommentaryArticle({ params }) {
         </div>
       </div>
 
-      {/* Hero image + body: sit in the site-width container, left-aligned with
-          the title, with a readable max line length for the text. */}
+      {/* Hero image + body: centred within the site-width container, with a
+          readable max line length for the text. */}
       <div className="max-w-site mx-auto px-6 py-12">
-       <div className="max-w-4xl">
+       <div className="max-w-4xl mx-auto">
         {article.hero_image && (
           <div className="relative w-full h-64 md:h-[26rem] overflow-hidden mb-10">
             <Image
