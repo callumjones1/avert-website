@@ -13,7 +13,7 @@ export async function generateMetadata({ params }) {
   if (!person) return {}
   return {
     title: person.name,
-    description: person.bio?.substring(0, 160),
+    description: person.bio?.replace(/\*/g, '').substring(0, 160),
   }
 }
 
@@ -32,12 +32,14 @@ const ROLE_COLOURS = {
   'Affiliate Member': 'bg-[#f3f3f3] text-[#717171]',
 }
 
-// Render bare URLs in bio text as links.
+// Render bare URLs in bio text as links, and *text* as italics (e.g. journal names).
 function linkify(text) {
-  return text.split(/(https?:\/\/[^\s<>]+[^\s<>.,;:!?)])/g).map((part, i) =>
+  return text.split(/(https?:\/\/[^\s<>]+[^\s<>.,;:!?)]|\*[^*\n]+\*)/g).map((part, i) =>
     /^https?:\/\//.test(part)
       ? <a key={i} href={part} target="_blank" rel="noopener noreferrer" className="break-all">{part}</a>
-      : part
+      : /^\*[^*]+\*$/.test(part)
+        ? <em key={i}>{part.slice(1, -1)}</em>
+        : part
   )
 }
 
