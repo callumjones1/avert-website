@@ -91,8 +91,8 @@ export default function HomePage() {
     <>
       {/* Hero */}
       <section className="bg-[#0c7c59] text-white">
-        <div className="max-w-[1440px] mx-auto px-6 py-14 md:py-20 flex items-center gap-12">
-          <div className="flex-1 max-w-3xl">
+        <div className="max-w-[1440px] mx-auto px-6 py-14 md:py-20 flex items-center gap-12 xl:gap-16">
+          <div className="flex-1 min-w-0">
             <LeaveNotice />
             <h1 className="text-4xl md:text-5xl lg:text-[3.5rem] font-bold leading-tight mb-5 font-sans">
               Addressing Violent Extremism and Radicalisation to Terrorism
@@ -100,7 +100,7 @@ export default function HomePage() {
             <div className="inline-block border border-white/40 text-white/90 text-sm font-semibold uppercase tracking-widest px-3 py-1.5 mb-6 font-sans">
               Research for the Public Good
             </div>
-            <p className="text-lg md:text-xl text-white/85 leading-relaxed mb-10 max-w-2xl">
+            <p className="text-lg md:text-xl text-white/85 leading-relaxed mb-10 max-w-4xl">
               AVERT brings together Australia's leading research experts in terrorism, radicalisation and violent extremism, in collaboration with international researchers, to produce evidence-based research that matters — for policy, practice and the public good.
             </p>
             <div className="flex flex-wrap gap-4 mb-8">
@@ -130,13 +130,13 @@ export default function HomePage() {
               </a>
             </div>
           </div>
-          <div className="hidden lg:flex flex-1 justify-center items-center">
+          <div className="hidden lg:flex flex-shrink-0 w-[280px] xl:w-[380px] justify-end items-center">
             <Image
               src="/AVERT_Mark_Inverse.png"
               alt="AVERT mark"
               width={420}
               height={420}
-              className="w-full max-w-[420px] opacity-90"
+              className="w-full opacity-90"
             />
           </div>
         </div>
