@@ -2797,7 +2797,7 @@
     "institution": "Georgia State University",
     "role": "Research Member",
     "research_areas": "Terrorism, violent extremism, political violence, forensic psychology",
-    "bio": "John Horgan is Distinguished University Professor at Georgia State University’s Department of Psychology where he directs the Violent Extremism Research Group (VERG). His research examines terrorist psychology. His books include The Psychology of Terrorism (now in its second edition and published in a dozen languages)\n, Divided We Stand: The Strategy and Psychology of Ireland’s Dissident Terrorists;\nand Walking Away from Terrorism. He is Editor-in-Chief of the journal Terrorism and Political Violence and serves on the Editorial Boards of several additional publications. He has held positions at the University of Massachusetts (Lowell), Penn State, University of St. Andrews, and University College, Cork. His research has been featured in such venues as The New York Times, Foreign Affairs, CNN, PBS, NPR, Rolling Stone Magazine, Nature, Scientific American, and the Chronicle of Higher Education. Horgan’s latest book, Terrorist Minds: The Psychology of Violent Extremism from al Qaeda to the Far Right was published by Columbia University Press in December 2023.",
+    "bio": "John Horgan is Distinguished University Professor at Georgia State University’s Department of Psychology where he directs the Violent Extremism Research Group (VERG). His research examines terrorist psychology. His books include The Psychology of Terrorism (now in its second edition and published in a dozen languages), Divided We Stand: The Strategy and Psychology of Ireland’s Dissident Terrorists, and Walking Away from Terrorism. He serves on the Editorial Boards of several publications. He has held positions at the University of Massachusetts (Lowell), Penn State, University of St. Andrews, and University College, Cork. His research has been featured in such venues as The New York Times, Foreign Affairs, CNN, PBS, NPR, Rolling Stone Magazine, Nature, Scientific American, and the Chronicle of Higher Education. Horgan’s latest book, Terrorist Minds: The Psychology of Violent Extremism from al Qaeda to the Far Right was published by Columbia University Press in December 2023.",
     "email": "jhorgan@gsu.edu",
     "headshot": "john-horgan.jpg",
     "image_url": "https://images.squarespace-cdn.com/content/v1/6155080406f6bc53e0ef6a1b/7a0049c1-fd41-41ca-8f37-30c2f05e701f/2018_Headshot_c_Meg_Buscema_for_Georgia_State_University-300x300.jpeg",
@@ -2885,8 +2885,27 @@
         "type": "Grants and Projects",
         "items": [
           {
-            "title": "January 2023 - September 2023: Training and Instruction. Georgia Emergency Management & Homeland Security Agency.",
-            "funder": "$62,168. | 2022 - 2024: Sustainable Exit Work: Interventions, Quality Assurance, and Training for Practitioners with Lived Experience, sponsored by the Department of Homeland Security Targeted Violence and Terrorism Prevention Grant Program, Co-PI with Myrieme Churchill, Parents for Peace. | $749,546. | 2020 - 2022: Text-Enabled Gatekeeper Intervention Help Line Referral System, and a Psychological and Behavioral Analysis of the Roots and Evolution of Male Supremacy and the Incel Rebellion. Funded by DHS Science and Technology Directorate. | $466,850 | Extended 2022 - 2023, $698,281. | Extended, 2023 - 2025, $652,474. | 2020 - 2022: VACCINE-RED: Validating the Adaptable Capacity of Communicative Inoculation to Neutralize the Effects of Right-wing Extremist Disinformation, sponsored by the Department of Homeland Security Targeted Violence and Terrorism Prevention Initiative, Co-PI with Dr. Kurt Braddock, American University. | $568,613. | 2019 - 2022: Operation 250: An Evaluation of a Primary Prevention Campaign Focused on Online Safety and Risk Assessment, sponsored by the National Institute of Justice, Co-PI with Neil Shortland, University of Massachusetts Lowell.  $1.029m."
+            "title": "Training and Instruction",
+            "funder": "Georgia Emergency Management & Homeland Security Agency | January–September 2023 · $62,168"
+          },
+          {
+            "title": "Sustainable Exit Work: Interventions, Quality Assurance, and Training for Practitioners with Lived Experience",
+            "funder": "Department of Homeland Security, Targeted Violence and Terrorism Prevention Grant Program | 2022–2024 · $749,546",
+            "authors": "Co-PI with Myrieme Churchill, Parents for Peace"
+          },
+          {
+            "title": "Text-Enabled Gatekeeper Intervention Help Line Referral System, and a Psychological and Behavioral Analysis of the Roots and Evolution of Male Supremacy and the Incel Rebellion",
+            "funder": "DHS Science and Technology Directorate | 2020–2022 · $466,850 | Extended 2022–2023 · $698,281 | Extended 2023–2025 · $652,474"
+          },
+          {
+            "title": "VACCINE-RED: Validating the Adaptable Capacity of Communicative Inoculation to Neutralize the Effects of Right-wing Extremist Disinformation",
+            "funder": "Department of Homeland Security, Targeted Violence and Terrorism Prevention Initiative | 2020–2022 · $568,613",
+            "authors": "Co-PI with Dr Kurt Braddock, American University"
+          },
+          {
+            "title": "Operation 250: An Evaluation of a Primary Prevention Campaign Focused on Online Safety and Risk Assessment",
+            "funder": "National Institute of Justice | 2019–2022 · $1.029m",
+            "authors": "Co-PI with Neil Shortland, University of Massachusetts Lowell"
           }
         ]
       }
