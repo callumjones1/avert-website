@@ -3026,10 +3026,10 @@
     "slug": "julie-chernov-hwang",
     "name": "Associate Professor Julie Chernov Hwang",
     "title": "Associate Professor Julie Chernov Hwang, Associate Professor of Political Science and International Relations",
-    "institution": "Goucher Colllege",
+    "institution": "Goucher College",
     "role": "Research Member",
     "research_areas": "",
-    "bio": "Julie Chernov Hwang is an associate professor of political science and international relations at Goucher College.  She is the recipient of the Harry Frank Guggenheim Distinguished Scholar Award (2023-2024) where she will study how terror cells are constructed.  She is the author of Becoming Jihadis: Radicalization and Commitment in Southeast Asia (Oxford University Press, 2023);\nWhy Terrorists Quit: The Disengagement of Indonesian Jihadists (Cornell University Press, 2018);\nPeaceful Islamist Mobilization in the Muslim World: What Went Right, (Palgrave Press, 2009); and the co-editor of Islamist Parties and Political Normalization in the Muslim World (University of Pennsylvania Press, 2014).\nHer articles have been published in Political Psychology, Studies in Conflict and Terrorism, Terrorism and Political Violence, Asian Survey, Asian Security, Contemporary Southeast Asia, Asia-Pacific Issues, Southeast Asia Research, Nationalism and Ethnic Politics, Foreign Policy, The Washington Post, RSIS Commentaries, CTC Sentinel, the Middle East-Asia Project, and Lawfare.\nHer current research explores the construction of terrorist cells; the role of training camps in the construction of Southeast Asian terrorist networks; the role of formers in multi-sectoral P/CVE programming; and how we can best measure progress in deradicalization.",
+    "bio": "Julie Chernov Hwang is an associate professor of political science and international relations at Goucher College. She is the recipient of the Harry Frank Guggenheim Distinguished Scholar Award (2023-2024) where she will study how terror cells are constructed. She is the author of Becoming Jihadis: Radicalization and Commitment in Southeast Asia (Oxford University Press, 2023); Why Terrorists Quit: The Disengagement of Indonesian Jihadists (Cornell University Press, 2018); Peaceful Islamist Mobilization in the Muslim World: What Went Right, (Palgrave Press, 2009); and the co-editor of Islamist Parties and Political Normalization in the Muslim World (University of Pennsylvania Press, 2014).\nHer articles have been published in Political Psychology, Studies in Conflict and Terrorism, Terrorism and Political Violence, Asian Survey, Asian Security, Contemporary Southeast Asia, Asia-Pacific Issues, Southeast Asia Research, Nationalism and Ethnic Politics, Foreign Policy, The Washington Post, RSIS Commentaries, CTC Sentinel, the Middle East-Asia Project, and Lawfare.\nHer current research explores the construction of terrorist cells; the role of training camps in the construction of Southeast Asian terrorist networks; the role of formers in multi-sectoral P/CVE programming; and how we can best measure progress in deradicalization.",
     "email": "Julie.ChernovHwang@goucher.edu",
     "headshot": "julie-chernov-hwang.jpg",
     "image_url": "https://images.squarespace-cdn.com/content/v1/6155080406f6bc53e0ef6a1b/9b478f1c-6fe5-43e0-9b79-cf763af6e3fb/Julie.jpg",
@@ -3162,7 +3162,144 @@
     "email": "callum.jones@deakin.edu.au",
     "headshot": "callum-d-jones.jpg",
     "image_url": "https://images.squarespace-cdn.com/content/v1/6155080406f6bc53e0ef6a1b/91bd4b49-89e7-47d0-aac3-59535f4885cd/Picture5.png",
-    "publications": []
+    "publications": [
+      {
+        "type": "Books",
+        "items": [
+          {
+            "title": "Global Heating and the Australian Far Right (2023)",
+            "authors": "Richards I, Brinn G and Jones C",
+            "in": "Routledge",
+            "url": "https://doi.org/10.4324/9781003325437"
+          }
+        ]
+      },
+      {
+        "type": "Journal Articles",
+        "items": [
+          {
+            "title": "What Does the Non-Party Sector Think About Far-Right Political Parties? Understanding the Place of Parties in the Australian Far Right (2026)",
+            "authors": "Richards I, Jones C, McSwiney J and Sengul K",
+            "in": "Political Studies, 74(3), 1230–1250",
+            "url": "https://doi.org/10.1177/00323217251360526"
+          },
+          {
+            "title": "Environmental imagery, far-right ideologies, and the conflict-peace-climate nexus in Europe (2026)",
+            "authors": "Richards I and Jones C",
+            "in": "Conflict, Security & Development",
+            "url": "https://doi.org/10.1080/14678802.2026.2725261"
+          },
+          {
+            "title": "Neoliberal capitalism and the political aesthetics of tradwife imagery (2026)",
+            "authors": "Richards I, Jones C and Trott V",
+            "in": "Distinktion: Journal of Social Theory, 27(1), 102–117",
+            "url": "https://doi.org/10.1080/1600910X.2025.2550259"
+          },
+          {
+            "title": "Organize and Fight (Online): Assessing the Discursive Extremism of Anti-Lockdown Groups in Australia (2026)",
+            "authors": "Pond P, Jones C and Doyle K",
+            "in": "Terrorism and Political Violence, 38(1), 54–70",
+            "url": "https://doi.org/10.1080/09546553.2024.2397646"
+          },
+          {
+            "title": "Beyond the Clickbait: Analysing the Masculinist Ideology in Andrew Tate’s Online Written Discourses (2025)",
+            "authors": "Roberts S, Jones C, Nicholas L, Wescott S and Maloney M",
+            "in": "Cultural Sociology",
+            "url": "https://doi.org/10.1177/17499755241307414"
+          },
+          {
+            "title": "Eco-Fascism Online: Conceptualizing Far-Right Actors’ Response to Climate Change on Stormfront (2025)",
+            "authors": "Richards I, Jones C and Brinn G",
+            "in": "Studies in Conflict & Terrorism, 48(9), 982–1008",
+            "url": "https://doi.org/10.1080/1057610X.2022.2156036"
+          },
+          {
+            "title": "White Warriors and Weak Women: Identifying Central Discourses of Masculinity in Neo-Nazi Telegram Channels (2024)",
+            "authors": "Jones C, Roberts S and Robards B",
+            "in": "Studies in Conflict & Terrorism",
+            "url": "https://doi.org/10.1080/1057610X.2024.2318813"
+          },
+          {
+            "title": "“I Can Choose to be a Good Man Even if I Got a Raw Deal”: Neoliberal Heteromasculinity as Manosphere Counter Narrative in r/Stoicism (2024)",
+            "authors": "Maloney M, Jones C and Roberts S",
+            "in": "Social Media + Society, 10(3)",
+            "url": "https://doi.org/10.1177/20563051241274677"
+          },
+          {
+            "title": "‘How do I become blue pilled?’: Masculine ontological insecurity on 4chan’s advice board (2024)",
+            "authors": "Maloney M, Roberts S and Jones C",
+            "in": "New Media & Society, 26(6), 3307–3326",
+            "url": "https://doi.org/10.1177/14614448221103124"
+          },
+          {
+            "title": "‘We the people, not the sheeple’: QAnon and the transnational mobilisation of millennialist far-right conspiracy theories (2023)",
+            "authors": "Jones C",
+            "in": "First Monday, 28(3)",
+            "url": "https://doi.org/10.5210/fm.v28i3.12854"
+          },
+          {
+            "title": "Political philosophy and Australian far-right media: A critical discourse analysis of The Unshackled and XYZ (2021)",
+            "authors": "Richards I, Rae M, Vergani M and Jones C",
+            "in": "Thesis Eleven, 163(1), 103–130",
+            "url": "https://doi.org/10.1177/07255136211008605"
+          },
+          {
+            "title": "Sluts and soyboys: MGTOW and the production of misogynistic online harassment (2020)",
+            "authors": "Jones C, Trott V and Wright S",
+            "in": "New Media & Society, 22(10), 1903–1921",
+            "url": "https://doi.org/10.1177/1461444819887141"
+          },
+          {
+            "title": "‘The pussy ain’t worth it, bro’: assessing the discourse and structure of MGTOW (2020)",
+            "authors": "Wright S, Trott V and Jones C",
+            "in": "Information, Communication & Society, 23(6), 908–925",
+            "url": "https://doi.org/10.1080/1369118X.2020.1751867"
+          }
+        ]
+      },
+      {
+        "type": "Book Chapters",
+        "items": [
+          {
+            "title": "Gendered Environmental Propaganda: The Evolution of Far Right Political Messaging in Australia and New Zealand (2026)",
+            "authors": "Richards I and Jones C",
+            "in": "Propaganda Studies in Criminology",
+            "editors": "Springer, 105–135",
+            "url": "https://doi.org/10.1007/978-3-032-10296-6_5"
+          },
+          {
+            "title": "Harmful Visual Humour on Far-Right Social Media: Generative Artificial Intelligence (AI) and Reactionary Memes (2026)",
+            "authors": "Sengul K, Richards I, Jones C et al.",
+            "in": "Routledge Companion to Social Media and Politics (2nd ed.)",
+            "editors": "Routledge, 367–382",
+            "url": "https://doi.org/10.4324/9781003359524-26"
+          },
+          {
+            "title": "Far-right Identitarianism in Australia (2023)",
+            "authors": "Richards I and Jones C",
+            "in": "Global Identitarianism",
+            "editors": "Zúquete JP et al. (eds.), Routledge",
+            "url": "https://doi.org/10.4324/9781003197607-17"
+          },
+          {
+            "title": "Quillette, classical liberalism, and the international New Right (2021)",
+            "authors": "Richards I and Jones C",
+            "in": "Contemporary Far-Right Thinkers and the Future of Liberal Democracy",
+            "editors": "McAdams AJ and Castrillon A (eds.), Routledge, 121–148",
+            "url": "https://doi.org/10.4324/9781003105176-10"
+          }
+        ]
+      },
+      {
+        "type": "Grants and Projects",
+        "items": [
+          {
+            "title": "Mapping anti-authority extremism: developing and applying a typology-driven AI classification model",
+            "funder": "Office of National Intelligence, National Intelligence Postdoctoral Grant | December 2026–December 2028 · $364,733.10"
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "sissel-haugdal-jore",
