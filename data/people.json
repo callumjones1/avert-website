@@ -3371,14 +3371,48 @@
     "institution": "University of Queensland",
     "role": "Executive Committee",
     "research_areas": "Identity; Decision-making; Social influence; Group norms; (De)radicalisation.",
-    "bio": "Winnifred R. Louis (PhD McGill, 2001) is a Professor in Psychology at the University of Queensland. She has published over 140 scholarly publications, and her research examines how identity and norms influence social decision-making. She has studied this broad topic in contexts from political violence and terrorism to health to environmental choices.",
+    "bio": "Winnifred R. Louis (PhD McGill, 2001) is a Professor in Psychology at the University of Queensland. She has published over 200 scholarly publications, and her research examines how identity and norms influence social decision-making. She has studied this broad topic in contexts from political violence and terrorism to health to environmental choices.",
     "email": "w.louis@psy.uq.edu.au",
     "headshot": "winnifred-louis.jpg",
     "image_url": "https://images.squarespace-cdn.com/content/v1/6155080406f6bc53e0ef6a1b/1638834598532-3K0D7D07NN9I7UWK3NSG/wlouis+0620+orig.jpg",
     "publications": [
       {
+        "type": "Books",
+        "items": [
+          {
+            "title": "The psychology of system change and resistance to change: A new psychology of intergroup relations (2025)",
+            "authors": "Louis, W. R., Chonu, G. K., Minto, K., & Wibisono, S.",
+            "in": "Cambridge University Press",
+            "url": "https://doi.org/10.1017/9781009603980"
+          }
+        ]
+      },
+      {
         "type": "Journal Articles",
         "items": [
+          {
+            "title": "Far-right movements in the Western world: How media exposure relates to normative beliefs and attitudes toward the far-right (2025)",
+            "authors": "Selvanathan, H. P., Leidner, B., Syropoulos, S., Louis, W., Adelman, L., Baka, A., Bauer, C., Blikmans, M., Becker, M., Beran, E., Bilewicz, M., Chekroun, P., Greitemeyer, T., Hannover, B., Jasinskaja-Lahti, I., Li, M., Lindholm, T., Mros, T., Paladino, M. P., Papadopoulou, M., Rovenpor, D. R., Sadus, K., Vaes, J., van Hiel, A., & van Zomeren, M.",
+            "in": "Group Processes & Intergroup Relations, 13684302241309554"
+          },
+          {
+            "title": "Patterns of New Order Torture: Initial Findings from the Indonesia Torture Mapping (IndoTorM) Dataset (2024)",
+            "authors": "Pohlman, A., Wibisono, S., Casey, M., Pohlman, C. L., & Louis, W. R.",
+            "in": "Indonesia, 117(1), 59–88",
+            "url": "https://doi.org/10.1353/ind.2024.a926786"
+          },
+          {
+            "title": "A theoretical model of victimization, perpetration, and denial in mass atrocities: Case studies from Indonesia, Cambodia, East Timor, and Myanmar (2024)",
+            "authors": "Putra, I.E., Rufaedah, A., Thontowi, H. B., Pohlman, A., & Louis, W. R.",
+            "in": "Personality and Social Psychology Review, 28(4), 398–426",
+            "url": "https://journals.sagepub.com/doi/epub/10.1177/10888683241239097"
+          },
+          {
+            "title": "The digital augmentation of extremism: Reviewing and guiding online extremism research from a sociotechnical perspective (2024)",
+            "authors": "Risius, M., Blasiak, K.M., Wibisono, S., & Louis, W. R.",
+            "in": "Information Systems Journal, 34, 931–963",
+            "url": "https://onlinelibrary.wiley.com/doi/epdf/10.1111/isj.12454"
+          },
           {
             "title": "The criminalization of climate change protest (2023)",
             "authors": "Gulliver, R.E., Banks, R., Fielding, K.S., and Louis, W. R."
@@ -3390,10 +3424,6 @@
           {
             "title": "Political distrust, perceived threat, and intentions to engage in collective action: A mixed-methods study (2023)",
             "authors": "Gulliver, R., Chan, C.S., Tam, K.Y.Y., Lau, I.S.K., Hong, Y.Y., & Louis, W.R."
-          },
-          {
-            "title": "The digital augmentation of extremism: Reviewing and guiding online extremism research from a sociotechnical perspective (2023)",
-            "authors": "Risius, M., Blasiak, K.M., Wibisono, S., & Louis, W. R."
           },
           {
             "title": "Normative and non-normative collective action facing repression in a democratic context: a mixed study in a Chilean social movement (2023)",
@@ -3428,6 +3458,11 @@
       {
         "type": "Grants and Projects",
         "items": [
+          {
+            "title": "From conspiracy to extremism: Biased thinking and social influence in a post-truth world",
+            "authors": "Prof. Emma Thomas, Mengbin Ye, Winnifred R. Louis, Simon Angus, Ryan Balzan",
+            "funder": "ARC Office of National Intelligence – National Intelligence and Security Discovery Research Grants, 2024–2027"
+          },
           {
             "title": "‘The effect of unconventional advocates on public support for climate policy’",
             "authors": "Dr Rebecca Colvin; Professor Winnifred Louis; Professor Kelly Fielding",
@@ -3691,11 +3726,11 @@
   {
     "slug": "kristina-murphy",
     "name": "Professor Kristina Murphy",
-    "title": "Professor Kristina Murphy, Professor of Criminology and ARC Futures Fellow",
+    "title": "Professor Kristina Murphy, Professor of Criminology",
     "institution": "Griffith University",
     "role": "Research Member",
     "research_areas": "Policing and procedural justice; Counter-terrorism; Conspiracy theories; Anti-government sentiment; Extremism.",
-    "bio": "Kristina Murphy is an Australian Research Council Future Fellow (2018-2023) and Professor of Criminology at Griffith University. She joined Griffith University in 2011, having previously worked at Deakin University and the Australian National University. She received her PhD in psychology from ANU in 2002.\nKristina's research integrates social psychological theory with criminology theories to understand why people defy or comply with authorities and their decisions and laws. She is widely recognised for her research on procedural justice. Kristina has studied procedural justice across many regulatory contexts, including applying her work to study: (a) public defiance and non-compliance toward COVID-19 restrictions; (b) to understand Muslims' willingness to engage with police in collaborative counter-terrorism approaches; and  (c) to understand why immigrants and ethnic minorities distrust and disengage from police. She has also recently examined the link between conspiracy theory beliefs and illegal behaviour, and is extending this work to the study of conspiracy-fueled extremism.\nKristina has been awarded numerous research grants and consultancies. Most recently she was the recipient of a prestigious Australian Research Council Future Fellowship (>AUD$1 million) to examine how police can best strengthen relationships with Australia's Muslim community to prevent Islamist radicalisation and terrorism.  In 2022, Kristina was named in the Asian Journal of Criminology as the world's most highly cited and influential female criminologist of the past 5 years. For more information about Kristina and her work see here.",
+    "bio": "Kristina Murphy is a Professor of Criminology and former Australian Research Council Future Fellow (2019-2023) at Griffith University. She joined Griffith University in 2011, having previously worked at Deakin University and the Australian National University. She received her PhD in psychology from ANU in 2002.\nKristina's research integrates social psychological theory with criminology theories to understand why people defy or comply with authorities and their decisions and laws. Kristina is an international leader in procedural justice, legitimacy and trust scholarship whose research has fundamentally advanced understanding of why people cooperate with, or resist, authorities. For 24 years, she has examined how the fairness with which authorities exercise power shapes trust, institutional legitimacy and compliance, and how experiences of injustice can generate disengagement, defiance and extremism. Her work has made a distinctive contribution by moving procedural justice scholarship beyond its traditional focus on policing and courts to demonstrate its relevance across diverse governance contexts, including corrections, taxation, public health, and counter-terrorism.\nHer current research projects explore: 1) the link between grievance, conspiracy theory beliefs and illegal behaviour, and she has extended this work to the study of conspiracy-fueled extremism; and 2) emerging threats posed by the Sovereign Citizen movement and anti-government extremism in Australia.\nKristina has been awarded numerous research grants and consultancies, including 7 Australian Research Council Discovery Grants, a prestigious Australian Research Council Future Fellowship, and most recently an Office of National Intelligence Discovery Grant. For more information about Kristina and her work see https://experts.griffith.edu.au/18817-kristina-murphy",
     "email": "t.murphy@griffith.edu.au",
     "headshot": "kristina-murphy.jpg",
     "image_url": "https://images.squarespace-cdn.com/content/v1/6155080406f6bc53e0ef6a1b/1645132514302-TKFN2VEAEY0KHO8RSXT4/Tina+Murphy+photo.jpg",
@@ -3761,6 +3796,10 @@
         "type": "Books",
         "items": [
           {
+            "title": "Democracy Strikes Back: Understanding and Countering the Rise of the Far-Right (2024)",
+            "authors": "Peucker M"
+          },
+          {
             "title": "The Far-Right in Contemporary Australia (2019)",
             "authors": "Peucker M and Smith D (eds.)"
           }
@@ -3769,6 +3808,11 @@
       {
         "type": "Journal Articles",
         "items": [
+          {
+            "title": "Masculinities, Citizenship and Right-Wing Populism in Australia (2025)",
+            "authors": "Nilan P, Roose J, Turner B and Peucker M",
+            "in": "Journal of Intercultural Studies, 46(6), 978–995"
+          },
           {
             "title": "Alternative epistemology in far-right anti-publics: a qualitative study of Australian activists (2023)",
             "authors": "Peucker M and Spaaj R"
@@ -3788,6 +3832,23 @@
           {
             "title": "Not a Monolithic Movement: The Diverse and Shifting Messaging of Australia’s Far-Right, The Far-Right in Contemporary Australia (2019)",
             "authors": "Peucker M, Smith D and Iqbal M"
+          }
+        ]
+      },
+      {
+        "type": "Book Chapters",
+        "items": [
+          {
+            "title": "Far-left Violent Extremism (2026)",
+            "authors": "Peucker M",
+            "in": "Routledge Handbook of Online Violent Extremism",
+            "editors": "Lakhani S, MacDonald S, Droogan J & Khalil L (eds.), Routledge"
+          },
+          {
+            "title": "Left-wing radicalism in Australia: The complexities of the radical left’s (non)violent struggle against fascism (2024)",
+            "authors": "Peucker M, Droogan J and Holmes S",
+            "in": "Routledge Handbook on Non-violent Extremism",
+            "editors": "Orofino E & Allchorn W (eds.), Routledge"
           }
         ]
       },
@@ -3815,6 +3876,18 @@
       {
         "type": "Grants and Projects",
         "items": [
+          {
+            "title": "Understanding and enhancing CVE capacity in Victorian rural-regional communities",
+            "funder": "Victorian Department of Justice and Community Safety (CVESC), 2024–2025"
+          },
+          {
+            "title": "The use of media baiting strategies by hate groups and extremists",
+            "funder": "New South Wales Premier’s Department, 2025–2026"
+          },
+          {
+            "title": "Disrupting Disinformation Ecologies",
+            "funder": "Department of Home Affairs, 2025–2026"
+          },
           {
             "title": "‘Far Right in Australia: Intellectuals, Masculinity and Citizenship’",
             "funder": "ARC 2020 - 2023"

@@ -6,8 +6,9 @@ const faqs = [
   {
     q: 'What kind of research do AVERT members conduct?',
     body: [
-      'We research a wide array of topics related to terrorism, radicalisation, extremism and violent extremism, focusing on three core challenges:',
+      'We research a wide array of topics related to terrorism, radicalisation, extremism and violent extremism, focusing on four core challenges:',
       [
+        'What drives people to radicalise towards violent extremism? This includes basic research into the causes and pathways of radicalisation, independent of any intervention.',
         'How can we reduce the appeal and take-up of violent extremism before people engage?',
         'How can we divert those already on pathways to extremist violence, and support them to deradicalise?',
         'What are the best ways to disengage actors who have already committed to violent extremist action?',
@@ -46,6 +47,13 @@ const faqs = [
     ],
   },
   {
+    q: 'How can members share commentary, news or opportunities on the website?',
+    body: [
+      'AVERT members are encouraged to share their commentary pieces (for example, articles in The Conversation), news, grant and project successes, and opportunities with the Network.',
+      'Please send items to adi-avert@deakin.edu.au with a link to the original publication or details of the opportunity, and we will add them to the website.',
+    ],
+  },
+  {
     q: 'How can I contact an AVERT member or expert?',
     body: [
       'AVERT is happy to connect members of the public and media with our research members. If you are seeking research expertise on a particular topic, please email us at adi-avert@deakin.edu.au.',
@@ -66,11 +74,14 @@ export default function FaqsPage() {
       </div>
 
       <div className="max-w-7xl mx-auto px-6 py-14">
-        <div className="max-w-3xl space-y-0 divide-y divide-[#e2e2dc]">
+        <div className="max-w-4xl border-y border-[#e2e2dc] divide-y divide-[#e2e2dc]">
           {faqs.map((faq, i) => (
-            <div key={i} className="py-10 first:pt-0">
-              <h2 className="text-lg font-bold text-[#1a1a1a] mb-4 leading-snug">{faq.q}</h2>
-              <div className="space-y-3 text-[#2d2d2d] leading-relaxed">
+            <details key={i} className="group py-6" open={i === 0}>
+              <summary className="flex items-start justify-between gap-6 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+                <h2 className="text-xl font-bold text-[#1a1a1a] leading-snug group-hover:text-[#0c7c59] transition-colors">{faq.q}</h2>
+                <span className="flex-shrink-0 text-2xl leading-none text-[#0c7c59] transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+              </summary>
+              <div className="space-y-3 text-lg text-[#2d2d2d] leading-relaxed mt-4">
                 {faq.body.map((item, j) =>
                   Array.isArray(item) ? (
                     <ul key={j} className="space-y-1.5 pl-1">
@@ -86,13 +97,13 @@ export default function FaqsPage() {
                   )
                 )}
               </div>
-            </div>
+            </details>
           ))}
         </div>
 
-        <div className="max-w-3xl mt-6 bg-[#f7f7f5] border border-[#e2e2dc] p-8">
-          <h3 className="font-bold text-[#1a1a1a] mb-3">Still have questions?</h3>
-          <p className="text-[#2d2d2d] text-sm leading-relaxed mb-4">
+        <div className="max-w-4xl mt-10 bg-[#f7f7f5] border border-[#e2e2dc] p-8">
+          <h3 className="text-xl font-bold text-[#1a1a1a] mb-3">Still have questions?</h3>
+          <p className="text-[#2d2d2d] text-base leading-relaxed mb-4">
             Get in touch with the AVERT team at{' '}
             <a href="mailto:adi-avert@deakin.edu.au" className="text-[#0c7c59] hover:underline">
               adi-avert@deakin.edu.au

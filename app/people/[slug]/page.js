@@ -32,6 +32,41 @@ const ROLE_COLOURS = {
   'Affiliate Member': 'bg-[#f3f3f3] text-[#717171]',
 }
 
+// Render bare URLs in bio text as links.
+function linkify(text) {
+  return text.split(/(https?:\/\/[^\s<>]+[^\s<>.,;:!?)])/g).map((part, i) =>
+    /^https?:\/\//.test(part)
+      ? <a key={i} href={part} target="_blank" rel="noopener noreferrer" className="break-all">{part}</a>
+      : part
+  )
+}
+
+// Grant titles were scraped with wrapping curly quotes; funder fields sometimes
+// hold several grants joined with " | " — show each segment on its own line.
+function stripQuotes(s) {
+  return s.replace(/^[\s“"‘']+|[\s”"’']+$/g, '')
+}
+
+function GrantsList({ items }) {
+  return (
+    <ul className="space-y-5">
+      {items.map((item, i) => (
+        <li key={i} className="border-l-2 border-[#0c7c59]/30 pl-4">
+          <p className="font-medium text-[#1a1a1a] leading-snug">{stripQuotes(item.title)}</p>
+          {item.funder && (
+            <div className="mt-1 text-sm text-[#5a5a5a] leading-relaxed space-y-0.5">
+              {item.funder.split(/\s*\|\s*/).filter(Boolean).map((seg, j) => <p key={j}>{seg}</p>)}
+            </div>
+          )}
+          {item.authors && (
+            <p className="mt-1 text-sm text-[#717171] leading-snug">{item.authors}</p>
+          )}
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 function Publications({ sections }) {
   if (!sections || sections.length === 0) return null
 
@@ -43,6 +78,7 @@ function Publications({ sections }) {
           <h3 className="text-sm font-semibold uppercase tracking-widest text-[#717171] mb-3 font-sans">
             {section.type}
           </h3>
+          {/grant/i.test(section.type) ? <GrantsList items={section.items} /> : (
           <table className="w-full text-base border-collapse">
             <tbody>
               {section.items.map((item, i) => (
@@ -55,7 +91,7 @@ function Publications({ sections }) {
                     )}
                     {item.in && (
                       <span className="block text-sm text-[#717171] mt-0.5">
-                        in <em>{item.in}</em>
+                        {item.editors ? 'in ' : ''}<em>{item.in}</em>
                         {item.editors ? `, ${item.editors}` : ''}
                       </span>
                     )}
@@ -70,6 +106,7 @@ function Publications({ sections }) {
               ))}
             </tbody>
           </table>
+          )}
         </div>
       ))}
     </div>
@@ -173,7 +210,7 @@ export default async function PersonPage({ params }) {
             {bioParagraphs.length > 0 ? (
               <div className="prose-article text-lg text-[#2d2d2d]">
                 {bioParagraphs.map((para, i) => (
-                  <p key={i} className="mb-4 leading-relaxed">{para}</p>
+                  <p key={i} className="mb-4 leading-relaxed">{linkify(para)}</p>
                 ))}
               </div>
             ) : (

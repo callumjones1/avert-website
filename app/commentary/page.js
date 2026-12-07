@@ -13,8 +13,12 @@ export default function CommentaryPage() {
         <div className="max-w-7xl mx-auto">
           <h1 className="text-4xl font-bold mb-3">Commentary</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
-          <p className="text-white/80 max-w-2xl leading-relaxed">
+          <p className="text-lg text-white/80 max-w-2xl leading-relaxed">
             Expert analysis and public commentary from AVERT researchers on terrorism, radicalisation, and violent extremism — translating research for broader audiences.
+          </p>
+          <p className="text-base text-white/80 max-w-2xl leading-relaxed mt-4">
+            AVERT members: to have your commentary featured here, email a link to{' '}
+            <a href="mailto:adi-avert@deakin.edu.au" className="text-white underline underline-offset-2 hover:text-white/90">adi-avert@deakin.edu.au</a>.
           </p>
         </div>
       </div>

@@ -94,7 +94,7 @@ export default function Navbar() {
         <div className="flex items-center gap-2">
           {/* Desktop nav — right-aligned */}
           <div className="hidden xl:flex items-center">
-            {navItems.map((item) => (
+            {navItems.map((item, idx) => (
             <div
               key={item.label}
               className="relative"
@@ -111,7 +111,7 @@ export default function Navbar() {
                 )}
               </Link>
               {item.children && openDropdown === item.label && (
-                <div className="absolute top-full left-0 bg-white min-w-52 py-1 shadow-xl border border-[#eeeeee]">
+                <div className={`absolute top-full ${idx >= navItems.length - 2 ? 'right-0' : 'left-0'} bg-white min-w-56 py-1 shadow-xl border border-[#eeeeee]`}>
                   {item.children.map((child) => (
                     <Link
                       key={child.href}
