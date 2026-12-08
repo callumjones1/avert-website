@@ -28,13 +28,13 @@ export default async function NewsArticle({ params }) {
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
         <div className="max-w-site mx-auto">
-          <Link href="/news" className="text-white/60 hover:text-white text-sm mb-6 inline-block transition-colors font-sans">
+          <Link href="/news" className="type-small text-white/60 hover:text-white mb-6 inline-block transition-colors font-sans">
             ← News
           </Link>
           {item.date && (
-            <p className="text-white/60 text-sm mt-4 mb-3 font-sans">{item.date}</p>
+            <p className="type-small text-white/60 mt-4 mb-3 font-sans">{item.date}</p>
           )}
-          <h1 className="text-3xl md:text-4xl font-bold leading-tight">
+          <h1 className="type-h1">
             {item.title}
           </h1>
         </div>
@@ -65,7 +65,7 @@ export default async function NewsArticle({ params }) {
       {related.length > 0 && (
         <div className="bg-[#f7f7f5] border-t border-[#e2e2dc]">
           <div className="max-w-site mx-auto px-6 py-12">
-            <h2 className="text-lg font-bold text-[#1a1a1a] mb-6">More News</h2>
+            <h2 className="type-h3 text-[#1a1a1a] mb-6">More News</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {related.map((r) => (
                 <Link
@@ -74,9 +74,9 @@ export default async function NewsArticle({ params }) {
                   className="group bg-white border border-[#e2e2dc] hover:border-[#0c7c59] p-5 transition-colors"
                 >
                   {r.date && (
-                    <p className="text-xs text-[#999999] uppercase tracking-wide mb-2 font-sans">{r.date}</p>
+                    <p className="type-label text-[#999999] mb-2 font-sans">{r.date}</p>
                   )}
-                  <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug text-sm transition-colors">
+                  <h3 className="type-h4 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors">
                     {r.title}
                   </h3>
                 </Link>

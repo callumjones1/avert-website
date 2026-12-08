@@ -46,9 +46,9 @@ export default function PeoplePage() {
       {/* Header */}
       <div className="bg-[#0c7c59] text-white py-14 px-6">
         <div className="max-w-site mx-auto">
-          <h1 className="text-4xl font-bold mb-3">Our Researchers</h1>
+          <h1 className="type-h1 mb-3">Our Researchers</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
-          <p className="text-lg text-white/80 max-w-2xl leading-relaxed">
+          <p className="type-lead text-white/80 max-w-2xl">
             AVERT members come from a wide variety of disciplines and institutions across Australia and internationally, committed to evidence-based research on violent extremism.
           </p>
         </div>
@@ -62,19 +62,19 @@ export default function PeoplePage() {
             placeholder="Search by name, institution, or research area…"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            className="flex-1 border border-[#e2e2dc] px-4 py-3 text-base text-[#1a1a1a] focus:outline-none focus:border-[#0c7c59] bg-white font-sans"
+            className="type-body flex-1 border border-[#e2e2dc] px-4 py-3 text-[#1a1a1a] focus:outline-none focus:border-[#0c7c59] bg-white font-sans"
           />
           <select
             value={roleFilter}
             onChange={(e) => setRoleFilter(e.target.value)}
-            className="border border-[#e2e2dc] px-4 py-3 text-base text-[#1a1a1a] focus:outline-none focus:border-[#0c7c59] bg-white font-sans"
+            className="type-body border border-[#e2e2dc] px-4 py-3 text-[#1a1a1a] focus:outline-none focus:border-[#0c7c59] bg-white font-sans"
           >
             <option value="">All roles</option>
             {roles.map((r) => <option key={r} value={r}>{r}</option>)}
           </select>
         </div>
 
-        <p className="text-base text-[#717171] mb-8 font-sans">
+        <p className="type-body text-[#717171] mb-8 font-sans">
           Showing {filtered.length} of {people.length} researchers
         </p>
 
@@ -107,17 +107,17 @@ export default function PeoplePage() {
 
               {/* Text — beside photo */}
               <div className="flex-1 min-w-0 p-5 flex flex-col">
-                <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors text-xl mb-1.5">
+                <h3 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors mb-1.5">
                   {person.name}
                 </h3>
                 {person.title && (
-                  <p className="text-base text-[#5a5a5a] mb-1 leading-snug line-clamp-2">{person.title}</p>
+                  <p className="type-body text-[#5a5a5a] mb-1 leading-snug line-clamp-2">{person.title}</p>
                 )}
                 {person.institution && (
-                  <p className="text-base text-[#717171] leading-snug">{person.institution}</p>
+                  <p className="type-body text-[#717171] leading-snug">{person.institution}</p>
                 )}
                 <div className="mt-auto pt-3">
-                  <span className={`text-sm font-semibold px-2 py-0.5 font-sans ${ROLE_COLOURS[person.role] || ROLE_COLOURS['Research Member']}`}>
+                  <span className={`type-small font-semibold px-2 py-0.5 font-sans ${ROLE_COLOURS[person.role] || ROLE_COLOURS['Research Member']}`}>
                     {person.role}
                   </span>
                 </div>

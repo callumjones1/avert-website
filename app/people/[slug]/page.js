@@ -56,12 +56,12 @@ function GrantsList({ items }) {
         <li key={i} className="border-l-2 border-[#0c7c59]/30 pl-4">
           <p className="font-medium text-[#1a1a1a] leading-snug">{stripQuotes(item.title)}</p>
           {item.funder && (
-            <div className="mt-1 text-sm text-[#5a5a5a] leading-relaxed space-y-0.5">
+            <div className="type-small mt-1 text-[#5a5a5a] leading-relaxed space-y-0.5">
               {item.funder.split(/\s*\|\s*/).filter(Boolean).map((seg, j) => <p key={j}>{seg}</p>)}
             </div>
           )}
           {item.authors && (
-            <p className="mt-1 text-sm text-[#717171] leading-snug">{item.authors}</p>
+            <p className="type-small mt-1 text-[#717171] leading-snug">{item.authors}</p>
           )}
         </li>
       ))}
@@ -74,14 +74,14 @@ function Publications({ sections }) {
 
   return (
     <div className="mt-10 pt-10 border-t border-[#e2e2dc]">
-      <h2 className="text-2xl font-bold text-[#1a1a1a] mb-8 font-sans tracking-tight">Key Publications</h2>
+      <h2 className="type-h2 text-[#1a1a1a] mb-8 font-sans tracking-tight">Key Publications</h2>
       {sections.map((section) => (
         <div key={section.type} className="mb-8">
-          <h3 className="text-sm font-semibold uppercase tracking-widest text-[#717171] mb-3 font-sans">
+          <h3 className="type-label text-[#717171] mb-3 font-sans">
             {section.type}
           </h3>
           {/grant/i.test(section.type) ? <GrantsList items={section.items} /> : (
-          <table className="w-full text-base border-collapse">
+          <table className="type-body w-full border-collapse">
             <tbody>
               {section.items.map((item, i) => (
                 <tr key={i} className="border-b border-[#f0f0ec] last:border-b-0">
@@ -92,16 +92,16 @@ function Publications({ sections }) {
                       <span className="font-medium">{item.title}</span>
                     )}
                     {item.in && (
-                      <span className="block text-sm text-[#717171] mt-0.5">
+                      <span className="type-small block text-[#717171] mt-0.5">
                         {item.editors ? 'in ' : ''}<em>{item.in}</em>
                         {item.editors ? `, ${item.editors}` : ''}
                       </span>
                     )}
                     {item.funder && (
-                      <span className="block text-sm text-[#717171] mt-0.5">{item.funder}</span>
+                      <span className="type-small block text-[#717171] mt-0.5">{item.funder}</span>
                     )}
                   </td>
-                  <td className="py-3 align-top text-[#5a5a5a] leading-snug text-sm w-1/3">
+                  <td className="type-small py-3 align-top text-[#5a5a5a] leading-snug w-1/3">
                     {item.authors || ''}
                   </td>
                 </tr>
@@ -129,7 +129,7 @@ export default async function PersonPage({ params }) {
       {/* Header */}
       <div className="bg-[#0c7c59] text-white py-12 px-6">
         <div className="max-w-site mx-auto">
-          <Link href="/people" className="text-white/60 hover:text-white text-sm mb-6 inline-block transition-colors font-sans">
+          <Link href="/people" className="type-small text-white/60 hover:text-white mb-6 inline-block transition-colors font-sans">
             ← All Researchers
           </Link>
           <div className="flex flex-col sm:flex-row sm:items-center gap-6 sm:gap-8 mt-4">
@@ -151,16 +151,16 @@ export default async function PersonPage({ params }) {
             )}
             <div>
               {person.role && (
-                <span className={`text-sm font-semibold px-2 py-0.5 mb-3 inline-block font-sans ${ROLE_COLOURS[person.role] || ROLE_COLOURS['Research Member']}`}>
+                <span className={`type-small font-semibold px-2 py-0.5 mb-3 inline-block font-sans ${ROLE_COLOURS[person.role] || ROLE_COLOURS['Research Member']}`}>
                   {person.role}
                 </span>
               )}
-              <h1 className="text-3xl md:text-4xl font-bold leading-tight">{person.name}</h1>
+              <h1 className="type-h1">{person.name}</h1>
               {person.title && person.title !== person.name && (
-                <p className="text-white/85 mt-2 text-xl">{person.title}</p>
+                <p className="type-lead text-white/85 mt-2">{person.title}</p>
               )}
               {person.institution && (
-                <p className="text-white/75 mt-1 text-lg font-sans">{person.institution}</p>
+                <p className="type-body text-white/75 mt-1 font-sans">{person.institution}</p>
               )}
             </div>
           </div>
@@ -175,10 +175,10 @@ export default async function PersonPage({ params }) {
           <div className="md:col-span-1 space-y-6">
             {person.email && (
               <div>
-                <h4 className="text-sm font-semibold uppercase tracking-widest text-[#717171] mb-2 font-sans">Contact</h4>
+                <h4 className="type-label text-[#717171] mb-2 font-sans">Contact</h4>
                 <a
                   href={`mailto:${person.email}`}
-                  className="text-base text-[#0c7c59] hover:underline break-all"
+                  className="type-body text-[#0c7c59] hover:underline break-all"
                 >
                   {person.email}
                 </a>
@@ -186,18 +186,18 @@ export default async function PersonPage({ params }) {
             )}
             {person.institution && (
               <div>
-                <h4 className="text-sm font-semibold uppercase tracking-widest text-[#717171] mb-2 font-sans">Institution</h4>
-                <p className="text-base text-[#2d2d2d]">{person.institution}</p>
+                <h4 className="type-label text-[#717171] mb-2 font-sans">Institution</h4>
+                <p className="type-body text-[#2d2d2d]">{person.institution}</p>
               </div>
             )}
             {person.research_areas && (
               <div>
-                <h4 className="text-sm font-semibold uppercase tracking-widest text-[#717171] mb-3 font-sans">Research Areas</h4>
+                <h4 className="type-label text-[#717171] mb-3 font-sans">Research Areas</h4>
                 <div className="flex flex-wrap gap-1.5">
                   {person.research_areas.split(/[;,]/).map((k) => k.trim()).filter(Boolean).map((k) => (
                     <span
                       key={k}
-                      className="text-sm bg-[#f7f7f5] text-[#5a5a5a] px-2 py-1 border border-[#e2e2dc] leading-snug"
+                      className="type-small bg-[#f7f7f5] text-[#5a5a5a] px-2 py-1 border border-[#e2e2dc] leading-snug"
                     >
                       {k}
                     </span>
@@ -210,7 +210,7 @@ export default async function PersonPage({ params }) {
           {/* Bio + Publications */}
           <div className="md:col-span-2">
             {bioParagraphs.length > 0 ? (
-              <div className="prose-article text-lg text-[#2d2d2d]">
+              <div className="type-body prose-article text-[#2d2d2d]">
                 {bioParagraphs.map((para, i) => (
                   <p key={i} className="mb-4 leading-relaxed">{linkify(para)}</p>
                 ))}

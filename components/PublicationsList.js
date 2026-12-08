@@ -35,7 +35,7 @@ export default function PublicationsList({ publications }) {
           <button
             key={tab}
             onClick={() => setActiveTab(tab)}
-            className={`text-sm font-semibold uppercase tracking-wide px-4 py-2 font-sans transition-colors ${
+            className={`type-small font-semibold uppercase tracking-wide px-4 py-2 font-sans transition-colors ${
               activeTab === tab
                 ? 'bg-[#0c7c59] text-white'
                 : 'bg-[#f3f3f3] text-[#5a5a5a] hover:bg-[#e8f5f0] hover:text-[#0c7c59]'
@@ -51,7 +51,7 @@ export default function PublicationsList({ publications }) {
           {years.map((year) => (
             <div key={year}>
               <div className="flex items-center gap-4 mb-6">
-                <h2 className="text-2xl font-bold text-[#1a1a1a]">{year}</h2>
+                <h2 className="type-h2 text-[#1a1a1a]">{year}</h2>
                 <div className="flex-1 h-px bg-[#e2e2dc]" />
               </div>
               <div className="space-y-4">
@@ -65,16 +65,16 @@ export default function PublicationsList({ publications }) {
                   >
                     <div className="flex-1 min-w-0">
                       <div className="flex flex-wrap items-center gap-2 mb-2">
-                        <span className={`text-xs font-semibold px-2 py-0.5 font-sans ${typeColour[pub.type] || typeColour['Report']}`}>
+                        <span className={`type-caption font-semibold px-2 py-0.5 font-sans ${typeColour[pub.type] || typeColour['Report']}`}>
                           {pub.type}
                         </span>
                       </div>
-                      <h3 className="text-lg font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors mb-1">
+                      <h3 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors mb-1">
                         {pub.title}
                       </h3>
-                      <p className="text-base text-[#717171]">{pub.authors}</p>
+                      <p className="type-body text-[#717171]">{pub.authors}</p>
                     </div>
-                    <span className="text-sm font-semibold text-[#0c7c59] uppercase tracking-wide font-sans flex-shrink-0 mt-1">
+                    <span className="type-small font-semibold text-[#0c7c59] uppercase tracking-wide font-sans flex-shrink-0 mt-1">
                       Read →
                     </span>
                   </a>
@@ -84,7 +84,7 @@ export default function PublicationsList({ publications }) {
           ))}
         </div>
       ) : (
-        <p className="text-[#717171] text-sm">No publications in this category yet.</p>
+        <p className="type-small text-[#717171]">No publications in this category yet.</p>
       )}
     </>
   )

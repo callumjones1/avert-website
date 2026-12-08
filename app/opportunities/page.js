@@ -10,9 +10,9 @@ export default function OpportunitiesPage() {
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
         <div className="max-w-site mx-auto">
-          <h1 className="text-4xl font-bold mb-3">Opportunities</h1>
+          <h1 className="type-h1 mb-3">Opportunities</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
-          <p className="text-white/80 max-w-2xl leading-relaxed">
+          <p className="type-lead text-white/80 max-w-2xl">
             Research funding, PhD scholarships, grants, and job postings relevant to the AVERT Research Network community.
           </p>
         </div>
@@ -26,7 +26,7 @@ export default function OpportunitiesPage() {
             </p>
 
             <div className="mb-6">
-              <h2 className="text-lg font-bold text-[#1a1a1a] mb-2">Current Opportunities</h2>
+              <h2 className="type-h3 text-[#1a1a1a] mb-2">Current Opportunities</h2>
               <div className="w-12 h-0.5 bg-[#0c7c59] mb-6" />
             </div>
 
@@ -36,11 +36,11 @@ export default function OpportunitiesPage() {
                 alt="Griffith University"
                 className="h-14 w-auto mb-4"
               />
-              <p className="text-xs uppercase tracking-wide text-[#0c7c59] font-semibold font-sans mb-2">PhD Scholarship</p>
-              <h3 className="text-xl font-bold text-[#1a1a1a] mb-2">
+              <p className="type-label text-[#0c7c59] font-sans mb-2">PhD Scholarship</p>
+              <h3 className="type-h3 text-[#1a1a1a] mb-2">
                 Understanding and Addressing Anti-Government and Sovereign Citizen Extremism in Australia
               </h3>
-              <p className="text-[#5a5a5a] text-sm font-sans mb-4">
+              <p className="type-small text-[#5a5a5a] font-sans mb-4">
                 Griffith University &middot; $20,000/yr top-up scholarship &middot; Expressions of Interest close Friday 16 October 2026 &middot; Position starts February 2027
               </p>
               <p className="text-[#2d2d2d] leading-relaxed mb-4">
@@ -60,13 +60,13 @@ export default function OpportunitiesPage() {
                   href="https://www.griffith.edu.au/research-study/scholarships/understanding-and-addressing-anti-government-and-sovereign-citizen-extremism-in-australia"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-4 py-2 text-xs font-semibold uppercase tracking-wide transition-colors font-sans"
+                  className="type-caption inline-block bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-4 py-2 font-semibold uppercase tracking-wide transition-colors font-sans"
                 >
                   Scholarship Details →
                 </a>
                 <a
                   href="mailto:k.hardy@griffith.edu.au"
-                  className="inline-block border border-[#0c7c59] text-[#0c7c59] hover:bg-[#0c7c59] hover:text-white px-4 py-2 text-xs font-semibold uppercase tracking-wide transition-colors font-sans"
+                  className="type-caption inline-block border border-[#0c7c59] text-[#0c7c59] hover:bg-[#0c7c59] hover:text-white px-4 py-2 font-semibold uppercase tracking-wide transition-colors font-sans"
                 >
                   Contact Dr Keiran Hardy →
                 </a>
@@ -74,11 +74,11 @@ export default function OpportunitiesPage() {
             </div>
 
             <div className="border border-[#e2e2dc] bg-[#f7f7f5] p-8 mt-6">
-              <p className="text-xs uppercase tracking-wide text-[#0c7c59] font-semibold font-sans mb-2">Survey Invitation</p>
-              <h3 className="text-xl font-bold text-[#1a1a1a] mb-2">
+              <p className="type-label text-[#0c7c59] font-sans mb-2">Survey Invitation</p>
+              <h3 className="type-h3 text-[#1a1a1a] mb-2">
                 Evaluating Risk: Comparing Ethics Review Boards&rsquo; and Researchers&rsquo; Perception and Understanding of the Risk of Online Violent Extremism Research
               </h3>
-              <p className="text-[#5a5a5a] text-sm font-sans mb-4">
+              <p className="type-small text-[#5a5a5a] font-sans mb-4">
                 University of Southampton, University of Liverpool &amp; University of Ottawa &middot; Approx. 45 minutes &middot; Open to OVE researchers based in the UK, US, Australia, Canada, New Zealand &amp; Ireland
               </p>
               <p className="text-[#2d2d2d] leading-relaxed mb-4">
@@ -92,13 +92,13 @@ export default function OpportunitiesPage() {
                   href="https://soton.eu.qualtrics.com/jfe/form/SV_29lvs7ukeRfEueW"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-4 py-2 text-xs font-semibold uppercase tracking-wide transition-colors font-sans"
+                  className="type-caption inline-block bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-4 py-2 font-semibold uppercase tracking-wide transition-colors font-sans"
                 >
                   Complete the Survey →
                 </a>
                 <a
                   href="mailto:a.r.kingdon@soton.ac.uk"
-                  className="inline-block border border-[#0c7c59] text-[#0c7c59] hover:bg-[#0c7c59] hover:text-white px-4 py-2 text-xs font-semibold uppercase tracking-wide transition-colors font-sans"
+                  className="type-caption inline-block border border-[#0c7c59] text-[#0c7c59] hover:bg-[#0c7c59] hover:text-white px-4 py-2 font-semibold uppercase tracking-wide transition-colors font-sans"
                 >
                   Contact Dr Ashton Kingdon →
                 </a>
@@ -106,11 +106,11 @@ export default function OpportunitiesPage() {
             </div>
 
             <div className="border border-[#e2e2dc] bg-[#f7f7f5] p-8 mt-6">
-              <p className="text-xs uppercase tracking-wide text-[#0c7c59] font-semibold font-sans mb-2">Call for Papers</p>
-              <h3 className="text-xl font-bold text-[#1a1a1a] mb-2">
+              <p className="type-label text-[#0c7c59] font-sans mb-2">Call for Papers</p>
+              <h3 className="type-h3 text-[#1a1a1a] mb-2">
                 18th Annual International Conference of the Society for Terrorism Research (STR): Continuity and Change in the Character of Terrorism
               </h3>
-              <p className="text-[#5a5a5a] text-sm font-sans mb-4">
+              <p className="type-small text-[#5a5a5a] font-sans mb-4">
                 9–11 December 2026 &middot; Coogee Bay Hotel, Sydney, Australia &middot; Abstract submissions due 31 August 2026
               </p>
               <p className="text-[#2d2d2d] leading-relaxed mb-4">
@@ -120,18 +120,18 @@ export default function OpportunitiesPage() {
                 href="https://indico.global/event/18285/abstracts/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-4 py-2 text-xs font-semibold uppercase tracking-wide transition-colors font-sans"
+                className="type-caption inline-block bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-4 py-2 font-semibold uppercase tracking-wide transition-colors font-sans"
               >
                 Submit an Abstract →
               </a>
             </div>
 
             <div className="border border-[#e2e2dc] bg-[#f7f7f5] p-8 mt-6">
-              <p className="text-xs uppercase tracking-wide text-[#0c7c59] font-semibold font-sans mb-2">Save the Date</p>
-              <h3 className="text-xl font-bold text-[#1a1a1a] mb-2">
+              <p className="type-label text-[#0c7c59] font-sans mb-2">Save the Date</p>
+              <h3 className="type-h3 text-[#1a1a1a] mb-2">
                 Hedayah International Research Conference 2026 (RC26)
               </h3>
-              <p className="text-[#5a5a5a] text-sm font-sans mb-4">
+              <p className="type-small text-[#5a5a5a] font-sans mb-4">
                 26–28 October 2026 &middot; Valletta, Malta
               </p>
               <img
@@ -144,7 +144,7 @@ export default function OpportunitiesPage() {
               </p>
               <a
                 href="mailto:events@hedayah.ae"
-                className="inline-block bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-4 py-2 text-xs font-semibold uppercase tracking-wide transition-colors font-sans"
+                className="type-caption inline-block bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-4 py-2 font-semibold uppercase tracking-wide transition-colors font-sans"
               >
                 Contact events@hedayah.ae →
               </a>
@@ -153,20 +153,20 @@ export default function OpportunitiesPage() {
 
           <div className="space-y-4">
             <div className="bg-[#f7f7f5] border border-[#e2e2dc] p-6">
-              <h3 className="font-bold text-[#1a1a1a] text-xs uppercase tracking-wide mb-3 font-sans">Join the Network</h3>
-              <p className="text-sm text-[#5a5a5a] leading-relaxed mb-4">
+              <h3 className="type-label text-[#1a1a1a] mb-3 font-sans">Join the Network</h3>
+              <p className="type-small text-[#5a5a5a] leading-relaxed mb-4">
                 Interested in becoming an AVERT member? Learn about research and affiliate membership.
               </p>
-              <Link href="/join" className="inline-block bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-4 py-2 text-xs font-semibold uppercase tracking-wide transition-colors font-sans">
+              <Link href="/join" className="type-caption inline-block bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-4 py-2 font-semibold uppercase tracking-wide transition-colors font-sans">
                 Join →
               </Link>
             </div>
             <div className="bg-[#1a1a1a] text-white p-6">
-              <h3 className="font-bold text-xs uppercase tracking-wide mb-2 font-sans">Contact Us</h3>
-              <p className="text-[#999999] text-sm leading-relaxed mb-3">
+              <h3 className="type-label mb-2 font-sans">Contact Us</h3>
+              <p className="type-small text-[#999999] leading-relaxed mb-3">
                 For funding opportunities or collaboration enquiries:
               </p>
-              <a href="mailto:adi-avert@deakin.edu.au" className="text-[#0c7c59] hover:text-white text-sm font-semibold transition-colors font-sans">
+              <a href="mailto:adi-avert@deakin.edu.au" className="type-small text-[#0c7c59] hover:text-white font-semibold transition-colors font-sans">
                 adi-avert@deakin.edu.au
               </a>
             </div>

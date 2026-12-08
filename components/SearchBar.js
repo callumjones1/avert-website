@@ -18,7 +18,7 @@ export default function SearchBar({ placeholder = 'Search news, commentary, peop
         value={q}
         onChange={e => setQ(e.target.value)}
         placeholder={placeholder}
-        className="flex-1 border border-white/30 bg-white/10 backdrop-blur-sm px-4 py-3 text-white placeholder-white/60 focus:outline-none focus:border-white font-sans text-sm"
+        className="type-small flex-1 border border-white/30 bg-white/10 backdrop-blur-sm px-4 py-3 text-white placeholder-white/60 focus:outline-none focus:border-white font-sans"
       />
       <button
         type="submit"

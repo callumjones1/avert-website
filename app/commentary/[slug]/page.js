@@ -57,15 +57,15 @@ export default async function CommentaryArticle({ params }) {
       {/* Header */}
       <div className="bg-[#0c7c59] text-white py-14 px-6">
         <div className="max-w-site mx-auto">
-          <Link href="/commentary" className="text-white/60 hover:text-white text-sm mb-6 inline-block transition-colors font-sans">
+          <Link href="/commentary" className="type-small text-white/60 hover:text-white mb-6 inline-block transition-colors font-sans">
             ← Commentary
           </Link>
-          <h1 className="text-3xl md:text-4xl font-bold leading-tight mt-4 mb-5">
+          <h1 className="type-h1 mt-4 mb-5">
             {article.title}
           </h1>
           <div className="flex items-center gap-3 flex-wrap border-t border-white/20 pt-5">
             {article.author && (
-              <span className="text-sm font-bold text-white uppercase tracking-wide font-sans">
+              <span className="type-small font-bold text-white uppercase tracking-wide font-sans">
                 {authorParts.map((part, i) => (
                   <span key={part.name}>
                     {i > 0 && ' and '}
@@ -78,10 +78,10 @@ export default async function CommentaryArticle({ params }) {
               </span>
             )}
             {article.date && (
-              <span className="text-white/60 text-sm font-sans">· {article.date}</span>
+              <span className="type-small text-white/60 font-sans">· {article.date}</span>
             )}
             {article.original_publication && (
-              <span className="text-white/50 text-xs font-sans ml-auto">
+              <span className="type-caption text-white/50 font-sans ml-auto">
                 via {article.original_publication}
               </span>
             )}
@@ -106,7 +106,7 @@ export default async function CommentaryArticle({ params }) {
         )}
 
         <div
-          className="prose-article text-lg"
+          className="type-body prose-article"
           dangerouslySetInnerHTML={{ __html: bodyHtml }}
         />
         {article.original_url && (
@@ -115,7 +115,7 @@ export default async function CommentaryArticle({ params }) {
               href={article.original_url}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm text-[#0c7c59] hover:underline font-sans"
+              className="type-small text-[#0c7c59] hover:underline font-sans"
             >
               Originally published at {new URL(article.original_url).hostname.replace('www.', '')} →
             </a>
@@ -128,7 +128,7 @@ export default async function CommentaryArticle({ params }) {
       {related.length > 0 && (
         <div className="bg-[#f7f7f5] border-t border-[#e2e2dc]">
           <div className="max-w-site mx-auto px-6 py-12">
-            <h2 className="text-lg font-bold text-[#1a1a1a] mb-6">More Commentary</h2>
+            <h2 className="type-h3 text-[#1a1a1a] mb-6">More Commentary</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {related.map((a) => (
                 <Link
@@ -137,9 +137,9 @@ export default async function CommentaryArticle({ params }) {
                   className="group bg-white border border-[#e2e2dc] hover:border-[#0c7c59] p-5 transition-colors"
                 >
                   {a.author && (
-                    <p className="text-xs font-semibold text-[#0c7c59] uppercase tracking-wide mb-2 font-sans">{a.author}</p>
+                    <p className="type-label text-[#0c7c59] mb-2 font-sans">{a.author}</p>
                   )}
-                  <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug text-sm transition-colors">
+                  <h3 className="type-h4 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors">
                     {a.title}
                   </h3>
                 </Link>

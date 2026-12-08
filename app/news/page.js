@@ -11,9 +11,9 @@ export default function NewsPage() {
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
         <div className="max-w-site mx-auto">
-          <h1 className="text-4xl font-bold mb-3">News</h1>
+          <h1 className="type-h1 mb-3">News</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
-          <p className="text-white/80 max-w-2xl leading-relaxed">
+          <p className="type-lead text-white/80 max-w-2xl">
             Research updates, network news, funding opportunities, and stories from the AVERT Research Network.
           </p>
         </div>
@@ -29,13 +29,13 @@ export default function NewsPage() {
             >
               <div className="p-6 flex flex-col flex-1">
                 {item.date && (
-                  <p className="text-xs text-[#999999] uppercase tracking-wide mb-3 font-sans">{item.date}</p>
+                  <p className="type-label text-[#999999] mb-3 font-sans">{item.date}</p>
                 )}
                 <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors flex-1">
                   {item.title}
                 </h3>
                 {item.body_html && (
-                  <p className="text-sm text-[#717171] mt-2 line-clamp-2 leading-relaxed">
+                  <p className="type-small text-[#717171] mt-2 line-clamp-2 leading-relaxed">
                     {item.body_html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().substring(0, 120)}…
                   </p>
                 )}

@@ -18,8 +18,8 @@ export default function AffiliateMembershipPage() {
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
         <div className="max-w-site mx-auto">
-          <Link href="/join" className="text-white/60 hover:text-white text-sm mb-6 inline-block font-sans">← Join</Link>
-          <h1 className="text-4xl font-bold mb-3 mt-4">Affiliate Membership</h1>
+          <Link href="/join" className="type-small text-white/60 hover:text-white mb-6 inline-block font-sans">← Join</Link>
+          <h1 className="type-h1 mb-3 mt-4">Affiliate Membership</h1>
           <div className="w-12 h-0.5 bg-white/40" />
         </div>
       </div>
@@ -31,21 +31,21 @@ export default function AffiliateMembershipPage() {
               <p className="text-[#2d2d2d] leading-relaxed mb-5">
                 Affiliate membership of the AVERT Research Network is open to individuals, community organisations and groups, service providers, NGOs, think tanks and government agencies with an interest in AVERT's focus and activities who wish to stay in touch with current research, opportunities for workshops, seminars, policy briefs and roundtables, and opportunities for collaboration with researchers and other potential partners for project ideas and development.
               </p>
-              <p className="text-sm text-[#717171] italic">
+              <p className="type-small text-[#717171] italic">
                 Note: Masters and Doctoral students are eligible for Affiliate membership. Upon conferral of a doctoral degree,
                 affiliate members may apply to upgrade to Research Membership.
               </p>
             </div>
 
             <div className="mb-10">
-              <h2 className="text-xl font-bold text-[#1a1a1a] mb-6">Affiliate Benefits</h2>
+              <h2 className="type-h2 text-[#1a1a1a] mb-6">Affiliate Benefits</h2>
               <div className="space-y-4">
                 {benefits.map((b) => (
                   <div key={b.title} className="flex gap-4 items-start">
                     <div className="w-1.5 h-1.5 rounded-full bg-[#0c7c59] flex-shrink-0 mt-2" />
                     <div>
                       <span className="font-semibold text-[#1a1a1a]">{b.title}</span>
-                      <span className="text-[#2d2d2d] text-sm"> — {b.desc}</span>
+                      <span className="text-[#2d2d2d]"> — {b.desc}</span>
                     </div>
                   </div>
                 ))}
@@ -57,30 +57,30 @@ export default function AffiliateMembershipPage() {
 
           <div className="space-y-4">
             <div className="bg-[#f7f7f5] border border-[#e2e2dc] p-6">
-              <h3 className="font-bold text-[#1a1a1a] text-xs uppercase tracking-wide mb-4 font-sans">Membership Options</h3>
-              <ul className="space-y-3 text-sm">
+              <h3 className="type-label text-[#1a1a1a] mb-4 font-sans">Membership Options</h3>
+              <ul className="type-small space-y-3">
                 <li><Link href="/opportunities/research" className="text-[#0c7c59] hover:underline">Research Membership →</Link></li>
                 <li><Link href="/opportunities/affiliate" className="text-[#0c7c59] font-semibold">Affiliate Membership</Link></li>
               </ul>
               <div className="mt-4 pt-4 border-t border-[#e2e2dc]">
-                <Link href="/join" className="text-xs text-[#717171] hover:text-[#0c7c59] font-sans">← All membership options</Link>
+                <Link href="/join" className="type-caption text-[#717171] hover:text-[#0c7c59] font-sans">← All membership options</Link>
               </div>
             </div>
             <div className="bg-[#1a1a1a] text-white p-6">
-              <h3 className="font-bold text-xs uppercase tracking-wide mb-2 font-sans">Questions?</h3>
-              <p className="text-[#999999] text-sm leading-relaxed mb-3">
+              <h3 className="type-label mb-2 font-sans">Questions?</h3>
+              <p className="type-small text-[#999999] leading-relaxed mb-3">
                 Contact the AVERT team for any membership enquiries.
               </p>
-              <a href="mailto:adi-avert@deakin.edu.au" className="text-[#0c7c59] hover:text-white text-sm font-semibold transition-colors font-sans">
+              <a href="mailto:adi-avert@deakin.edu.au" className="type-small text-[#0c7c59] hover:text-white font-semibold transition-colors font-sans">
                 adi-avert@deakin.edu.au
               </a>
             </div>
             <div className="border border-[#e2e2dc] bg-white p-6">
-              <h3 className="font-bold text-[#1a1a1a] text-xs uppercase tracking-wide mb-3 font-sans">Already a researcher?</h3>
-              <p className="text-sm text-[#5a5a5a] leading-relaxed mb-3">
+              <h3 className="type-label text-[#1a1a1a] mb-3 font-sans">Already a researcher?</h3>
+              <p className="type-small text-[#5a5a5a] leading-relaxed mb-3">
                 If you meet the research membership criteria, consider applying as a research member instead.
               </p>
-              <Link href="/opportunities/research" className="text-sm text-[#0c7c59] hover:underline font-semibold font-sans">
+              <Link href="/opportunities/research" className="type-small text-[#0c7c59] hover:underline font-semibold font-sans">
                 Research Membership →
               </Link>
             </div>

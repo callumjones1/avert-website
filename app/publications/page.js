@@ -91,9 +91,9 @@ export default function PublicationsPage() {
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
         <div className="max-w-site mx-auto">
-          <h1 className="text-4xl font-bold mb-3">Publications</h1>
+          <h1 className="type-h1 mb-3">Publications</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
-          <p className="text-lg text-white/80 max-w-2xl leading-relaxed">
+          <p className="type-lead text-white/80 max-w-2xl">
             Research publications, reports, and policy submissions produced by or commissioned through the AVERT Research Network.
           </p>
         </div>
@@ -101,7 +101,7 @@ export default function PublicationsPage() {
 
       <div className="max-w-site mx-auto px-6 py-14">
         {/* Intro */}
-        <p className="text-lg text-[#2d2d2d] leading-relaxed mb-10 max-w-3xl">
+        <p className="type-body text-[#2d2d2d] leading-relaxed mb-10 max-w-3xl">
           AVERT members are strongly committed to the accessible dissemination of research findings and outcomes.
           We publish through reports, journal articles, books and book chapters, and media commentary.
           Individual member publication lists are available on{' '}
@@ -114,14 +114,14 @@ export default function PublicationsPage() {
 
         {/* Separator */}
         <div className="border-t border-[#e2e2dc] mt-14 pt-10">
-          <h3 className="text-xl font-bold text-[#1a1a1a] mb-3">Individual Member Publications</h3>
-          <p className="text-[#2d2d2d] text-base leading-relaxed mb-4">
+          <h3 className="type-h3 text-[#1a1a1a] mb-3">Individual Member Publications</h3>
+          <p className="type-body text-[#2d2d2d] leading-relaxed mb-4">
             AVERT members publish extensively in peer-reviewed journals, books, and policy outlets.
             Individual publication lists are available on each researcher's profile page.
           </p>
           <Link
             href="/people"
-            className="inline-block bg-[#0c7c59] text-white px-6 py-3 text-sm font-semibold uppercase tracking-wide hover:bg-[#0a6b4d] transition-colors font-sans"
+            className="type-small inline-block bg-[#0c7c59] text-white px-6 py-3 font-semibold uppercase tracking-wide hover:bg-[#0a6b4d] transition-colors font-sans"
           >
             Browse Researchers →
           </Link>

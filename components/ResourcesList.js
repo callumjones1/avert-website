@@ -28,7 +28,7 @@ export default function ResourcesList({ resources }) {
           <button
             key={tab}
             onClick={() => setActiveTab(tab)}
-            className={`text-xs font-semibold uppercase tracking-wide px-4 py-2 font-sans transition-colors ${
+            className={`type-caption font-semibold uppercase tracking-wide px-4 py-2 font-sans transition-colors ${
               activeTab === tab
                 ? 'bg-[#0c7c59] text-white'
                 : 'bg-[#f3f3f3] text-[#5a5a5a] hover:bg-[#e8f5f0] hover:text-[#0c7c59]'
@@ -44,7 +44,7 @@ export default function ResourcesList({ resources }) {
           {years.map((year) => (
             <div key={year}>
               <div className="flex items-center gap-4 mb-6">
-                <h2 className="text-2xl font-bold text-[#1a1a1a]">{year}</h2>
+                <h2 className="type-h2 text-[#1a1a1a]">{year}</h2>
                 <div className="flex-1 h-px bg-[#e2e2dc]" />
               </div>
               <div className="space-y-4">
@@ -58,16 +58,16 @@ export default function ResourcesList({ resources }) {
                   >
                     <div className="flex-1 min-w-0">
                       <div className="flex flex-wrap items-center gap-2 mb-2">
-                        <span className={`text-xs font-semibold px-2 py-0.5 font-sans ${typeColour[r.type] || typeColour['Report']}`}>
+                        <span className={`type-caption font-semibold px-2 py-0.5 font-sans ${typeColour[r.type] || typeColour['Report']}`}>
                           {r.type}
                         </span>
                       </div>
                       <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors mb-1">
                         {r.title}
                       </h3>
-                      <p className="text-sm text-[#717171]">{r.source}</p>
+                      <p className="type-small text-[#717171]">{r.source}</p>
                     </div>
-                    <span className="text-xs font-semibold text-[#0c7c59] uppercase tracking-wide font-sans flex-shrink-0 mt-1">
+                    <span className="type-label text-[#0c7c59] font-sans flex-shrink-0 mt-1">
                       Read →
                     </span>
                   </a>
@@ -77,7 +77,7 @@ export default function ResourcesList({ resources }) {
           ))}
         </div>
       ) : (
-        <p className="text-[#717171] text-sm">No resources in this category yet.</p>
+        <p className="type-small text-[#717171]">No resources in this category yet.</p>
       )}
     </>
   )

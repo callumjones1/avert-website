@@ -57,23 +57,23 @@ function SearchPageInner() {
           value={q}
           onChange={e => setQ(e.target.value)}
           placeholder="Search news, commentary, people…"
-          className="flex-1 border border-[#e2e2dc] px-4 py-3 text-[#1a1a1a] placeholder-[#999999] focus:outline-none focus:border-[#0c7c59] font-sans text-sm"
+          className="type-small flex-1 border border-[#e2e2dc] px-4 py-3 text-[#1a1a1a] placeholder-[#999999] focus:outline-none focus:border-[#0c7c59] font-sans"
         />
         <button
           type="submit"
-          className="bg-[#0c7c59] text-white px-6 py-3 text-sm font-semibold uppercase tracking-wide hover:bg-[#0a6b4d] transition-colors font-sans"
+          className="type-small bg-[#0c7c59] text-white px-6 py-3 font-semibold uppercase tracking-wide hover:bg-[#0a6b4d] transition-colors font-sans"
         >
           Search
         </button>
       </form>
 
       {!term && (
-        <p className="text-[#717171] text-sm">Enter a search term to find news, commentary, and people.</p>
+        <p className="type-small text-[#717171]">Enter a search term to find news, commentary, and people.</p>
       )}
 
       {term && (
         <div>
-          <p className="text-sm text-[#717171] mb-8 font-sans">
+          <p className="type-small text-[#717171] mb-8 font-sans">
             {total === 0
               ? `No results for "${raw}"`
               : `${total} result${total !== 1 ? 's' : ''} for "${raw}"`}
@@ -81,12 +81,12 @@ function SearchPageInner() {
 
           {newsResults.length > 0 && (
             <section className="mb-10">
-              <h2 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] mb-4 font-sans">News</h2>
+              <h2 className="type-label text-[#0c7c59] mb-4 font-sans">News</h2>
               <div className="divide-y divide-[#e2e2dc]">
                 {newsResults.map(item => (
                   <Link key={item.slug} href={`/news/${item.slug}`} className="block py-4 group">
                     {item.date && (
-                      <p className="text-xs text-[#999999] uppercase tracking-wide mb-1 font-sans">{item.date}</p>
+                      <p className="type-label text-[#999999] mb-1 font-sans">{item.date}</p>
                     )}
                     <h3 className="font-semibold text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors leading-snug">
                       {item.title}
@@ -99,16 +99,16 @@ function SearchPageInner() {
 
           {commentaryResults.length > 0 && (
             <section className="mb-10">
-              <h2 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] mb-4 font-sans">Commentary</h2>
+              <h2 className="type-label text-[#0c7c59] mb-4 font-sans">Commentary</h2>
               <div className="divide-y divide-[#e2e2dc]">
                 {commentaryResults.map(item => (
                   <Link key={item.slug} href={`/commentary/${item.slug}`} className="block py-4 group">
                     <div className="flex items-center gap-2 mb-1">
                       {item.author && (
-                        <span className="text-xs font-semibold text-[#0c7c59] uppercase tracking-wide font-sans">{item.author}</span>
+                        <span className="type-label text-[#0c7c59] font-sans">{item.author}</span>
                       )}
                       {item.date && (
-                        <span className="text-xs text-[#999999] font-sans">{item.date}</span>
+                        <span className="type-caption text-[#999999] font-sans">{item.date}</span>
                       )}
                     </div>
                     <h3 className="font-semibold text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors leading-snug">
@@ -122,7 +122,7 @@ function SearchPageInner() {
 
           {peopleResults.length > 0 && (
             <section className="mb-10">
-              <h2 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] mb-4 font-sans">People</h2>
+              <h2 className="type-label text-[#0c7c59] mb-4 font-sans">People</h2>
               <div className="divide-y divide-[#e2e2dc]">
                 {peopleResults.map(item => (
                   <Link key={item.slug} href={`/people/${item.slug}`} className="block py-4 group">
@@ -130,7 +130,7 @@ function SearchPageInner() {
                       {item.name}
                     </h3>
                     {item.institution && (
-                      <p className="text-sm text-[#717171] mt-0.5">{item.institution}</p>
+                      <p className="type-small text-[#717171] mt-0.5">{item.institution}</p>
                     )}
                   </Link>
                 ))}
@@ -139,7 +139,7 @@ function SearchPageInner() {
           )}
 
           {total === 0 && (
-            <p className="text-sm text-[#717171] mt-4">Try searching for a researcher name, topic, or keyword.</p>
+            <p className="type-small text-[#717171] mt-4">Try searching for a researcher name, topic, or keyword.</p>
           )}
         </div>
       )}
@@ -150,9 +150,9 @@ function SearchPageInner() {
 export default function SearchPage() {
   return (
     <main className="max-w-3xl mx-auto px-6 py-16">
-      <h1 className="text-3xl font-bold text-[#1a1a1a] mb-2">Search</h1>
+      <h1 className="type-h1 text-[#1a1a1a] mb-2">Search</h1>
       <div className="w-12 h-0.5 bg-[#0c7c59] mb-8" />
-      <Suspense fallback={<p className="text-[#717171] text-sm">Loading…</p>}>
+      <Suspense fallback={<p className="type-small text-[#717171]">Loading…</p>}>
         <SearchPageInner />
       </Suspense>
     </main>

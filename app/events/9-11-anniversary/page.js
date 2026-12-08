@@ -33,8 +33,8 @@ function PersonCard({ person, roleLabel }) {
       <div className="border border-dashed border-[#e2e2dc] bg-[#f7f7f5] p-6 flex flex-col items-center text-center">
         <div className="w-20 h-20 rounded-full bg-[#e2e2dc] mb-4" />
         <p className="font-bold text-[#1a1a1a] leading-snug">{person.name}</p>
-        {person.title && <p className="text-xs text-[#717171] font-sans mt-1 mb-3">{person.title}</p>}
-        <span className="inline-block bg-[#0c7c59]/10 text-[#0c7c59] text-xs font-semibold uppercase tracking-widest px-2.5 py-1 font-sans">TBD</span>
+        {person.title && <p className="type-caption text-[#717171] font-sans mt-1 mb-3">{person.title}</p>}
+        <span className="type-label inline-block bg-[#0c7c59]/10 text-[#0c7c59] px-2.5 py-1 font-sans">TBD</span>
       </div>
     )
   }
@@ -68,11 +68,11 @@ function PersonCard({ person, roleLabel }) {
         </div>
       )}
       {roleLabel && (
-        <p className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans mb-1.5">{roleLabel}</p>
+        <p className="type-label text-[#0c7c59] font-sans mb-1.5">{roleLabel}</p>
       )}
       <NameTag {...nameProps}>{person.name}</NameTag>
-      {person.title && <p className="text-xs text-[#717171] font-sans mt-0.5 mb-3">{person.title}</p>}
-      {person.bio && <p className="text-sm text-[#5a5a5a] leading-relaxed">{person.bio}</p>}
+      {person.title && <p className="type-caption text-[#717171] font-sans mt-0.5 mb-3">{person.title}</p>}
+      {person.bio && <p className="type-small text-[#5a5a5a] leading-relaxed">{person.bio}</p>}
     </div>
   )
 }
@@ -101,7 +101,7 @@ function RecordingTile({ videoId, title }) {
             </div>
           </div>
         </div>
-        <p className="text-sm font-medium text-[#2d2d2d] group-hover:text-[#0c7c59] leading-snug transition-colors mt-2 font-sans">
+        <p className="type-small font-medium text-[#2d2d2d] group-hover:text-[#0c7c59] leading-snug transition-colors mt-2 font-sans">
           Watch the recording →
         </p>
       </a>
@@ -118,7 +118,7 @@ function RecordingTile({ videoId, title }) {
           <svg className="w-7 h-7 text-[#c8c8c8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 10l4.553-2.069A1 1 0 0121 8.862v6.276a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
           </svg>
-          <span className="text-xs text-[#b0b0b0] font-sans">Recording coming soon</span>
+          <span className="type-caption text-[#b0b0b0] font-sans">Recording coming soon</span>
         </div>
       </div>
     </div>
@@ -130,8 +130,8 @@ function SessionSection({ session }) {
     <section className="border border-[#e2e2dc] bg-white">
       <div className="bg-[#f7f7f5] border-b border-[#e2e2dc] px-6 md:px-8 py-6 flex flex-col md:flex-row md:items-center md:justify-between gap-5">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans mb-1">{session.day} · {session.date}</p>
-          <p className="text-sm text-[#5a5a5a] font-sans">
+          <p className="type-label text-[#0c7c59] font-sans mb-1">{session.day} · {session.date}</p>
+          <p className="type-small text-[#5a5a5a] font-sans">
             {session.time_aedt}
             {session.time_other && <span className="text-[#9a9a9a]"> ({session.time_other})</span>}
             {' · '}{session.location}
@@ -151,7 +151,7 @@ function SessionSection({ session }) {
 
       <div className="px-6 md:px-8 py-8 space-y-8">
         <div>
-          <h2 className="text-2xl font-bold text-[#1a1a1a] leading-tight mb-3">{session.title}</h2>
+          <h2 className="type-h2 text-[#1a1a1a] mb-3">{session.title}</h2>
           <div className="space-y-3 max-w-3xl">
             {session.abstract.split('\n\n').map((para, i) => (
               <p key={i} className="text-[#2d2d2d] leading-relaxed">{para}</p>
@@ -161,7 +161,7 @@ function SessionSection({ session }) {
 
         {/* Co-host */}
         <div className="max-w-3xl border-l-2 border-[#0c7c59]/30 pl-4">
-          <p className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans mb-1.5">
+          <p className="type-label text-[#0c7c59] font-sans mb-1.5">
             {session.co_host_label || 'Co-hosted with'}{' '}
             {session.co_host_linkedin ? (
               <a href={session.co_host_linkedin} target="_blank" rel="noopener noreferrer" className="hover:underline normal-case font-bold text-[#1a1a1a]">
@@ -171,14 +171,14 @@ function SessionSection({ session }) {
               <span className="normal-case font-bold text-[#1a1a1a]">{session.co_host}</span>
             )}
           </p>
-          <p className="text-sm text-[#5a5a5a] leading-relaxed">{session.co_host_bio}</p>
+          <p className="type-small text-[#5a5a5a] leading-relaxed">{session.co_host_bio}</p>
         </div>
 
         {/* Combined moderator + panellists lineup (used when the moderator also sits on the panel, or the panel isn't finalised yet) */}
         {session.combined_lineup ? (
           <div>
             <div className="flex items-baseline gap-3 mb-4">
-              <h3 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Speakers</h3>
+              <h3 className="type-label text-[#0c7c59] font-sans">Speakers</h3>
               <div className="flex-1 h-px bg-[#e2e2dc]" />
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -199,7 +199,7 @@ function SessionSection({ session }) {
             {session.moderator && (
               <div>
                 <div className="flex items-baseline gap-3 mb-4">
-                  <h3 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Moderator</h3>
+                  <h3 className="type-label text-[#0c7c59] font-sans">Moderator</h3>
                   <div className="flex-1 h-px bg-[#e2e2dc]" />
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-3xl">
@@ -212,7 +212,7 @@ function SessionSection({ session }) {
             {session.panellists.length > 0 && (
               <div>
                 <div className="flex items-baseline gap-3 mb-4">
-                  <h3 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Panellists</h3>
+                  <h3 className="type-label text-[#0c7c59] font-sans">Panellists</h3>
                   <div className="flex-1 h-px bg-[#e2e2dc]" />
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -228,7 +228,7 @@ function SessionSection({ session }) {
         {/* Recording */}
         <div>
           <div className="flex items-baseline gap-3 mb-4">
-            <h3 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Recording</h3>
+            <h3 className="type-label text-[#0c7c59] font-sans">Recording</h3>
             <div className="flex-1 h-px bg-[#e2e2dc]" />
           </div>
           <RecordingTile videoId={session.recording_videoId} title={session.title} />
@@ -243,10 +243,10 @@ export default function AnniversaryEventPage() {
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
         <div className="max-w-site mx-auto">
-          <Link href="/events/special-events" className="text-white/60 hover:text-white text-sm mb-6 inline-block font-sans transition-colors">← Special Events</Link>
-          <p className="text-white/60 text-sm mt-4 mb-2 font-sans">{data.dates}</p>
-          <h1 className="text-3xl md:text-4xl font-bold leading-tight mb-2">{data.title}</h1>
-          <p className="text-white/80 text-lg italic mt-2">A week-long series held to mark 25 years since the September 11 terrorist attacks</p>
+          <Link href="/events/special-events" className="type-small text-white/60 hover:text-white mb-6 inline-block font-sans transition-colors">← Special Events</Link>
+          <p className="type-small text-white/60 mt-4 mb-2 font-sans">{data.dates}</p>
+          <h1 className="type-h1 mb-2">{data.title}</h1>
+          <p className="type-lead text-white/80 italic mt-2">A week-long series held to mark 25 years since the September 11 terrorist attacks</p>
         </div>
       </div>
 
@@ -259,7 +259,7 @@ export default function AnniversaryEventPage() {
             height={900}
             className="w-full h-auto"
           />
-          <p className="text-[#9a9a9a] text-xs font-sans text-right mt-1.5">Photo: Julien Maculan / Unsplash</p>
+          <p className="type-caption text-[#9a9a9a] font-sans text-right mt-1.5">Photo: Julien Maculan / Unsplash</p>
         </div>
       </div>
 
@@ -280,7 +280,7 @@ export default function AnniversaryEventPage() {
         <section className="max-w-3xl">
           <div>
             <div className="flex items-baseline gap-3 mb-4">
-              <h2 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Objectives</h2>
+              <h2 className="type-label text-[#0c7c59] font-sans">Objectives</h2>
               <div className="flex-1 h-px bg-[#e2e2dc]" />
             </div>
             <ul className="list-disc pl-5 space-y-1.5 text-[#2d2d2d] leading-relaxed">
@@ -292,7 +292,7 @@ export default function AnniversaryEventPage() {
         {/* Sessions */}
         <section>
           <div className="flex items-baseline gap-3 mb-8">
-            <h2 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Programme</h2>
+            <h2 className="type-label text-[#0c7c59] font-sans">Programme</h2>
             <div className="flex-1 h-px bg-[#e2e2dc]" />
           </div>
           <div className="space-y-10">

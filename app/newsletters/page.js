@@ -11,9 +11,9 @@ export default function NewslettersPage() {
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
         <div className="max-w-site mx-auto">
-          <h1 className="text-4xl font-bold mb-3">Newsletters</h1>
+          <h1 className="type-h1 mb-3">Newsletters</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
-          <p className="text-white/80 max-w-2xl leading-relaxed">
+          <p className="type-lead text-white/80 max-w-2xl">
             AVERT publishes biannual newsletters highlighting network events, announcements, research opportunities, and member news.
           </p>
         </div>
@@ -27,7 +27,7 @@ export default function NewslettersPage() {
         </div>
 
         <div className="mt-12 border-t border-[#e2e2dc] pt-8">
-          <p className="text-sm text-[#717171] leading-relaxed">
+          <p className="type-small text-[#717171] leading-relaxed">
             To receive future newsletters, subscribe using the form on the{' '}
             <Link href="/#newsletter" className="text-[#0c7c59] hover:underline">homepage</Link>.
           </p>
@@ -51,14 +51,14 @@ function NewsletterCard({ nl }) {
       {...linkProps}
       className="group border border-[#e2e2dc] hover:border-[#0c7c59] bg-white p-6 transition-colors flex flex-col"
     >
-      <p className="text-xs text-[#999999] font-sans mb-2">{nl.date}</p>
+      <p className="type-caption text-[#999999] font-sans mb-2">{nl.date}</p>
       <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors mb-3 flex-1">
         {nl.title}
       </h3>
       {nl.summary && (
-        <p className="text-sm text-[#717171] leading-relaxed mb-3 line-clamp-2">{nl.summary}</p>
+        <p className="type-small text-[#717171] leading-relaxed mb-3 line-clamp-2">{nl.summary}</p>
       )}
-      <p className="text-xs text-[#0c7c59] font-semibold font-sans mt-auto">Read newsletter →</p>
+      <p className="type-caption text-[#0c7c59] font-semibold font-sans mt-auto">Read newsletter →</p>
     </Tag>
   )
 }

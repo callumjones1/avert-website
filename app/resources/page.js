@@ -21,9 +21,9 @@ export default function ResourcesPage() {
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
         <div className="max-w-site mx-auto">
-          <h1 className="text-4xl font-bold mb-3">Resources</h1>
+          <h1 className="type-h1 mb-3">Resources</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
-          <p className="text-white/80 max-w-2xl leading-relaxed">
+          <p className="type-lead text-white/80 max-w-2xl">
             Reports, data and resources on radicalisation and violent extremism from partner organisations, government agencies and the wider field.
           </p>
         </div>

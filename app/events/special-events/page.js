@@ -11,10 +11,10 @@ export default function SpecialEventsPage() {
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
         <div className="max-w-site mx-auto">
-          <Link href="/events" className="text-white/60 hover:text-white text-sm mb-6 inline-block font-sans transition-colors">← Events</Link>
-          <h1 className="text-4xl font-bold mb-3 mt-4">Special Events</h1>
+          <Link href="/events" className="type-small text-white/60 hover:text-white mb-6 inline-block font-sans transition-colors">← Events</Link>
+          <h1 className="type-h1 mb-3 mt-4">Special Events</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
-          <p className="text-white/80 max-w-2xl leading-relaxed">
+          <p className="type-lead text-white/80 max-w-2xl">
             One-off multi-session panel series marking significant anniversaries and milestones, distinct from AVERT's recurring webinars and annual symposiums.
           </p>
         </div>
@@ -29,15 +29,15 @@ export default function SpecialEventsPage() {
               className="group block border border-[#e2e2dc] hover:border-[#0c7c59] bg-white overflow-hidden transition-colors"
             >
               <div className="p-6 md:p-8">
-                <p className="text-xs text-[#999999] font-sans mb-2">{ev.dates}</p>
-                <h2 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] text-lg leading-snug transition-colors mb-2">
+                <p className="type-caption text-[#999999] font-sans mb-2">{ev.dates}</p>
+                <h2 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors mb-2">
                   {ev.title}
                 </h2>
                 {ev.description && (
-                  <p className="text-sm text-[#5a5a5a] leading-relaxed max-w-2xl">{ev.description}</p>
+                  <p className="type-small text-[#5a5a5a] leading-relaxed max-w-2xl">{ev.description}</p>
                 )}
                 {ev.session_count > 0 && (
-                  <p className="text-xs font-semibold text-[#0c7c59] font-sans mt-4">
+                  <p className="type-caption font-semibold text-[#0c7c59] font-sans mt-4">
                     {ev.session_count} session recording{ev.session_count !== 1 ? 's' : ''} →
                   </p>
                 )}

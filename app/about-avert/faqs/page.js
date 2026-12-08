@@ -67,8 +67,8 @@ export default function FaqsPage() {
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
         <div className="max-w-site mx-auto">
-          <Link href="/about-avert" className="text-white/60 hover:text-white text-sm mb-6 inline-block font-sans transition-colors">← About</Link>
-          <h1 className="text-4xl font-bold mb-3 mt-4">Frequently Asked Questions</h1>
+          <Link href="/about-avert" className="type-small text-white/60 hover:text-white mb-6 inline-block font-sans transition-colors">← About</Link>
+          <h1 className="type-h1 mb-3 mt-4">Frequently Asked Questions</h1>
           <div className="w-12 h-0.5 bg-white/40" />
         </div>
       </div>
@@ -78,10 +78,10 @@ export default function FaqsPage() {
           {faqs.map((faq, i) => (
             <details key={i} className="group py-6" open={i === 0}>
               <summary className="flex items-start justify-between gap-6 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-                <h2 className="text-xl font-bold text-[#1a1a1a] leading-snug group-hover:text-[#0c7c59] transition-colors">{faq.q}</h2>
+                <h2 className="type-h2 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors">{faq.q}</h2>
                 <span className="flex-shrink-0 text-2xl leading-none text-[#0c7c59] transition-transform group-open:rotate-45" aria-hidden="true">+</span>
               </summary>
-              <div className="space-y-3 text-lg text-[#2d2d2d] leading-relaxed mt-4">
+              <div className="type-body space-y-3 text-[#2d2d2d] leading-relaxed mt-4">
                 {faq.body.map((item, j) =>
                   Array.isArray(item) ? (
                     <ul key={j} className="space-y-1.5 pl-1">
@@ -102,18 +102,18 @@ export default function FaqsPage() {
         </div>
 
         <div className="max-w-4xl mt-10 bg-[#f7f7f5] border border-[#e2e2dc] p-8">
-          <h3 className="text-xl font-bold text-[#1a1a1a] mb-3">Still have questions?</h3>
-          <p className="text-[#2d2d2d] text-base leading-relaxed mb-4">
+          <h3 className="type-h3 text-[#1a1a1a] mb-3">Still have questions?</h3>
+          <p className="type-body text-[#2d2d2d] leading-relaxed mb-4">
             Get in touch with the AVERT team at{' '}
             <a href="mailto:adi-avert@deakin.edu.au" className="text-[#0c7c59] hover:underline">
               adi-avert@deakin.edu.au
             </a>
           </p>
           <div className="flex gap-4 flex-wrap">
-            <Link href="/opportunities/research" className="bg-[#0c7c59] text-white px-5 py-2.5 text-sm font-semibold uppercase tracking-wide hover:bg-[#0a6b4d] transition-colors font-sans">
+            <Link href="/opportunities/research" className="type-small bg-[#0c7c59] text-white px-5 py-2.5 font-semibold uppercase tracking-wide hover:bg-[#0a6b4d] transition-colors font-sans">
               Research Membership
             </Link>
-            <Link href="/opportunities/affiliate" className="border border-[#0c7c59] text-[#0c7c59] px-5 py-2.5 text-sm font-semibold uppercase tracking-wide hover:bg-[#0c7c59] hover:text-white transition-colors font-sans">
+            <Link href="/opportunities/affiliate" className="type-small border border-[#0c7c59] text-[#0c7c59] px-5 py-2.5 font-semibold uppercase tracking-wide hover:bg-[#0c7c59] hover:text-white transition-colors font-sans">
               Affiliate Membership
             </Link>
           </div>

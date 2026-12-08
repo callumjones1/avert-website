@@ -62,10 +62,10 @@ export default function RecordingsPage() {
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
         <div className="max-w-site mx-auto">
-          <Link href="/events" className="text-white/60 hover:text-white text-sm mb-6 inline-block font-sans">← Events</Link>
-          <h1 className="text-4xl font-bold mb-3 mt-4">Webinar Recordings</h1>
+          <Link href="/events" className="type-small text-white/60 hover:text-white mb-6 inline-block font-sans">← Events</Link>
+          <h1 className="type-h1 mb-3 mt-4">Webinar Recordings</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
-          <p className="text-white/80 max-w-2xl leading-relaxed">
+          <p className="type-lead text-white/80 max-w-2xl">
             Recordings of past AVERT webinars are available below. AVERT regularly hosts events featuring the latest research on violent extremism, terrorism, and countering violent extremism.
           </p>
         </div>
@@ -76,14 +76,14 @@ export default function RecordingsPage() {
           {years.map((year) => (
             <div key={year}>
               <div className="flex items-center gap-4 mb-6">
-                <h2 className="text-2xl font-bold text-[#1a1a1a]">{year}</h2>
+                <h2 className="type-h2 text-[#1a1a1a]">{year}</h2>
                 <div className="flex-1 h-px bg-[#e2e2dc]" />
               </div>
               <div className="space-y-3">
                 {recordings[year].map((title, i) => (
                   <div key={i} className="flex items-start gap-4 border border-[#e2e2dc] bg-white p-4">
                     <div className="w-1 h-full bg-[#0c7c59] flex-shrink-0 self-stretch min-h-4" />
-                    <p className="text-sm text-[#2d2d2d] leading-snug py-0.5">{title}</p>
+                    <p className="type-small text-[#2d2d2d] leading-snug py-0.5">{title}</p>
                   </div>
                 ))}
               </div>
@@ -93,10 +93,10 @@ export default function RecordingsPage() {
 
         <div className="mt-14 bg-[#f7f7f5] border border-[#e2e2dc] p-8">
           <h3 className="font-bold text-[#1a1a1a] mb-3">Symposium Recordings</h3>
-          <p className="text-sm text-[#2d2d2d] leading-relaxed mb-4">
+          <p className="type-small text-[#2d2d2d] leading-relaxed mb-4">
             Recordings from the AVERT International Research Symposia are also available.
           </p>
-          <Link href="/events/conferences" className="text-sm text-[#0c7c59] hover:underline font-semibold font-sans">
+          <Link href="/events/conferences" className="type-small text-[#0c7c59] hover:underline font-semibold font-sans">
             View past conferences →
           </Link>
         </div>

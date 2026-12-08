@@ -59,8 +59,8 @@ export default function WebinarCarousel({ webinars }) {
                     </div>
                   </div>
                   <div className="pt-3">
-                    <p className="text-xs text-[#999999] font-sans mb-1">{w.year}</p>
-                    <p className="text-sm font-medium text-[#2d2d2d] group-hover:text-[#0c7c59] leading-snug line-clamp-2 transition-colors duration-150 font-sans">
+                    <p className="type-caption text-[#999999] font-sans mb-1">{w.year}</p>
+                    <p className="type-small font-medium text-[#2d2d2d] group-hover:text-[#0c7c59] leading-snug line-clamp-2 transition-colors duration-150 font-sans">
                       {w.title}
                     </p>
                   </div>
@@ -72,12 +72,12 @@ export default function WebinarCarousel({ webinars }) {
                       <svg className="w-7 h-7 text-[#c0c0c0]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 10l4.553-2.069A1 1 0 0121 8.862v6.276a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
                       </svg>
-                      <span className="text-xs text-[#b0b0b0] font-sans">No recording</span>
+                      <span className="type-caption text-[#b0b0b0] font-sans">No recording</span>
                     </div>
                   </div>
                   <div className="pt-3">
-                    <p className="text-xs text-[#999999] font-sans mb-1">{w.year}</p>
-                    <p className="text-sm font-medium text-[#888888] leading-snug line-clamp-2 font-sans">{w.title}</p>
+                    <p className="type-caption text-[#999999] font-sans mb-1">{w.year}</p>
+                    <p className="type-small font-medium text-[#888888] leading-snug line-clamp-2 font-sans">{w.title}</p>
                   </div>
                 </div>
               )}

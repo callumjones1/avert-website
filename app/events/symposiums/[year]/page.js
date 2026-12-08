@@ -23,7 +23,7 @@ export default async function SymposiumPage({ params }) {
     <>
       {sym.international_note && (
         <div className="bg-[#e8f5f0] border-b border-[#0c7c59]/20 px-6 py-3">
-          <p className="max-w-site mx-auto text-sm text-[#0a6b4d] font-sans">
+          <p className="type-small max-w-site mx-auto text-[#0a6b4d] font-sans">
             <strong className="font-semibold">International submissions welcome:</strong>
             {' '}{sym.international_note}
           </p>
@@ -31,31 +31,31 @@ export default async function SymposiumPage({ params }) {
       )}
       <div className="bg-[#0c7c59] text-white py-14 px-6">
         <div className="max-w-site mx-auto">
-          <Link href="/events/symposiums" className="text-white/60 hover:text-white text-sm mb-6 inline-block font-sans transition-colors">← Symposiums</Link>
+          <Link href="/events/symposiums" className="type-small text-white/60 hover:text-white mb-6 inline-block font-sans transition-colors">← Symposiums</Link>
           {sym.location_notice ? (
             <div className="mt-4 mb-4 font-sans">
-              <span className="inline-block bg-[#f5c518] text-[#1a1a1a] text-xs font-bold uppercase tracking-widest px-3 py-1 mb-2">
+              <span className="type-label inline-block bg-[#f5c518] text-[#1a1a1a] px-3 py-1 mb-2">
                 {sym.location_notice}
               </span>
-              <p className="text-white text-lg md:text-xl font-bold">{sym.dates} – {sym.location}</p>
+              <p className="type-body text-white font-bold">{sym.dates} – {sym.location}</p>
             </div>
           ) : (
-            <p className="text-white/60 text-sm mt-4 mb-2 font-sans">{sym.dates} · {sym.location}</p>
+            <p className="type-small text-white/60 mt-4 mb-2 font-sans">{sym.dates} · {sym.location}</p>
           )}
-          <h1 className="text-3xl md:text-4xl font-bold leading-tight mb-2">{sym.title}</h1>
+          <h1 className="type-h1 mb-2">{sym.title}</h1>
           {sym.theme && (
-            <p className="text-white/80 text-lg italic mt-2">{sym.theme}</p>
+            <p className="type-lead text-white/80 italic mt-2">{sym.theme}</p>
           )}
           {sym.registrations_closed ? (
-            <span className="inline-block bg-white/15 text-white text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mt-5 font-sans">
+            <span className="type-label inline-block bg-white/15 text-white px-3 py-1.5 mt-5 font-sans">
               Registrations Closed
             </span>
           ) : sym.register_url ? (
-            <span className="inline-block bg-white/15 text-white text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mt-5 font-sans">
+            <span className="type-label inline-block bg-white/15 text-white px-3 py-1.5 mt-5 font-sans">
               Registrations Open
             </span>
           ) : sym.cfp && (
-            <span className="inline-block bg-white/15 text-white text-xs font-semibold uppercase tracking-widest px-3 py-1.5 mt-5 font-sans">
+            <span className="type-label inline-block bg-white/15 text-white px-3 py-1.5 mt-5 font-sans">
               {sym.cfp_closed ? 'Call for Proposals Closed' : 'Call for Proposals Open'}
             </span>
           )}
@@ -74,7 +74,7 @@ export default async function SymposiumPage({ params }) {
 
         {sym.registration_notice && (
           <section className="max-w-3xl bg-[#e8f5f0] border-l-4 border-[#0c7c59] px-6 py-5 space-y-3">
-            <h2 className="font-bold text-[#0a6b4d] text-lg">{sym.registration_notice.heading}</h2>
+            <h2 className="type-h3 text-[#0a6b4d]">{sym.registration_notice.heading}</h2>
             {sym.registration_notice.paragraphs.map((para, i) => (
               <p key={i} className="text-[#2d2d2d] leading-relaxed">{para}</p>
             ))}
@@ -94,7 +94,7 @@ export default async function SymposiumPage({ params }) {
                 href={sym.register_url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-6 py-3 text-sm font-semibold uppercase tracking-wide transition-colors font-sans"
+                className="type-small inline-flex items-center gap-2 bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-6 py-3 font-semibold uppercase tracking-wide transition-colors font-sans"
               >
                 Register Now →
               </a>
@@ -106,8 +106,8 @@ export default async function SymposiumPage({ params }) {
                 rel="noopener noreferrer"
                 className={
                   sym.register_url
-                    ? "inline-flex items-center gap-2 border border-[#0c7c59] text-[#0c7c59] hover:bg-[#e8f5f0] px-6 py-3 text-sm font-semibold uppercase tracking-wide transition-colors font-sans"
-                    : "inline-flex items-center gap-2 bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-6 py-3 text-sm font-semibold uppercase tracking-wide transition-colors font-sans"
+                    ? "inline-flex items-center gap-2 border border-[#0c7c59] text-[#0c7c59] hover:bg-[#e8f5f0] px-6 py-3 type-small font-semibold uppercase tracking-wide transition-colors font-sans"
+                    : "inline-flex items-center gap-2 bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-6 py-3 type-small font-semibold uppercase tracking-wide transition-colors font-sans"
                 }
               >
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -132,7 +132,7 @@ export default async function SymposiumPage({ params }) {
         {sym.program_url && sym.program_embed && (
           <section>
             <div className="flex items-baseline gap-3 mb-6">
-              <h2 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Program at a Glance</h2>
+              <h2 className="type-label text-[#0c7c59] font-sans">Program at a Glance</h2>
               <div className="flex-1 h-px bg-[#e2e2dc]" />
             </div>
             <div className="border border-[#e2e2dc] bg-[#f7f7f5] max-w-4xl">
@@ -142,7 +142,7 @@ export default async function SymposiumPage({ params }) {
                 className="w-full h-[75vh] min-h-[500px]"
               />
             </div>
-            <p className="text-sm text-[#5a5a5a] font-sans mt-3">
+            <p className="type-small text-[#5a5a5a] font-sans mt-3">
               Can&apos;t see the program?{' '}
               <a href={sym.program_url} target="_blank" rel="noopener noreferrer" className="text-[#0c7c59] font-semibold hover:underline">
                 Open the PDF in a new tab →
@@ -155,7 +155,7 @@ export default async function SymposiumPage({ params }) {
         {sym.keynotes?.length > 0 && (
           <section>
             <div className="flex items-baseline gap-3 mb-6">
-              <h2 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">
+              <h2 className="type-label text-[#0c7c59] font-sans">
                 Keynote Speaker{sym.keynotes.length > 1 ? 's' : ''}
               </h2>
               <div className="flex-1 h-px bg-[#e2e2dc]" />
@@ -169,11 +169,11 @@ export default async function SymposiumPage({ params }) {
                     </div>
                   )}
                   {k.day && (
-                    <p className="text-xs text-white bg-[#0c7c59] inline-block px-2 py-0.5 font-semibold uppercase tracking-widest font-sans mb-2">{k.day} Keynote</p>
+                    <p className="type-label text-white bg-[#0c7c59] inline-block px-2 py-0.5 font-sans mb-2">{k.day} Keynote</p>
                   )}
                   <p className="font-bold text-[#1a1a1a] leading-snug mb-1">{k.name}</p>
-                  <p className="text-xs text-[#0c7c59] font-semibold font-sans mb-3">{k.institution}</p>
-                  <p className="text-sm text-[#5a5a5a] leading-relaxed">{k.bio}</p>
+                  <p className="type-caption text-[#0c7c59] font-semibold font-sans mb-3">{k.institution}</p>
+                  <p className="type-small text-[#5a5a5a] leading-relaxed">{k.bio}</p>
                 </div>
               ))}
             </div>
@@ -184,14 +184,14 @@ export default async function SymposiumPage({ params }) {
         {sym.cfp?.key_dates?.length > 0 && (
           <section className="max-w-3xl">
             <div className="flex items-baseline gap-3 mb-6">
-              <h2 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Key Dates</h2>
+              <h2 className="type-label text-[#0c7c59] font-sans">Key Dates</h2>
               <div className="flex-1 h-px bg-[#e2e2dc]" />
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {sym.cfp.key_dates.map((d, i) => (
                 <div key={i} className="border border-[#e2e2dc] bg-[#f7f7f5] px-4 py-3">
-                  <p className="text-xs uppercase tracking-wide text-[#0c7c59] font-semibold font-sans mb-1">{d.label}</p>
-                  <p className="text-sm text-[#2d2d2d] font-sans">{d.date}</p>
+                  <p className="type-label text-[#0c7c59] font-sans mb-1">{d.label}</p>
+                  <p className="type-small text-[#2d2d2d] font-sans">{d.date}</p>
                 </div>
               ))}
             </div>
@@ -202,7 +202,7 @@ export default async function SymposiumPage({ params }) {
         {sym.topics?.length > 0 && (
           <section className="max-w-3xl">
             <div className="flex items-baseline gap-3 mb-6">
-              <h2 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Symposium Topics</h2>
+              <h2 className="type-label text-[#0c7c59] font-sans">Symposium Topics</h2>
               <div className="flex-1 h-px bg-[#e2e2dc]" />
             </div>
             <ul className="list-disc pl-5 space-y-1.5 text-[#2d2d2d] leading-relaxed">
@@ -216,7 +216,7 @@ export default async function SymposiumPage({ params }) {
           <section className="max-w-3xl space-y-10">
             <div>
               <div className="flex items-baseline gap-3 mb-6">
-                <h2 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Call for Proposals</h2>
+                <h2 className="type-label text-[#0c7c59] font-sans">Call for Proposals</h2>
                 <div className="flex-1 h-px bg-[#e2e2dc]" />
               </div>
               {sym.cfp.outcomes_notice ? (
@@ -257,8 +257,8 @@ export default async function SymposiumPage({ params }) {
                 <div className="space-y-5">
                   {sym.cfp.categories.map((c, i) => (
                     <div key={i} className="border-l-2 border-[#0c7c59]/30 pl-4">
-                      <p className="font-semibold text-[#1a1a1a] text-sm mb-1 font-sans">{c.name}</p>
-                      <p className="text-sm text-[#5a5a5a] leading-relaxed">{c.description}</p>
+                      <p className="type-small font-semibold text-[#1a1a1a] mb-1 font-sans">{c.name}</p>
+                      <p className="type-small text-[#5a5a5a] leading-relaxed">{c.description}</p>
                     </div>
                   ))}
                 </div>
@@ -268,7 +268,7 @@ export default async function SymposiumPage({ params }) {
             {sym.cfp.requirements?.length > 0 && (
               <div>
                 <h3 className="font-bold text-[#1a1a1a] mb-3">All Proposals Should Include</h3>
-                <ul className="list-disc pl-5 space-y-1.5 text-[#2d2d2d] leading-relaxed text-sm">
+                <ul className="type-small list-disc pl-5 space-y-1.5 text-[#2d2d2d] leading-relaxed">
                   {sym.cfp.requirements.map((r, i) => <li key={i}>{r}</li>)}
                 </ul>
               </div>
@@ -280,8 +280,8 @@ export default async function SymposiumPage({ params }) {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {sym.cfp.key_dates.map((d, i) => (
                     <div key={i} className="border border-[#e2e2dc] bg-[#f7f7f5] px-4 py-3">
-                      <p className="text-xs uppercase tracking-wide text-[#0c7c59] font-semibold font-sans mb-1">{d.label}</p>
-                      <p className="text-sm text-[#2d2d2d] font-sans">{d.date}</p>
+                      <p className="type-label text-[#0c7c59] font-sans mb-1">{d.label}</p>
+                      <p className="type-small text-[#2d2d2d] font-sans">{d.date}</p>
                     </div>
                   ))}
                 </div>
@@ -294,13 +294,13 @@ export default async function SymposiumPage({ params }) {
                   href={sym.cfp.submission_url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-6 py-3 text-sm font-semibold uppercase tracking-wide transition-colors font-sans"
+                  className="type-small inline-block bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-6 py-3 font-semibold uppercase tracking-wide transition-colors font-sans"
                 >
                   Submit a Proposal →
                 </a>
               )}
               {sym.cfp.enquiries_email && (
-                <p className="text-sm text-[#5a5a5a] font-sans">
+                <p className="type-small text-[#5a5a5a] font-sans">
                   Enquiries: <a href={`mailto:${sym.cfp.enquiries_email}`} className="text-[#0c7c59] hover:underline font-semibold">{sym.cfp.enquiries_contact || sym.cfp.enquiries_email}</a>
                 </p>
               )}
@@ -312,7 +312,7 @@ export default async function SymposiumPage({ params }) {
         {sym.recordings?.length > 0 && (
           <section>
             <div className="flex items-baseline gap-3 mb-6">
-              <h2 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Session Recordings</h2>
+              <h2 className="type-label text-[#0c7c59] font-sans">Session Recordings</h2>
               <div className="flex-1 h-px bg-[#e2e2dc]" />
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
@@ -339,7 +339,7 @@ export default async function SymposiumPage({ params }) {
                       </div>
                     </div>
                   </div>
-                  <p className="text-sm font-medium text-[#2d2d2d] group-hover:text-[#0c7c59] leading-snug line-clamp-2 transition-colors mt-2 font-sans">
+                  <p className="type-small font-medium text-[#2d2d2d] group-hover:text-[#0c7c59] leading-snug line-clamp-2 transition-colors mt-2 font-sans">
                     {rec.title}
                   </p>
                 </a>
@@ -352,7 +352,7 @@ export default async function SymposiumPage({ params }) {
         {!(sym.recordings?.length > 0) && sym.recordings_pending && (
           <section>
             <div className="flex items-baseline gap-3 mb-6">
-              <h2 className="text-xs font-semibold uppercase tracking-widest text-[#0c7c59] font-sans">Session Recordings</h2>
+              <h2 className="type-label text-[#0c7c59] font-sans">Session Recordings</h2>
               <div className="flex-1 h-px bg-[#e2e2dc]" />
             </div>
             <div className="max-w-3xl border border-[#e2e2dc] bg-[#f7f7f5] px-6 py-5">

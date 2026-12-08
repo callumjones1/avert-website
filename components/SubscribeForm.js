@@ -17,7 +17,7 @@ export default function SubscribeForm() {
         name="EMAIL"
         placeholder="Your email address"
         required
-        className="flex-1 md:w-72 px-4 py-2.5 text-sm text-[#111] bg-white focus:outline-none font-sans"
+        className="type-body flex-1 md:w-72 px-4 py-2.5 text-[#111] bg-white focus:outline-none font-sans"
       />
       {/* Honeypot field — must stay hidden and empty; Mailchimp uses it to catch bots */}
       <div aria-hidden="true" style={{ position: 'absolute', left: '-5000px' }}>
@@ -25,7 +25,7 @@ export default function SubscribeForm() {
       </div>
       <button
         type="submit"
-        className="bg-[#1a1a1a] hover:bg-black text-white px-5 py-2.5 text-sm font-semibold uppercase tracking-wide transition-colors font-sans flex-shrink-0"
+        className="type-small bg-[#1a1a1a] hover:bg-black text-white px-5 py-2.5 font-semibold uppercase tracking-wide transition-colors font-sans flex-shrink-0"
       >
         Subscribe
       </button>

@@ -16,24 +16,24 @@ function EventCard({ event }) {
     <div className="border border-[#e2e2dc] bg-white overflow-hidden">
       {event.date_aedt && (
         <div className="bg-[#0c7c59] text-white px-5 py-4">
-          <p className="text-base font-bold font-sans leading-snug">{event.date_aedt}</p>
+          <p className="type-body font-bold font-sans leading-snug">{event.date_aedt}</p>
           {event.date_other && (
-            <p className="text-sm opacity-70 mt-1 font-sans">{event.date_other}</p>
+            <p className="type-small opacity-70 mt-1 font-sans">{event.date_other}</p>
           )}
         </div>
       )}
       <div className="p-5">
         <div className="flex flex-wrap gap-1.5 mb-3">
           {event.platform && (
-            <span className="text-xs bg-[#e8f5f0] text-[#0c7c59] px-2 py-0.5 font-semibold font-sans">{event.platform}</span>
+            <span className="type-caption bg-[#e8f5f0] text-[#0c7c59] px-2 py-0.5 font-semibold font-sans">{event.platform}</span>
           )}
           {event.format && (
-            <span className="text-xs bg-[#ebebeb] text-[#5a5a5a] px-2 py-0.5 font-sans">{event.format}</span>
+            <span className="type-caption bg-[#ebebeb] text-[#5a5a5a] px-2 py-0.5 font-sans">{event.format}</span>
           )}
         </div>
-        <h3 className="text-lg font-bold text-[#1a1a1a] mb-2 leading-snug">{event.title}</h3>
+        <h3 className="type-h3 text-[#1a1a1a] mb-2">{event.title}</h3>
         {event.description && (
-          <p className="text-sm text-[#5a5a5a] leading-relaxed mb-4 line-clamp-3">{event.description}</p>
+          <p className="type-small text-[#5a5a5a] leading-relaxed mb-4 line-clamp-3">{event.description}</p>
         )}
         {speakers.length > 0 && (
           <div className="flex flex-col gap-3">
@@ -45,8 +45,8 @@ function EventCard({ event }) {
                   </div>
                 )}
                 <div className="min-w-0">
-                  {s.name && <p className="text-sm font-semibold text-[#0c7c59] font-sans">{s.name}</p>}
-                  {s.title && <p className="text-sm text-[#717171] font-sans mt-0.5 leading-snug">{s.title}</p>}
+                  {s.name && <p className="type-small font-semibold text-[#0c7c59] font-sans">{s.name}</p>}
+                  {s.title && <p className="type-small text-[#717171] font-sans mt-0.5 leading-snug">{s.title}</p>}
                 </div>
               </div>
             ))}
@@ -57,14 +57,14 @@ function EventCard({ event }) {
             href={event.register_url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block mt-5 bg-[#0c7c59] hover:bg-[#0a6b4d] text-white px-5 py-2.5 text-sm font-semibold uppercase tracking-wide transition-colors font-sans"
+            className="type-small inline-block mt-5 bg-[#0c7c59] hover:bg-[#0a6b4d] text-white px-5 py-2.5 font-semibold uppercase tracking-wide transition-colors font-sans"
           >
             Register →
           </a>
         ) : event.detail_url && (
           <Link
             href={event.detail_url}
-            className="inline-block mt-5 bg-[#0c7c59] hover:bg-[#0a6b4d] text-white px-5 py-2.5 text-sm font-semibold uppercase tracking-wide transition-colors font-sans"
+            className="type-small inline-block mt-5 bg-[#0c7c59] hover:bg-[#0a6b4d] text-white px-5 py-2.5 font-semibold uppercase tracking-wide transition-colors font-sans"
           >
             {event.detail_label || 'Learn More →'}
           </Link>
@@ -84,17 +84,17 @@ export default function UpcomingEvents({ events, limit = 2 }) {
         shown.map((event, i) => <EventCard key={i} event={event} />)
       ) : (
         <div className="border border-[#e2e2dc] bg-[#f7f7f5] p-6">
-          <p className="text-base text-[#2d2d2d] leading-relaxed">
+          <p className="type-body text-[#2d2d2d] leading-relaxed">
             No upcoming events are scheduled just now — new webinars will be announced here.
           </p>
-          <Link href="/events-webinars" className="inline-block mt-3 text-base font-semibold text-[#0c7c59] hover:underline font-sans">
+          <Link href="/events-webinars" className="type-body inline-block mt-3 font-semibold text-[#0c7c59] hover:underline font-sans">
             Watch past webinar recordings →
           </Link>
         </div>
       )}
       <Link
         href="/events"
-        className="block text-center border-2 border-[#0c7c59] text-[#0c7c59] hover:bg-[#0c7c59] hover:text-white px-5 py-3 text-base font-semibold transition-colors font-sans"
+        className="type-body block text-center border-2 border-[#0c7c59] text-[#0c7c59] hover:bg-[#0c7c59] hover:text-white px-5 py-3 font-semibold transition-colors font-sans"
       >
         {remaining > 0
           ? `${remaining} more upcoming event${remaining === 1 ? '' : 's'} →`

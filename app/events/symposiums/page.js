@@ -11,10 +11,10 @@ export default function SymposiumsPage() {
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
         <div className="max-w-site mx-auto">
-          <Link href="/events" className="text-white/60 hover:text-white text-sm mb-6 inline-block font-sans transition-colors">← Events</Link>
-          <h1 className="text-4xl font-bold mb-3 mt-4">Symposiums</h1>
+          <Link href="/events" className="type-small text-white/60 hover:text-white mb-6 inline-block font-sans transition-colors">← Events</Link>
+          <h1 className="type-h1 mb-3 mt-4">Symposiums</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
-          <p className="text-white/80 max-w-2xl leading-relaxed">
+          <p className="type-lead text-white/80 max-w-2xl">
             AVERT hosts annual international research symposiums bringing together researchers, practitioners, and policymakers working on violent extremism and countering violent extremism.
           </p>
         </div>
@@ -33,38 +33,38 @@ export default function SymposiumsPage() {
                   <p className="text-2xl font-bold font-sans">{sym.year}</p>
                 </div>
                 <div className="flex-1 p-6 md:p-8">
-                  <h2 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] text-lg leading-snug transition-colors mb-1">
+                  <h2 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors mb-1">
                     {sym.title}
                   </h2>
                   {sym.theme && (
-                    <p className="text-sm text-[#0c7c59] font-semibold italic mb-2 font-sans">{sym.theme}</p>
+                    <p className="type-small text-[#0c7c59] font-semibold italic mb-2 font-sans">{sym.theme}</p>
                   )}
-                  <p className="text-xs text-[#999999] font-sans mb-3">{sym.dates} · {sym.location}</p>
+                  <p className="type-caption text-[#999999] font-sans mb-3">{sym.dates} · {sym.location}</p>
                   {sym.keynotes?.length > 0 && (
-                    <p className="text-sm text-[#5a5a5a] font-sans">
+                    <p className="type-small text-[#5a5a5a] font-sans">
                       <span className="font-semibold text-[#3d3d3d]">Keynote{sym.keynotes.length > 1 ? 's' : ''}: </span>
                       {sym.keynotes.map(k => k.name).join(' · ')}
                     </p>
                   )}
                   <div className="flex items-center gap-4 mt-4">
                     {sym.recordings?.length > 0 ? (
-                      <span className="text-xs font-semibold text-[#0c7c59] font-sans">
+                      <span className="type-caption font-semibold text-[#0c7c59] font-sans">
                         {sym.recordings.length} session recording{sym.recordings.length !== 1 ? 's' : ''} →
                       </span>
                     ) : sym.recordings_pending ? (
-                      <span className="text-xs font-semibold text-[#0c7c59] font-sans">
+                      <span className="type-caption font-semibold text-[#0c7c59] font-sans">
                         Session recordings coming soon →
                       </span>
                     ) : sym.registrations_closed ? (
-                      <span className="text-xs font-semibold text-[#0c7c59] font-sans">
+                      <span className="type-caption font-semibold text-[#0c7c59] font-sans">
                         Registrations Closed{sym.program_embed && ' · Program now available →'}
                       </span>
                     ) : sym.register_url ? (
-                      <span className="text-xs font-semibold text-[#0c7c59] font-sans">
+                      <span className="type-caption font-semibold text-[#0c7c59] font-sans">
                         Registrations Open →
                       </span>
                     ) : sym.cfp ? (
-                      <span className="text-xs font-semibold text-[#0c7c59] font-sans">
+                      <span className="type-caption font-semibold text-[#0c7c59] font-sans">
                         {sym.cfp_closed ? 'Call for Proposals Closed' : 'Call for Proposals Open →'}
                       </span>
                     ) : null}

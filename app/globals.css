@@ -18,6 +18,81 @@
   --container-site: 100rem; /* 1600px */
 }
 
+/* ─────────────────────────────────────────────────────────────────────────
+   TYPOGRAPHY PRESETS — the single source of truth for text size site-wide.
+   Every heading/paragraph is tagged with one of the `type-*` classes below.
+   Change a value here and it changes everywhere that preset is used.
+   ───────────────────────────────────────────────────────────────────────── */
+:root {
+  --type-display: 3.5rem;   /* 56px  homepage hero heading */
+  --type-h1:      2.5rem;   /* 40px  page titles */
+  --type-h2:      1.875rem; /* 30px  section headings */
+  --type-h3:      1.25rem;  /* 20px  card / item titles, sub-sections */
+  --type-h4:      1.0625rem;/* 17px  minor headings (bold) */
+  --type-lead:    1.25rem;  /* 20px  intro paragraph under a page title */
+  --type-body:    1.0625rem;/* 17px  standard paragraph text */
+  --type-small:   0.9375rem;/* 15px  card summaries, metadata, buttons */
+  --type-caption: 0.8125rem;/* 13px  dates, fine print */
+  --type-label:   0.8125rem;/* 13px  UPPERCASE eyebrow labels */
+
+  /* On phones, headings shrink by this factor so long titles still fit. */
+  --type-mobile-scale: 0.8;
+}
+
+@utility type-display {
+  font-size: calc(var(--type-display) * 0.7);
+  line-height: 1.12;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  @media (width >= 64rem) { font-size: var(--type-display); }
+}
+@utility type-h1 {
+  font-size: calc(var(--type-h1) * var(--type-mobile-scale));
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  @media (width >= 48rem) { font-size: var(--type-h1); }
+}
+@utility type-h2 {
+  font-size: calc(var(--type-h2) * var(--type-mobile-scale));
+  line-height: 1.2;
+  font-weight: 700;
+  @media (width >= 48rem) { font-size: var(--type-h2); }
+}
+@utility type-h3 {
+  font-size: var(--type-h3);
+  line-height: 1.35;
+  font-weight: 700;
+}
+@utility type-h4 {
+  font-size: var(--type-h4);
+  line-height: 1.4;
+  font-weight: 600;
+}
+@utility type-lead {
+  font-size: var(--type-lead);
+  line-height: 1.6;
+}
+@utility type-body {
+  font-size: var(--type-body);
+  line-height: 1.7;
+}
+@utility type-small {
+  font-size: var(--type-small);
+  line-height: 1.55;
+}
+@utility type-caption {
+  font-size: var(--type-caption);
+  line-height: 1.5;
+}
+@utility type-label {
+  font-size: var(--type-label);
+  line-height: 1.4;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
 :root {
   color-scheme: light;
   --green: #0c7c59;
@@ -36,7 +111,7 @@ body {
   background: #ffffff;
   color: var(--text);
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
-  font-size: var(--text-base);
+  font-size: var(--type-body);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -46,13 +121,14 @@ button, input, select, textarea, optgroup {
 }
 
 .prose-article p {
+  font-size: var(--type-body);
   margin-bottom: 1.25rem;
   line-height: 1.85;
   color: #2d2d2d;
 }
 
 .prose-article h2 {
-  font-size: 1.25rem;
+  font-size: var(--type-h3);
   font-weight: 700;
   margin-top: 2rem;
   margin-bottom: 0.75rem;
@@ -60,7 +136,7 @@ button, input, select, textarea, optgroup {
 }
 
 .prose-article h3 {
-  font-size: 1.1rem;
+  font-size: var(--type-h4);
   font-weight: 700;
   margin-top: 1.75rem;
   margin-bottom: 0.5rem;
@@ -68,7 +144,7 @@ button, input, select, textarea, optgroup {
 }
 
 .prose-article h4 {
-  font-size: 1.05rem;
+  font-size: var(--type-body);
   font-weight: 700;
   margin-top: 1.5rem;
   margin-bottom: 0.5rem;
@@ -104,6 +180,7 @@ button, input, select, textarea, optgroup {
 }
 
 .prose-article li {
+  font-size: var(--type-body);
   margin-bottom: 0.4rem;
   line-height: 1.75;
   color: #2d2d2d;
@@ -119,13 +196,14 @@ button, input, select, textarea, optgroup {
 
 /* Newsletter body — same rhythm as prose-article */
 .newsletter-body p {
+  font-size: var(--type-body);
   margin-bottom: 1.1rem;
   line-height: 1.8;
   color: #2d2d2d;
 }
 
 .newsletter-body h2.nl-h2 {
-  font-size: 1.2rem;
+  font-size: var(--type-h3);
   font-weight: 700;
   margin-top: 2.5rem;
   margin-bottom: 0.75rem;
@@ -135,7 +213,7 @@ button, input, select, textarea, optgroup {
 }
 
 .newsletter-body h3.nl-h3 {
-  font-size: 1.05rem;
+  font-size: var(--type-h4);
   font-weight: 700;
   margin-top: 1.75rem;
   margin-bottom: 0.5rem;
@@ -143,7 +221,7 @@ button, input, select, textarea, optgroup {
 }
 
 .newsletter-body h4.nl-h4 {
-  font-size: 1rem;
+  font-size: var(--type-body);
   font-weight: 700;
   margin-top: 1.25rem;
   margin-bottom: 0.4rem;
@@ -151,6 +229,7 @@ button, input, select, textarea, optgroup {
 }
 
 .newsletter-body li {
+  font-size: var(--type-body);
   margin-bottom: 0.35rem;
   line-height: 1.75;
   color: #2d2d2d;

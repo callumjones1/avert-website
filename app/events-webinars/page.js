@@ -32,7 +32,7 @@ function WebinarTile({ title, videoId }) {
           </div>
         </div>
         <div className="pt-2.5">
-          <p className="text-sm font-medium text-[#2d2d2d] group-hover:text-[#0c7c59] leading-snug line-clamp-3 transition-colors duration-150 font-sans">
+          <p className="type-small font-medium text-[#2d2d2d] group-hover:text-[#0c7c59] leading-snug line-clamp-3 transition-colors duration-150 font-sans">
             {title}
           </p>
         </div>
@@ -50,11 +50,11 @@ function WebinarTile({ title, videoId }) {
           <svg className="w-7 h-7 text-[#c8c8c8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 10l4.553-2.069A1 1 0 0121 8.862v6.276a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
           </svg>
-          <span className="text-xs text-[#b0b0b0] font-sans">No recording</span>
+          <span className="type-caption text-[#b0b0b0] font-sans">No recording</span>
         </div>
       </div>
       <div className="pt-2.5">
-        <p className="text-sm font-medium text-[#888888] leading-snug line-clamp-3 font-sans">
+        <p className="type-small font-medium text-[#888888] leading-snug line-clamp-3 font-sans">
           {title}
         </p>
       </div>
@@ -69,10 +69,10 @@ export default function WebinarsPage() {
     <>
       <div className="bg-[#0c7c59] text-white py-14 px-6">
         <div className="max-w-site mx-auto">
-          <Link href="/events" className="text-white/60 hover:text-white text-sm mb-6 inline-block font-sans transition-colors">← Events</Link>
-          <h1 className="text-4xl font-bold mb-3 mt-4">Webinars</h1>
+          <Link href="/events" className="type-small text-white/60 hover:text-white mb-6 inline-block font-sans transition-colors">← Events</Link>
+          <h1 className="type-h1 mb-3 mt-4">Webinars</h1>
           <div className="w-12 h-0.5 bg-white/40 mb-4" />
-          <p className="text-white/80 max-w-2xl leading-relaxed">
+          <p className="type-lead text-white/80 max-w-2xl">
             AVERT regularly hosts online webinars featuring leading researchers on violent extremism, terrorism, radicalisation, and countering violent extremism.
           </p>
         </div>
@@ -83,7 +83,7 @@ export default function WebinarsPage() {
           {years.map((year) => (
             <div key={year}>
               <div className="flex items-center gap-4 mb-8">
-                <h2 className="text-2xl font-bold text-[#1a1a1a]">{year}</h2>
+                <h2 className="type-h2 text-[#1a1a1a]">{year}</h2>
                 <div className="flex-1 h-px bg-[#e2e2dc]" />
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">

@@ -22,8 +22,8 @@ const INTERESTS = [
   'To contribute to dialogue and debate on key issues in researching AVERT-based topics through participation in seminars, conferences, symposia and other events',
 ]
 
-const inputClass = 'w-full border border-[#e2e2dc] px-3 py-2 text-sm text-[#1a1a1a] focus:outline-none focus:border-[#0c7c59] font-sans'
-const labelClass = 'block text-sm font-semibold text-[#1a1a1a] mb-1 font-sans'
+const inputClass = 'w-full border border-[#e2e2dc] px-3 py-2 type-body text-[#1a1a1a] focus:outline-none focus:border-[#0c7c59] font-sans'
+const labelClass = 'block type-small font-semibold text-[#1a1a1a] mb-1 font-sans'
 
 export default function ResearchMembershipForm() {
   const [status, setStatus] = useState('idle') // idle | submitting | success | error
@@ -71,7 +71,7 @@ export default function ResearchMembershipForm() {
     return (
       <div className="bg-[#f7f7f5] border border-[#e2e2dc] p-8">
         <h3 className="font-bold text-[#1a1a1a] mb-2">Application received</h3>
-        <p className="text-sm text-[#2d2d2d] leading-relaxed">
+        <p className="type-small text-[#2d2d2d] leading-relaxed">
           Thanks for applying for Research Membership. The AVERT team will review your application and be in touch.
         </p>
       </div>
@@ -81,7 +81,7 @@ export default function ResearchMembershipForm() {
   return (
     <div className="bg-[#f7f7f5] border border-[#e2e2dc] p-8">
       <h3 className="font-bold text-[#1a1a1a] mb-3">Apply for Research Membership</h3>
-      <p className="text-sm text-[#2d2d2d] leading-relaxed mb-6">
+      <p className="type-small text-[#2d2d2d] leading-relaxed mb-6">
         If you are interested in joining AVERT as a research member and fulfil the above criteria,
         please complete the form below to apply.
       </p>
@@ -137,7 +137,7 @@ export default function ResearchMembershipForm() {
           <label className={labelClass}>Are you <span className="text-[#0c7c59]">*</span></label>
           <div className="space-y-2 mt-2">
             {APPLICANT_TYPES.map((option) => (
-              <label key={option} className="flex items-start gap-2 text-sm text-[#2d2d2d] font-sans">
+              <label key={option} className="type-small flex items-start gap-2 text-[#2d2d2d] font-sans">
                 <input
                   type="radio"
                   name="applicant_type"
@@ -150,7 +150,7 @@ export default function ResearchMembershipForm() {
                 {option}
               </label>
             ))}
-            <label className="flex items-start gap-2 text-sm text-[#2d2d2d] font-sans">
+            <label className="type-small flex items-start gap-2 text-[#2d2d2d] font-sans">
               <input
                 type="radio"
                 name="applicant_type"
@@ -185,10 +185,10 @@ export default function ResearchMembershipForm() {
           <label className={labelClass}>
             Please tick one or more of the boxes below regarding your main interests in joining AVERT <span className="text-[#0c7c59]">*</span>
           </label>
-          <p className="text-xs text-[#717171] mb-2 font-sans">Please tick all that apply</p>
+          <p className="type-caption text-[#717171] mb-2 font-sans">Please tick all that apply</p>
           <div className="space-y-2">
             {INTERESTS.map((option) => (
-              <label key={option} className="flex items-start gap-2 text-sm text-[#2d2d2d] font-sans">
+              <label key={option} className="type-small flex items-start gap-2 text-[#2d2d2d] font-sans">
                 <input
                   type="checkbox"
                   checked={interests.includes(option)}
@@ -198,7 +198,7 @@ export default function ResearchMembershipForm() {
                 {option}
               </label>
             ))}
-            <label className="flex items-start gap-2 text-sm text-[#2d2d2d] font-sans">
+            <label className="type-small flex items-start gap-2 text-[#2d2d2d] font-sans">
               <input
                 type="checkbox"
                 checked={interests.includes('Other')}
@@ -228,13 +228,13 @@ export default function ResearchMembershipForm() {
         </div>
 
         {status === 'error' && (
-          <p className="text-sm text-red-700">Something went wrong sending your application. Please try again or email adi-avert@deakin.edu.au directly.</p>
+          <p className="type-small text-red-700">Something went wrong sending your application. Please try again or email adi-avert@deakin.edu.au directly.</p>
         )}
 
         <button
           type="submit"
           disabled={status === 'submitting'}
-          className="inline-block bg-[#0c7c59] text-white px-6 py-3 text-sm font-semibold uppercase tracking-wide hover:bg-[#0a6b4d] transition-colors font-sans disabled:opacity-60"
+          className="type-small inline-block bg-[#0c7c59] text-white px-6 py-3 font-semibold uppercase tracking-wide hover:bg-[#0a6b4d] transition-colors font-sans disabled:opacity-60"
         >
           {status === 'submitting' ? 'Submitting…' : 'Submit Application'}
         </button>
