@@ -16,6 +16,9 @@
   /* Site-wide content width: every page container, the navbar and the footer use
      `max-w-site`. Change this one value to widen/narrow the whole site. */
   --container-site: 100rem; /* 1600px */
+
+  /* Single site font stack, used by <body> and by Tailwind's `font-sans`. */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 }
 
 /* ─────────────────────────────────────────────────────────────────────────
@@ -110,7 +113,7 @@
 body {
   background: #ffffff;
   color: var(--text);
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-family: var(--font-sans);
   font-size: var(--type-body);
   -webkit-font-smoothing: antialiased;
 }
