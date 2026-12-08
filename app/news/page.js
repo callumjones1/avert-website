@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { getPreview } from '@/lib/preview'
 import newsData from '@/data/news.json'
 
 export const metadata = {
@@ -31,12 +32,12 @@ export default function NewsPage() {
                 {item.date && (
                   <p className="type-label text-[#999999] mb-3 font-sans">{item.date}</p>
                 )}
-                <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors flex-1">
+                <h3 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors line-clamp-2 min-h-[2lh]">
                   {item.title}
                 </h3>
                 {item.body_html && (
-                  <p className="type-small text-[#717171] mt-2 line-clamp-2 leading-relaxed">
-                    {item.body_html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().substring(0, 120)}…
+                  <p className="type-small text-[#717171] mt-2 line-clamp-3 min-h-[3lh] leading-relaxed">
+                    {getPreview(item.body_html, item.title)}
                   </p>
                 )}
               </div>

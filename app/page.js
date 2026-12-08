@@ -7,6 +7,7 @@ import eventsData from '@/data/events.json'
 import newslettersData from '@/data/newsletters.json'
 import WebinarCarousel from '@/components/WebinarCarousel'
 import UpcomingEvents from '@/components/UpcomingEvents'
+import { getPreview } from '@/lib/preview'
 import LeaveNotice from '@/components/LeaveNotice' // temporary — remove after leave period
 
 export const metadata = {
@@ -30,47 +31,7 @@ function cleanTitle(title) {
   return title.replace(/<[^>]*>/g, '').trim()
 }
 
-function stripHtml(html) {
-  if (!html) return ''
-  return html
-    .replace(/<\/?(p|h[1-6]|li|br|div)[^>]*>/gi, '\n')
-    .replace(/<[^>]*>/g, '')
-    .replace(/&amp;/g, '&')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&nbsp;/g, ' ')
-    .replace(/&ndash;/g, '–')
-    .replace(/&mdash;/g, '—')
-    .replace(/&#\d+;/g, '')
-}
 
-function getPreview(bodyHtml, title) {
-  if (!bodyHtml) return ''
-  const plain = stripHtml(bodyHtml)
-  const lines = plain.split('\n').map(l => l.trim()).filter(Boolean)
-  const junk = new RegExp(
-    [
-      '^Written By$',
-      '^Apple User$',
-      '^AVERT Research Network$',
-      '^Lydia Khalil$',
-      '^\\d{1,2}\\s+\\w{3,}$',
-      'on Unsplash',
-      '^Photo:',
-      '^Originally published',
-      '^Orginally published',
-    ].join('|'),
-    'i'
-  )
-  const titleNorm = title?.toLowerCase().trim() ?? ''
-  const candidates = lines.filter(l =>
-    !junk.test(l) &&
-    l.toLowerCase().trim() !== titleNorm &&
-    l.length > 40
-  )
-  const first = candidates[0] ?? ''
-  return first.length > 180 ? first.substring(0, 180) + '…' : first
-}
 
 export default function HomePage() {
   const latestNewsletter = newslettersData[0]
@@ -166,11 +127,11 @@ export default function HomePage() {
                   <p className="type-label text-[#0c7c59] mb-3 font-sans">
                     Newsletter · {latestNewsletter.date}
                   </p>
-                  <h3 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors">
+                  <h3 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors line-clamp-2 min-h-[2lh]">
                     {latestNewsletter.title}
                   </h3>
                   {latestNewsletter.summary && (
-                    <p className="type-small text-[#717171] mt-3 line-clamp-3 leading-relaxed">
+                    <p className="type-small text-[#717171] mt-3 line-clamp-3 min-h-[3lh] leading-relaxed">
                       {latestNewsletter.summary}
                     </p>
                   )}
@@ -185,11 +146,11 @@ export default function HomePage() {
                   {item.date && (
                     <p className="type-label text-[#999999] mb-3 font-sans">{item.date}</p>
                   )}
-                  <h3 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors">
+                  <h3 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors line-clamp-2 min-h-[2lh]">
                     {cleanTitle(item.title)}
                   </h3>
                   {item.body_html && (
-                    <p className="type-small text-[#717171] mt-3 line-clamp-3 leading-relaxed">
+                    <p className="type-small text-[#717171] mt-3 line-clamp-3 min-h-[3lh] leading-relaxed">
                       {getPreview(item.body_html, item.title)}
                     </p>
                   )}
@@ -225,7 +186,7 @@ export default function HomePage() {
               <Link
                 key={article.slug}
                 href={`/commentary/${article.slug}`}
-                className="group border border-[#e2e2dc] hover:border-[#0c7c59] bg-white p-5 transition-colors"
+                className="group border border-[#e2e2dc] hover:border-[#0c7c59] bg-white p-6 transition-colors"
               >
                 <div className="flex items-center gap-2 mb-2">
                   {article.author && (
@@ -235,11 +196,11 @@ export default function HomePage() {
                     <span className="type-caption text-[#999999] font-sans">{article.date}</span>
                   )}
                 </div>
-                <h3 className="type-h4 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors">
+                <h3 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors line-clamp-2 min-h-[2lh]">
                   {article.title}
                 </h3>
                 {article.body_html && (
-                  <p className="type-small text-[#717171] mt-2 line-clamp-3 leading-relaxed">
+                  <p className="type-small text-[#717171] mt-2 line-clamp-3 min-h-[3lh] leading-relaxed">
                     {getPreview(article.body_html, article.title)}
                   </p>
                 )}
