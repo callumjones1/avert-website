@@ -42,6 +42,15 @@
   --type-mobile-scale: 0.8;
 }
 
+/* On laptop-sized screens (e.g. a 1440–1512px MacBook) the 1600px site width
+   would fill the screen edge to edge. Cap content at 90% of the viewport there
+   so there's always a visible side margin; big monitors still get the full 1600px. */
+@media (width >= 64rem) {
+  :root {
+    --container-site: min(100rem, 90vw);
+  }
+}
+
 @utility type-display {
   font-size: calc(var(--type-display) * 0.7);
   line-height: 1.12;
