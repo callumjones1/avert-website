@@ -91,7 +91,7 @@ export default function AffiliateMembershipForm() {
   if (status === 'success') {
     return (
       <div className="bg-[#f7f7f5] border border-[#e2e2dc] p-8">
-        <h3 className="font-bold text-[#1a1a1a] mb-2">Application received</h3>
+        <h3 className="type-h3 text-[#1a1a1a] mb-2">Application received</h3>
         <p className="type-small text-[#2d2d2d] leading-relaxed">
           Thanks for applying for Affiliate Membership. The AVERT team will be in touch.
         </p>
@@ -101,7 +101,7 @@ export default function AffiliateMembershipForm() {
 
   return (
     <div className="bg-[#f7f7f5] border border-[#e2e2dc] p-8">
-      <h3 className="font-bold text-[#1a1a1a] mb-3">Become an Affiliate Member</h3>
+      <h3 className="type-h3 text-[#1a1a1a] mb-3">Become an Affiliate Member</h3>
       <p className="type-small text-[#2d2d2d] leading-relaxed mb-6">
         If you are interested in joining AVERT as an affiliate member, please complete the form below to apply.
       </p>

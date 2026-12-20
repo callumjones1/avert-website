@@ -68,7 +68,7 @@ export default function AboutPage() {
 
           <div className="space-y-4">
             <div className="bg-[#f7f7f5] border border-[#e2e2dc] p-6">
-              <h3 className="type-h4 text-[#1a1a1a] uppercase tracking-wide mb-4 font-sans">About the Network</h3>
+              <h3 className="type-h3 text-[#1a1a1a] mb-4 font-sans">About the Network</h3>
               <ul className="type-body space-y-3">
                 <li><Link href="/about-avert/governance" className="text-[#0c7c59] hover:underline">Structure & Governance →</Link></li>
                 <li><Link href="/about-avert/faqs" className="text-[#0c7c59] hover:underline">FAQs →</Link></li>
@@ -87,13 +87,13 @@ export default function AboutPage() {
               </ul>
             </div>
             <div className="bg-[#e8f5f0] border border-[#0c7c59]/20 p-6">
-              <h3 className="type-h4 text-[#0c7c59] uppercase tracking-wide mb-3 font-sans">Supported by</h3>
+              <h3 className="type-h3 text-[#0c7c59] mb-3 font-sans">Supported by</h3>
               <p className="type-body text-[#2d2d2d] leading-relaxed">
                 Alfred Deakin Institute for Citizenship and Globalisation, Deakin University, Melbourne, Australia.
               </p>
             </div>
             <div className="bg-[#f7f7f5] border border-[#e2e2dc] p-6">
-              <h3 className="type-h4 text-[#1a1a1a] uppercase tracking-wide mb-3 font-sans">Contact</h3>
+              <h3 className="type-h3 text-[#1a1a1a] mb-3 font-sans">Contact</h3>
               <a href="mailto:adi-avert@deakin.edu.au" className="type-body text-[#0c7c59] hover:underline break-all">
                 adi-avert@deakin.edu.au
               </a>

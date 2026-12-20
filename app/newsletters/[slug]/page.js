@@ -46,7 +46,7 @@ export default async function NewsletterPage({ params }) {
 
         {others.length > 0 && (
           <div className="max-w-3xl mt-16 pt-10 border-t border-[#e2e2dc]">
-            <h2 className="type-label text-[#0c7c59] mb-6 font-sans">Other Issues</h2>
+            <h2 className="type-h2 text-[#0c7c59] mb-6 font-sans">Other Issues</h2>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
               {others.map(other => (
                 <Link key={other.slug} href={`/newsletters/${other.slug}`}

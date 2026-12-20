@@ -62,7 +62,7 @@ export default function ResourcesList({ resources }) {
                           {r.type}
                         </span>
                       </div>
-                      <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors mb-1">
+                      <h3 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors mb-1">
                         {r.title}
                       </h3>
                       <p className="type-small text-[#717171]">{r.source}</p>

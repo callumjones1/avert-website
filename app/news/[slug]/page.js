@@ -65,7 +65,7 @@ export default async function NewsArticle({ params }) {
       {related.length > 0 && (
         <div className="bg-[#f7f7f5] border-t border-[#e2e2dc]">
           <div className="max-w-site mx-auto px-6 py-12">
-            <h2 className="type-h3 text-[#1a1a1a] mb-6">More News</h2>
+            <h2 className="type-h2 text-[#1a1a1a] mb-6">More News</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {related.map((r) => (
                 <Link
@@ -76,7 +76,7 @@ export default async function NewsArticle({ params }) {
                   {r.date && (
                     <p className="type-label text-[#999999] mb-2 font-sans">{r.date}</p>
                   )}
-                  <h3 className="type-h4 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors">
+                  <h3 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors">
                     {r.title}
                   </h3>
                 </Link>

@@ -81,14 +81,14 @@ function SearchPageInner() {
 
           {newsResults.length > 0 && (
             <section className="mb-10">
-              <h2 className="type-label text-[#0c7c59] mb-4 font-sans">News</h2>
+              <h2 className="type-h2 text-[#0c7c59] mb-4 font-sans">News</h2>
               <div className="divide-y divide-[#e2e2dc]">
                 {newsResults.map(item => (
                   <Link key={item.slug} href={`/news/${item.slug}`} className="block py-4 group">
                     {item.date && (
                       <p className="type-label text-[#999999] mb-1 font-sans">{item.date}</p>
                     )}
-                    <h3 className="font-semibold text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors leading-snug">
+                    <h3 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors">
                       {item.title}
                     </h3>
                   </Link>
@@ -99,7 +99,7 @@ function SearchPageInner() {
 
           {commentaryResults.length > 0 && (
             <section className="mb-10">
-              <h2 className="type-label text-[#0c7c59] mb-4 font-sans">Commentary</h2>
+              <h2 className="type-h2 text-[#0c7c59] mb-4 font-sans">Commentary</h2>
               <div className="divide-y divide-[#e2e2dc]">
                 {commentaryResults.map(item => (
                   <Link key={item.slug} href={`/commentary/${item.slug}`} className="block py-4 group">
@@ -111,7 +111,7 @@ function SearchPageInner() {
                         <span className="type-caption text-[#999999] font-sans">{item.date}</span>
                       )}
                     </div>
-                    <h3 className="font-semibold text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors leading-snug">
+                    <h3 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors">
                       {item.title}
                     </h3>
                   </Link>
@@ -122,11 +122,11 @@ function SearchPageInner() {
 
           {peopleResults.length > 0 && (
             <section className="mb-10">
-              <h2 className="type-label text-[#0c7c59] mb-4 font-sans">People</h2>
+              <h2 className="type-h2 text-[#0c7c59] mb-4 font-sans">People</h2>
               <div className="divide-y divide-[#e2e2dc]">
                 {peopleResults.map(item => (
                   <Link key={item.slug} href={`/people/${item.slug}`} className="block py-4 group">
-                    <h3 className="font-semibold text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors">
+                    <h3 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors">
                       {item.name}
                     </h3>
                     {item.institution && (

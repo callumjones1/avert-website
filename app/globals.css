@@ -132,128 +132,79 @@ button, input, select, textarea, optgroup {
   font-family: inherit;
 }
 
-.prose-article p {
-  font-size: var(--type-body);
-  margin-bottom: 1.25rem;
-  line-height: 1.85;
-  color: #2d2d2d;
+/* ─────────────────────────────────────────────────────────────────────────
+   HEADINGS — one scheme site-wide. Every h1–h4, whether written in JSX or
+   arriving as rich-text HTML (newsletters, commentary, news, bios), renders at
+   its matching preset above. Components tag headings with the matching
+   `type-hN` class; never style an hN with a different level's preset.
+   ───────────────────────────────────────────────────────────────────────── */
+@layer base {
+  h1 { font-size: calc(var(--type-h1) * var(--type-mobile-scale)); line-height: 1.15; font-weight: 700; letter-spacing: -0.01em; }
+  h2 { font-size: calc(var(--type-h2) * var(--type-mobile-scale)); line-height: 1.2; font-weight: 700; }
+  h3 { font-size: var(--type-h3); line-height: 1.35; font-weight: 700; }
+  h4 { font-size: var(--type-h4); line-height: 1.4; font-weight: 600; }
+  @media (width >= 48rem) {
+    h1 { font-size: var(--type-h1); }
+    h2 { font-size: var(--type-h2); }
+  }
 }
 
-.prose-article h2 {
-  font-size: var(--type-h3);
-  font-weight: 700;
-  margin-top: 2rem;
-  margin-bottom: 0.75rem;
-  color: var(--charcoal);
+/* Rich-text bodies: spacing and colour only. Heading sizes come from the
+   global scheme above, so they match every other page. */
+.prose-article,
+.newsletter-body {
+  & p {
+    font-size: var(--type-body);
+    margin-bottom: 1.25rem;
+    line-height: 1.8;
+    color: #2d2d2d;
+  }
+  & h2, & h3, & h4 {
+    color: var(--charcoal);
+    margin-bottom: 0.6rem;
+  }
+  & h2 { margin-top: 2.5rem; }
+  & h3 { margin-top: 2rem; }
+  & h4 { margin-top: 1.5rem; }
+  & > :first-child { margin-top: 0; }
+  & img {
+    max-width: 100%;
+    height: auto;
+  }
+  & blockquote {
+    border-left: 3px solid var(--green);
+    padding-left: 1rem;
+    margin: 1.5rem 0;
+    color: var(--charcoal-mid);
+  }
+  & strong {
+    font-weight: 700;
+    color: var(--charcoal);
+  }
+  & em { font-style: italic; }
+  & ul, & ol {
+    padding-left: 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+  & li {
+    font-size: var(--type-body);
+    margin-bottom: 0.4rem;
+    line-height: 1.75;
+    color: #2d2d2d;
+    margin-left: 1.25rem;
+    list-style: disc;
+  }
+  & a {
+    color: var(--green);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
 }
 
-.prose-article h3 {
-  font-size: var(--type-h4);
-  font-weight: 700;
-  margin-top: 1.75rem;
-  margin-bottom: 0.5rem;
-  color: var(--charcoal);
-}
-
-.prose-article h4 {
-  font-size: var(--type-body);
-  font-weight: 700;
-  margin-top: 1.5rem;
-  margin-bottom: 0.5rem;
-  color: var(--charcoal);
-}
-
-.prose-article img {
-  max-width: 100%;
-  height: auto;
-  margin: 1.5rem 0;
-}
-
-.prose-article blockquote {
-  border-left: 3px solid var(--green);
-  padding-left: 1rem;
-  margin: 1.5rem 0;
-  color: var(--charcoal-mid);
-  font-style: italic;
-}
-
-.prose-article strong {
-  font-weight: 700;
-  color: var(--charcoal);
-}
-
-.prose-article em {
-  font-style: italic;
-}
-
-.prose-article ul, .prose-article ol {
-  padding-left: 1.5rem;
-  margin-bottom: 1.25rem;
-}
-
-.prose-article li {
-  font-size: var(--type-body);
-  margin-bottom: 0.4rem;
-  line-height: 1.75;
-  color: #2d2d2d;
-  margin-left: 1.25rem;
-  list-style: disc;
-}
-
-.prose-article a {
-  color: var(--green);
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
-/* Newsletter body — same rhythm as prose-article */
-.newsletter-body p {
-  font-size: var(--type-body);
-  margin-bottom: 1.1rem;
-  line-height: 1.8;
-  color: #2d2d2d;
-}
-
-.newsletter-body h2.nl-h2 {
-  font-size: var(--type-h3);
-  font-weight: 700;
-  margin-top: 2.5rem;
-  margin-bottom: 0.75rem;
-  padding-bottom: 0.4rem;
-  border-bottom: 2px solid var(--green);
-  color: var(--charcoal);
-}
-
-.newsletter-body h3.nl-h3 {
-  font-size: var(--type-h4);
-  font-weight: 700;
-  margin-top: 1.75rem;
-  margin-bottom: 0.5rem;
-  color: var(--charcoal);
-}
-
-.newsletter-body h4.nl-h4 {
-  font-size: var(--type-body);
-  font-weight: 700;
-  margin-top: 1.25rem;
-  margin-bottom: 0.4rem;
-  color: var(--charcoal-mid);
-}
-
-.newsletter-body li {
-  font-size: var(--type-body);
-  margin-bottom: 0.35rem;
-  line-height: 1.75;
-  color: #2d2d2d;
-  margin-left: 1.25rem;
-  list-style: disc;
-}
-
-.newsletter-body a {
-  color: var(--green);
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
+/* Commentary/news photos get vertical breathing room; newsletter images carry
+   their own inline spacing (floated headshots etc.). */
+.prose-article img { margin: 1.5rem 0; }
+.prose-article blockquote { font-style: italic; }
 
 .nav-link {
   position: relative;

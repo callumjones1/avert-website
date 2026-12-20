@@ -92,7 +92,7 @@ export default function RecordingsPage() {
         </div>
 
         <div className="mt-14 bg-[#f7f7f5] border border-[#e2e2dc] p-8">
-          <h3 className="font-bold text-[#1a1a1a] mb-3">Symposium Recordings</h3>
+          <h3 className="type-h3 text-[#1a1a1a] mb-3">Symposium Recordings</h3>
           <p className="type-small text-[#2d2d2d] leading-relaxed mb-4">
             Recordings from the AVERT International Research Symposia are also available.
           </p>

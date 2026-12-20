@@ -52,7 +52,7 @@ function NewsletterCard({ nl }) {
       className="group border border-[#e2e2dc] hover:border-[#0c7c59] bg-white p-6 transition-colors flex flex-col"
     >
       <p className="type-caption text-[#999999] font-sans mb-2">{nl.date}</p>
-      <h3 className="font-bold text-[#1a1a1a] group-hover:text-[#0c7c59] leading-snug transition-colors mb-3 flex-1">
+      <h3 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors mb-3 flex-1">
         {nl.title}
       </h3>
       {nl.summary && (

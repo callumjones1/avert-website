@@ -74,10 +74,10 @@ function Publications({ sections }) {
 
   return (
     <div className="mt-10 pt-10 border-t border-[#e2e2dc]">
-      <h2 className="type-h2 text-[#1a1a1a] mb-8 font-sans tracking-tight">Key Publications</h2>
+      <h2 className="type-h2 text-[#1a1a1a] mb-8 font-sans">Key Publications</h2>
       {sections.map((section) => (
         <div key={section.type} className="mb-8">
-          <h3 className="type-label text-[#717171] mb-3 font-sans">
+          <h3 className="type-h3 text-[#717171] mb-3 font-sans">
             {section.type}
           </h3>
           {/grant/i.test(section.type) ? <GrantsList items={section.items} /> : (
@@ -175,7 +175,7 @@ export default async function PersonPage({ params }) {
           <div className="md:col-span-1 space-y-6">
             {person.email && (
               <div>
-                <h4 className="type-label text-[#717171] mb-2 font-sans">Contact</h4>
+                <h4 className="type-h4 text-[#717171] mb-2 font-sans">Contact</h4>
                 <a
                   href={`mailto:${person.email}`}
                   className="type-body text-[#0c7c59] hover:underline break-all"
@@ -186,13 +186,13 @@ export default async function PersonPage({ params }) {
             )}
             {person.institution && (
               <div>
-                <h4 className="type-label text-[#717171] mb-2 font-sans">Institution</h4>
+                <h4 className="type-h4 text-[#717171] mb-2 font-sans">Institution</h4>
                 <p className="type-body text-[#2d2d2d]">{person.institution}</p>
               </div>
             )}
             {person.research_areas && (
               <div>
-                <h4 className="type-label text-[#717171] mb-3 font-sans">Research Areas</h4>
+                <h4 className="type-h4 text-[#717171] mb-3 font-sans">Research Areas</h4>
                 <div className="flex flex-wrap gap-1.5">
                   {person.research_areas.split(/[;,]/).map((k) => k.trim()).filter(Boolean).map((k) => (
                     <span

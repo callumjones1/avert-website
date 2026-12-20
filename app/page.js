@@ -113,7 +113,7 @@ export default function HomePage() {
           {/* News 2×2 grid */}
           <div className="lg:w-[63%] min-w-0">
             <div className="flex items-baseline justify-between mb-4">
-              <h3 className="type-h3 uppercase tracking-wide text-[#0c7c59] font-sans">Latest News</h3>
+              <h3 className="type-h3 text-[#0c7c59] font-sans">Latest News</h3>
               <Link href="/news" className="type-body text-[#0c7c59] hover:underline font-sans font-semibold">
                 All news →
               </Link>
@@ -162,7 +162,7 @@ export default function HomePage() {
           {/* Upcoming events panel — static, next two events + link to the rest */}
           <div className="lg:w-[33%] flex-shrink-0">
             <div className="flex items-baseline justify-between mb-4">
-              <h3 className="type-h3 uppercase tracking-wide text-[#0c7c59] font-sans">Upcoming Events</h3>
+              <h3 className="type-h3 text-[#0c7c59] font-sans">Upcoming Events</h3>
             </div>
             <UpcomingEvents events={upcomingEvents} />
           </div>

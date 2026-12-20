@@ -151,7 +151,7 @@ function SessionSection({ session }) {
 
       <div className="px-6 md:px-8 py-8 space-y-8">
         <div>
-          <h2 className="type-h2 text-[#1a1a1a] mb-3">{session.title}</h2>
+          <h3 className="type-h3 text-[#1a1a1a] mb-3">{session.title}</h3>
           <div className="space-y-3 max-w-3xl">
             {session.abstract.split('\n\n').map((para, i) => (
               <p key={i} className="text-[#2d2d2d] leading-relaxed">{para}</p>
@@ -178,7 +178,7 @@ function SessionSection({ session }) {
         {session.combined_lineup ? (
           <div>
             <div className="flex items-baseline gap-3 mb-4">
-              <h3 className="type-label text-[#0c7c59] font-sans">Speakers</h3>
+              <h4 className="type-h4 text-[#0c7c59] font-sans">Speakers</h4>
               <div className="flex-1 h-px bg-[#e2e2dc]" />
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -199,7 +199,7 @@ function SessionSection({ session }) {
             {session.moderator && (
               <div>
                 <div className="flex items-baseline gap-3 mb-4">
-                  <h3 className="type-label text-[#0c7c59] font-sans">Moderator</h3>
+                  <h4 className="type-h4 text-[#0c7c59] font-sans">Moderator</h4>
                   <div className="flex-1 h-px bg-[#e2e2dc]" />
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-3xl">
@@ -212,7 +212,7 @@ function SessionSection({ session }) {
             {session.panellists.length > 0 && (
               <div>
                 <div className="flex items-baseline gap-3 mb-4">
-                  <h3 className="type-label text-[#0c7c59] font-sans">Panellists</h3>
+                  <h4 className="type-h4 text-[#0c7c59] font-sans">Panellists</h4>
                   <div className="flex-1 h-px bg-[#e2e2dc]" />
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -228,7 +228,7 @@ function SessionSection({ session }) {
         {/* Recording */}
         <div>
           <div className="flex items-baseline gap-3 mb-4">
-            <h3 className="type-label text-[#0c7c59] font-sans">Recording</h3>
+            <h4 className="type-h4 text-[#0c7c59] font-sans">Recording</h4>
             <div className="flex-1 h-px bg-[#e2e2dc]" />
           </div>
           <RecordingTile videoId={session.recording_videoId} title={session.title} />
@@ -280,7 +280,7 @@ export default function AnniversaryEventPage() {
         <section className="max-w-3xl">
           <div>
             <div className="flex items-baseline gap-3 mb-4">
-              <h2 className="type-label text-[#0c7c59] font-sans">Objectives</h2>
+              <h2 className="type-h2 text-[#0c7c59] font-sans">Objectives</h2>
               <div className="flex-1 h-px bg-[#e2e2dc]" />
             </div>
             <ul className="list-disc pl-5 space-y-1.5 text-[#2d2d2d] leading-relaxed">
@@ -292,7 +292,7 @@ export default function AnniversaryEventPage() {
         {/* Sessions */}
         <section>
           <div className="flex items-baseline gap-3 mb-8">
-            <h2 className="type-label text-[#0c7c59] font-sans">Programme</h2>
+            <h2 className="type-h2 text-[#0c7c59] font-sans">Programme</h2>
             <div className="flex-1 h-px bg-[#e2e2dc]" />
           </div>
           <div className="space-y-10">

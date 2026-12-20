@@ -34,7 +34,7 @@ export default function ResearchMembershipPage() {
                 <div className="flex gap-5">
                   <div className="type-small w-8 h-8 bg-[#0c7c59] text-white rounded-full flex items-center justify-center font-bold flex-shrink-0 font-sans">1</div>
                   <div>
-                    <h3 className="font-bold text-[#1a1a1a] mb-2">Active Researcher</h3>
+                    <h3 className="type-h3 text-[#1a1a1a] mb-2">Active Researcher</h3>
                     <p className="type-small text-[#2d2d2d] leading-relaxed">
                       Research members must be active researchers in any discipline in the area of addressing violent extremism
                       and radicalisation to terrorism. 'Active research' is defined as having:
@@ -51,7 +51,7 @@ export default function ResearchMembershipPage() {
                 <div className="flex gap-5">
                   <div className="type-small w-8 h-8 bg-[#0c7c59] text-white rounded-full flex items-center justify-center font-bold flex-shrink-0 font-sans">2</div>
                   <div>
-                    <h3 className="font-bold text-[#1a1a1a] mb-2">Active Participation</h3>
+                    <h3 className="type-h3 text-[#1a1a1a] mb-2">Active Participation</h3>
                     <p className="type-small text-[#2d2d2d] leading-relaxed">
                       Research members are expected to be active participants in AVERT engagement activities and to share information
                       about their research projects, publications and related activities with other members through the AVERT Newsletter
@@ -82,7 +82,7 @@ export default function ResearchMembershipPage() {
 
           <div className="space-y-4">
             <div className="bg-[#f7f7f5] border border-[#e2e2dc] p-6">
-              <h3 className="type-label text-[#1a1a1a] mb-4 font-sans">Membership Options</h3>
+              <h3 className="type-h3 text-[#1a1a1a] mb-4 font-sans">Membership Options</h3>
               <ul className="type-small space-y-3">
                 <li><Link href="/opportunities/research" className="text-[#0c7c59] font-semibold">Research Membership</Link></li>
                 <li><Link href="/opportunities/affiliate" className="text-[#0c7c59] hover:underline">Affiliate Membership →</Link></li>
@@ -92,7 +92,7 @@ export default function ResearchMembershipPage() {
               </div>
             </div>
             <div className="bg-[#1a1a1a] text-white p-6">
-              <h3 className="type-label mb-2 font-sans">Questions?</h3>
+              <h3 className="type-h3 mb-2 font-sans">Questions?</h3>
               <p className="type-small text-[#999999] leading-relaxed mb-3">
                 Contact the AVERT team for any membership enquiries.
               </p>

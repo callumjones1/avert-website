@@ -108,7 +108,7 @@ export default function EventsPage() {
                           <span className="type-caption bg-[#f3f3f3] text-[#717171] px-2 py-0.5 font-sans">{event.format}</span>
                         )}
                       </div>
-                      <h3 className="type-h2 text-[#1a1a1a] mb-4">{event.title}</h3>
+                      <h3 className="type-h3 text-[#1a1a1a] mb-4">{event.title}</h3>
                       {event.description && (
                         <div className="type-body text-[#5a5a5a] leading-relaxed mb-5 max-w-2xl space-y-3">
                           {event.description.split('\n\n').map((para, pi) => (

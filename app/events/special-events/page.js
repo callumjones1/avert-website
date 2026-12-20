@@ -30,9 +30,9 @@ export default function SpecialEventsPage() {
             >
               <div className="p-6 md:p-8">
                 <p className="type-caption text-[#999999] font-sans mb-2">{ev.dates}</p>
-                <h2 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors mb-2">
+                <h3 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors mb-2">
                   {ev.title}
-                </h2>
+                </h3>
                 {ev.description && (
                   <p className="type-small text-[#5a5a5a] leading-relaxed max-w-2xl">{ev.description}</p>
                 )}

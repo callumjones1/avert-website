@@ -70,7 +70,7 @@ export default function ResearchMembershipForm() {
   if (status === 'success') {
     return (
       <div className="bg-[#f7f7f5] border border-[#e2e2dc] p-8">
-        <h3 className="font-bold text-[#1a1a1a] mb-2">Application received</h3>
+        <h3 className="type-h3 text-[#1a1a1a] mb-2">Application received</h3>
         <p className="type-small text-[#2d2d2d] leading-relaxed">
           Thanks for applying for Research Membership. The AVERT team will review your application and be in touch.
         </p>
@@ -80,7 +80,7 @@ export default function ResearchMembershipForm() {
 
   return (
     <div className="bg-[#f7f7f5] border border-[#e2e2dc] p-8">
-      <h3 className="font-bold text-[#1a1a1a] mb-3">Apply for Research Membership</h3>
+      <h3 className="type-h3 text-[#1a1a1a] mb-3">Apply for Research Membership</h3>
       <p className="type-small text-[#2d2d2d] leading-relaxed mb-6">
         If you are interested in joining AVERT as a research member and fulfil the above criteria,
         please complete the form below to apply.

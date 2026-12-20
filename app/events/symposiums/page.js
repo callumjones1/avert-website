@@ -33,9 +33,9 @@ export default function SymposiumsPage() {
                   <p className="text-2xl font-bold font-sans">{sym.year}</p>
                 </div>
                 <div className="flex-1 p-6 md:p-8">
-                  <h2 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors mb-1">
+                  <h3 className="type-h3 text-[#1a1a1a] group-hover:text-[#0c7c59] transition-colors mb-1">
                     {sym.title}
-                  </h2>
+                  </h3>
                   {sym.theme && (
                     <p className="type-small text-[#0c7c59] font-semibold italic mb-2 font-sans">{sym.theme}</p>
                   )}

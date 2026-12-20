@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="max-w-site mx-auto px-6 py-10 flex flex-col md:flex-row items-center gap-0 divide-y md:divide-y-0 md:divide-x divide-white/20">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6 w-full md:w-auto md:flex-1 py-6 md:py-0 md:pr-10">
             <div>
-              <h2 className="type-h3 mb-1">Stay Informed</h2>
+              <h3 className="type-h3 mb-1">Stay Informed</h3>
               <p className="type-small text-white/80 max-w-md">
                 Subscribe to the AVERT newsletter for updates on research, events, and commentary.
               </p>
@@ -18,7 +18,7 @@ export default function Footer() {
           </div>
           <div className="flex flex-col sm:flex-row md:flex-col items-center md:items-start gap-3 py-6 md:py-0 md:pl-10 flex-shrink-0">
             <div>
-              <h2 className="type-h3 mb-1">Join the Network</h2>
+              <h3 className="type-h3 mb-1">Join the Network</h3>
               <p className="type-small text-white/80">Research and affiliate memberships available.</p>
             </div>
             <Link
@@ -49,7 +49,7 @@ export default function Footer() {
 
           {/* Links */}
           <div>
-            <h4 className="type-label text-white mb-3 font-sans">Network</h4>
+            <h4 className="type-h4 text-white mb-3 font-sans">Network</h4>
             <ul className="type-small space-y-2">
               <li><Link href="/about-avert" className="hover:text-white transition-colors">About AVERT</Link></li>
               <li><Link href="/people" className="hover:text-white transition-colors">Researchers</Link></li>
@@ -59,7 +59,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="type-label text-white mb-3 font-sans">Research</h4>
+            <h4 className="type-h4 text-white mb-3 font-sans">Research</h4>
             <ul className="type-small space-y-2">
               <li><Link href="/publications" className="hover:text-white transition-colors">Publications</Link></li>
               <li><Link href="/resources" className="hover:text-white transition-colors">Resources</Link></li>

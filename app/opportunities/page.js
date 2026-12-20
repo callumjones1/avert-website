@@ -26,7 +26,7 @@ export default function OpportunitiesPage() {
             </p>
 
             <div className="mb-6">
-              <h2 className="type-h3 text-[#1a1a1a] mb-2">Current Opportunities</h2>
+              <h2 className="type-h2 text-[#1a1a1a] mb-2">Current Opportunities</h2>
               <div className="w-12 h-0.5 bg-[#0c7c59] mb-6" />
             </div>
 
@@ -193,7 +193,7 @@ export default function OpportunitiesPage() {
 
           <div className="space-y-4">
             <div className="bg-[#f7f7f5] border border-[#e2e2dc] p-6">
-              <h3 className="type-label text-[#1a1a1a] mb-3 font-sans">Join the Network</h3>
+              <h3 className="type-h3 text-[#1a1a1a] mb-3 font-sans">Join the Network</h3>
               <p className="type-small text-[#5a5a5a] leading-relaxed mb-4">
                 Interested in becoming an AVERT member? Learn about research and affiliate membership.
               </p>
@@ -202,7 +202,7 @@ export default function OpportunitiesPage() {
               </Link>
             </div>
             <div className="bg-[#1a1a1a] text-white p-6">
-              <h3 className="type-label mb-2 font-sans">Contact Us</h3>
+              <h3 className="type-h3 mb-2 font-sans">Contact Us</h3>
               <p className="type-small text-[#999999] leading-relaxed mb-3">
                 For funding opportunities or collaboration enquiries:
               </p>
