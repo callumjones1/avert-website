@@ -9,6 +9,7 @@ import WebinarCarousel from '@/components/WebinarCarousel'
 import UpcomingEvents from '@/components/UpcomingEvents'
 import { getPreview } from '@/lib/preview'
 import LeaveNotice from '@/components/LeaveNotice' // temporary — remove after leave period
+import OpportunityNotice from '@/components/OpportunityNotice' // temporary — remove after 29 Jan 2027
 
 export const metadata = {
   title: 'AVERT Research Network',
@@ -54,6 +55,7 @@ export default function HomePage() {
       <section className="bg-[#0c7c59] text-white">
         <div className="max-w-site mx-auto px-6 py-14 md:py-20 flex items-center gap-12 xl:gap-16">
           <div className="flex-1 min-w-0">
+            <OpportunityNotice />
             <LeaveNotice />
             <h1 className="type-display mb-5 font-sans">
               Addressing Violent Extremism and Radicalisation to Terrorism

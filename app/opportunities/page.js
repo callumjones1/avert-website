@@ -30,6 +30,46 @@ export default function OpportunitiesPage() {
               <div className="w-12 h-0.5 bg-[#0c7c59] mb-6" />
             </div>
 
+            <div id="christchurch-call-research" className="border border-[#e2e2dc] bg-[#f7f7f5] p-8 mb-6 scroll-mt-24">
+              <p className="type-label text-[#0c7c59] font-sans mb-2">Call for Research Proposals</p>
+              <h3 className="type-h3 text-[#1a1a1a] mb-2">
+                Christchurch Call Foundation: Advancing Research on Misogyny, Online Exploitation, and Violent Extremism
+              </h3>
+              <p className="type-small text-[#5a5a5a] font-sans mb-4">
+                Christchurch Call Foundation &middot; US$70,000 for an eight-month research partnership &middot; Expected to commence March 2027 &middot; <strong className="text-[#1a1a1a]">Applications close 23:59 UTC, 29 January 2027</strong>
+              </p>
+              <p className="text-[#2d2d2d] leading-relaxed mb-4">
+                The Christchurch Call Foundation is inviting proposals for a new research partnership exploring how misogyny and gender shape recruitment, coercion, and exploitation in emerging online environments associated with violent extremism. The project will focus on nihilistic violent extremism and sadistic online exploitation, examining how these harms intersect with online child safety and technology-facilitated gender-based violence.
+              </p>
+              <p className="text-[#2d2d2d] leading-relaxed mb-4">
+                While awareness of these threats is growing, significant gaps remain in understanding how gender influences people&rsquo;s experiences of recruitment, exploitation, and participation in harm, particularly among children and young people. The research will examine these dynamics across online platforms and explore how existing prevention and response efforts could be strengthened. Findings will inform practical recommendations and guidance for technology companies, governments, child-protection organisations, and civil society. The Foundation will lead the project in collaboration with the selected research partner(s), with engagement with technology companies a particular priority.
+              </p>
+              <p className="text-[#2d2d2d] leading-relaxed mb-4">
+                Applications are welcome from universities, research institutes, civil society organisations, and other organisations with relevant expertise in digital harms research and cross-sector collaboration. Organisations may apply individually or as part of a joint proposal, provided they can collectively deliver the full scope of work. The opportunity is open globally, with preference given to organisations involved in the Christchurch Call Community.
+              </p>
+              <p className="text-[#2d2d2d] leading-relaxed mb-4">
+                Questions should be sent to <a href="mailto:mischa@christchurchcall.org" className="text-[#0c7c59] hover:underline">mischa@christchurchcall.org</a> by 15 January 2027. Submit proposals to <a href="mailto:info@christchurchcall.org?subject=Advancing%20research%20on%20misogyny%20and%20violent%20extremism" className="text-[#0c7c59] hover:underline">info@christchurchcall.org</a> with the subject line &ldquo;Advancing research on misogyny and violent extremism&rdquo;.
+              </p>
+              <div className="flex flex-wrap gap-3">
+                <a
+                  href="https://www.christchurchcall.org/api/media/file/Call%20for%20proposals%20-%20Misogyny%20and%20NVE%20(PFD).pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="type-caption inline-block bg-[#0c7c59] text-white hover:bg-[#0a6b4d] px-4 py-2 font-semibold uppercase tracking-wide transition-colors font-sans"
+                >
+                  Full Call for Proposals (PDF) →
+                </a>
+                <a
+                  href="https://www.christchurchcall.org/news/christchurch-call-foundation-seeks-research-partners-to-advance-research-into-misogyny-online-exploitation-and-violent-extremism"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="type-caption inline-block border border-[#0c7c59] text-[#0c7c59] hover:bg-[#0c7c59] hover:text-white px-4 py-2 font-semibold uppercase tracking-wide transition-colors font-sans"
+                >
+                  Christchurch Call Announcement →
+                </a>
+              </div>
+            </div>
+
             <div className="border border-[#e2e2dc] bg-[#f7f7f5] p-8">
               <img
                 src="/images/griffith-university-logo.png"
