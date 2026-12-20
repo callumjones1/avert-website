@@ -12,7 +12,11 @@ export async function generateMetadata({ params }) {
   const { slug } = await params
   const nl = newslettersData.find(n => n.slug === slug)
   if (!nl) return {}
-  return { title: `${nl.title} — AVERT Research Network` }
+  return {
+    title: `${nl.title} — AVERT Research Network`,
+    // Drafts are reachable by direct URL for review but unlisted and not indexed.
+    ...(nl.draft && { robots: { index: false, follow: false } }),
+  }
 }
 
 export default async function NewsletterPage({ params }) {
@@ -20,7 +24,7 @@ export default async function NewsletterPage({ params }) {
   const nl = newslettersData.find(n => n.slug === slug)
   if (!nl || !nl.body_html) notFound()
 
-  const others = newslettersData.filter(n => n.slug !== slug && n.body_html).slice(0, 4)
+  const others = newslettersData.filter(n => n.slug !== slug && n.body_html && !n.draft).slice(0, 4)
 
   return (
     <>
