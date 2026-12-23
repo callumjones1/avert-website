@@ -3158,8 +3158,9 @@
     "institution": "Deakin University",
     "role": "Technical Coordinator",
     "research_areas": "",
-    "bio": "Callum D. Jones is a Research Associate in Criminology at Deakin University and lead investigator of a National Intelligence Postdoctoral Grant from the Office of National Intelligence. His research focuses on extremism, particularly the far right and the manosphere, and on organised crime, including outlaw motorcycle gangs and drug trafficking networks. Recent publications have appeared in *Terrorism and Political Violence*, *Studies in Conflict & Terrorism*, *New Media & Society*, and *Journal of Criminal Justice*.\nCallum also serves as Technical Coordinator of the AVERT Research Network, and as an Associate Editor of *Terrorism and Political Violence*, one of the leading journals in terrorism and extremism research.",
+    "bio": "Callum D. Jones is a Research Fellow in Criminology at Deakin University and lead investigator of a [National Intelligence Postdoctoral Grant](https://callumdjones.com/projects/nipg/) from the Office of National Intelligence. His research focuses on extremism, particularly the [far right](https://callumdjones.com/publications/research/?theme=far-right) and the [manosphere](https://callumdjones.com/publications/research/?theme=manosphere), and on organised crime, including [outlaw motorcycle gangs](https://callumdjones.com/publications/research/?theme=omcgs) and [drug trafficking networks](https://callumdjones.com/publications/research/?theme=drug-trafficking). Recent [publications](https://callumdjones.com/publications/research/) have appeared in *Terrorism and Political Violence*, *Studies in Conflict & Terrorism*, *New Media & Society*, and *Journal of Criminal Justice*.\nDr Jones is also a researcher on a [National Intelligence and Security Discovery Research Grant](https://callumdjones.com/projects/nidg/) on covert networks and an [Australian Research Council Discovery Project on outlaw motorcycle gangs](https://callumdjones.com/projects/omcg/). He previously worked on an Australian Institute of Criminology study of [ransomware criminal groups](https://callumdjones.com/projects/ransomware/). His [PhD](https://callumdjones.com/projects/phd/), completed at Monash University, mapped the Australian far right as an evolving network.\nCallum also serves as Technical Coordinator of the AVERT Research Network, and as an Associate Editor of *Terrorism and Political Violence*, one of the leading journals in terrorism and extremism research. His work has been [covered in the media](https://callumdjones.com/media/), including by SBS News, *Crikey* and the *Herald Sun*.",
     "email": "callum.jones@deakin.edu.au",
+    "website": "https://callumdjones.com/",
     "headshot": "callum-d-jones.jpg",
     "image_url": "https://images.squarespace-cdn.com/content/v1/6155080406f6bc53e0ef6a1b/91bd4b49-89e7-47d0-aac3-59535f4885cd/Picture5.png",
     "publications": [
@@ -3295,7 +3296,26 @@
         "items": [
           {
             "title": "Mapping anti-authority extremism: developing and applying a typology-driven AI classification model",
-            "funder": "Office of National Intelligence, National Intelligence Postdoctoral Grant | December 2026–December 2028 · $364,733.10"
+            "funder": "Office of National Intelligence, National Intelligence Postdoctoral Grant | December 2026–December 2028 · $364,733.10",
+            "url": "https://callumdjones.com/projects/nipg/"
+          },
+          {
+            "title": "Using network science analytics for identifying, anticipating, and disrupting covert threats",
+            "funder": "Office of National Intelligence, National Intelligence and Security Discovery Research Grant | December 2023–June 2027",
+            "authors": "Researcher (led by Chad Whelan)",
+            "url": "https://callumdjones.com/projects/nidg/"
+          },
+          {
+            "title": "Analysing and disrupting outlaw motorcycle gangs in Australia",
+            "funder": "Australian Research Council, Discovery Project DP240100161 | July 2024–June 2027",
+            "authors": "Researcher (led by David Bright)",
+            "url": "https://callumdjones.com/projects/omcg/"
+          },
+          {
+            "title": "Analysing the evolution and activities of ransomware criminal groups",
+            "funder": "Australian Institute of Criminology, Criminology Research Grant CRG 01/21–22",
+            "authors": "Whelan C, Bright D, Martin J, Jones C and Dupont B",
+            "url": "https://callumdjones.com/projects/ransomware/"
           }
         ]
       }

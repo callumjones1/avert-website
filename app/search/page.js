@@ -5,6 +5,7 @@ import Link from 'next/link'
 import newsData from '@/data/news.json'
 import commentaryData from '@/data/commentary.json'
 import peopleData from '@/data/people.json'
+import { plainBio } from '@/lib/plain-bio'
 
 function normalize(str) {
   return (str ?? '').toLowerCase()
@@ -43,7 +44,7 @@ function SearchPageInner() {
 
   const peopleResults = term
     ? peopleData
-        .filter(item => matchesQuery([item.name, item.title, item.institution, item.research_areas, item.bio], term))
+        .filter(item => matchesQuery([item.name, item.title, item.institution, item.research_areas, plainBio(item.bio)], term))
         .slice(0, 10)
     : []
 

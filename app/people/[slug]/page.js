@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import people from '@/data/people.json'
+import { plainBio } from '@/lib/plain-bio'
 import { notFound } from 'next/navigation'
 
 export async function generateStaticParams() {
@@ -13,7 +14,7 @@ export async function generateMetadata({ params }) {
   if (!person) return {}
   return {
     title: person.name,
-    description: person.bio?.replace(/\*/g, '').substring(0, 160),
+    description: plainBio(person.bio).substring(0, 160),
   }
 }
 
@@ -32,15 +33,17 @@ const ROLE_COLOURS = {
   'Affiliate Member': 'bg-[#f3f3f3] text-[#717171]',
 }
 
-// Render bare URLs in bio text as links, and *text* as italics (e.g. journal names).
+// Render [text](url) and bare URLs in bio text as links, and *text* as italics (e.g. journal names).
 function linkify(text) {
-  return text.split(/(https?:\/\/[^\s<>]+[^\s<>.,;:!?)]|\*[^*\n]+\*)/g).map((part, i) =>
-    /^https?:\/\//.test(part)
+  return text.split(/(\[[^\]\n]+\]\(https?:[^)\s]+\)|https?:\/\/[^\s<>]+[^\s<>.,;:!?)]|\*[^*\n]+\*)/g).map((part, i) => {
+    const link = part.match(/^\[([^\]]+)\]\((https?:[^)\s]+)\)$/)
+    if (link) return <a key={i} href={link[2]} target="_blank" rel="noopener noreferrer">{link[1]}</a>
+    return /^https?:\/\//.test(part)
       ? <a key={i} href={part} target="_blank" rel="noopener noreferrer" className="break-all">{part}</a>
       : /^\*[^*]+\*$/.test(part)
         ? <em key={i}>{part.slice(1, -1)}</em>
         : part
-  )
+  })
 }
 
 // Grant titles were scraped with wrapping curly quotes; funder fields sometimes
@@ -54,7 +57,11 @@ function GrantsList({ items }) {
     <ul className="space-y-5">
       {items.map((item, i) => (
         <li key={i} className="border-l-2 border-[#0c7c59]/30 pl-4">
-          <p className="font-medium text-[#1a1a1a] leading-snug">{stripQuotes(item.title)}</p>
+          <p className="font-medium text-[#1a1a1a] leading-snug">
+            {item.url
+              ? <a href={item.url} target="_blank" rel="noopener noreferrer" className="text-[#0c7c59] hover:underline">{stripQuotes(item.title)}</a>
+              : stripQuotes(item.title)}
+          </p>
           {item.funder && (
             <div className="type-small mt-1 text-[#5a5a5a] leading-relaxed space-y-0.5">
               {item.funder.split(/\s*\|\s*/).filter(Boolean).map((seg, j) => <p key={j}>{seg}</p>)}
@@ -181,6 +188,19 @@ export default async function PersonPage({ params }) {
                   className="type-body text-[#0c7c59] hover:underline break-all"
                 >
                   {person.email}
+                </a>
+              </div>
+            )}
+            {person.website && (
+              <div>
+                <h4 className="type-h4 text-[#717171] mb-2 font-sans">Website</h4>
+                <a
+                  href={person.website}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="type-body text-[#0c7c59] hover:underline break-all"
+                >
+                  {person.website.replace(/^https?:\/\/|\/$/g, '')}
                 </a>
               </div>
             )}
