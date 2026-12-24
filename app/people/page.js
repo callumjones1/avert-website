@@ -39,7 +39,7 @@ export default function PeoplePage() {
       })
   }, [search, roleFilter])
 
-  const roles = ['Convenor', 'Coordinator', 'Technical Coordinator', 'HDR Coordinator', 'Executive Committee', 'Research Member', 'Affiliate Member']
+  const roles = ['Convenor', 'Coordinator', 'Technical Coordinator', 'Executive Committee', 'Research Member', 'Affiliate Member']
 
   return (
     <>
